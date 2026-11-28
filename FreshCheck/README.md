@@ -44,22 +44,22 @@ rm -rf FreshCheck/smoke_output FreshCheck/smoke_README.md
 ```
 
 <!-- FRESHCHECK_REPORT_START -->
-Generated at: `2026-11-28T07:40:31+00:00`
+Generated at: `2026-11-28T19:58:09+00:00`
 As of date: `2026-11-28`
-Packages assessed: `48363`
-Resources assessed: `244820`
+Packages assessed: `48364`
+Resources assessed: `244829`
 
 ### Split JSON Outputs
 | File | Group | Jurisdiction values | Packages | Resources |
 | --- | --- | --- | --- | --- |
-| freshness_tree_federal.json | Federal | federal | 36315 | 167198 |
+| freshness_tree_federal.json | Federal | federal | 36316 | 167207 |
 | freshness_tree_provincial.json | Provincial | provincial | 11762 | 75965 |
 | freshness_tree_municipal_user.json | Municipal and user | municipal, user | 286 | 1657 |
 
 ### Package Jurisdictions
 ```mermaid
 pie showData title Package jurisdiction
-    "federal": 36315
+    "federal": 36316
     "provincial": 11762
     "municipal": 286
 ```
@@ -67,19 +67,19 @@ pie showData title Package jurisdiction
 ### Package Freshness Status
 ```mermaid
 pie showData title Package freshness status
-    "unknown": 38312
-    "late": 5141
-    "current": 4761
-    "due_soon": 149
+    "unknown": 38313
+    "late": 5139
+    "current": 4762
+    "due_soon": 150
 ```
 
 ### Resource Freshness Status
 ```mermaid
 pie showData title Resource freshness status
-    "unknown": 174032
-    "late": 38861
-    "current": 30882
-    "due_soon": 1045
+    "unknown": 174041
+    "late": 38848
+    "current": 30898
+    "due_soon": 1042
 ```
 
 ### Package Update Timing
@@ -88,12 +88,12 @@ pie showData title Package timing against expected update date
     "Late > 1 year": 3599
     "Late 91-365 days": 1077
     "Late 31-90 days": 246
-    "Late 8-30 days": 102
-    "Late 1-7 days": 117
-    "Due in 0-7 days": 149
-    "Due in 8-30 days": 534
+    "Late 8-30 days": 101
+    "Late 1-7 days": 116
+    "Due in 0-7 days": 150
+    "Due in 8-30 days": 535
     "Current > 30 days": 4227
-    "Unknown": 38312
+    "Unknown": 38313
 ```
 
 ### Departments Keeping Data Current
