@@ -17,8 +17,7 @@ flowchart LR
   N13(["📦 ec package<br/>Ground-based measurements of pollutant and meteorology …<br/><code>9ddd764e-5b34-4a0b-9647-7c402edc3919</code>"])
   N14(["📦 ec package<br/>Environmental Effects Monitoring (EEM) - Metal and Diam…<br/><code>ab776510-8a9c-4607-bd90-2d4733a6a78c</code>"])
   N15(["📦 ec package<br/>Adjusted and Homogenized Canadian Climate Data – Daily …<br/><code>d6813de6-b20a-46cc-8990-01862ae15c5f</code>"])
-  N16(["📦 ec package<br/>Adjusted daily rainfall and snowfall dataset for Canada<br/><code>d8616c52-a812-44ad-8754-7bcc0d8de305</code>"])
-  N17(["📦 ec package<br/>Regional-Scale Dispersion Modeling of Emissions, Concen…<br/><code>f12e387b-5c72-4358-9dc1-c58a1121ebd5</code>"])
+  N16(["📦 ec package<br/>Regional-Scale Dispersion Modeling of Emissions, Concen…<br/><code>f12e387b-5c72-4358-9dc1-c58a1121ebd5</code>"])
   N1 -- "continues_in_part" --> N11
   N2 -- "continues_in_part" --> N3
   N2 -- "continues_in_part" --> N5
@@ -34,9 +33,8 @@ flowchart LR
   N12 -- "continued_in_part_by" --> N2
   N14 -- "continued_in_part_by" --> N2
   N15 -- "continues_in_part" --> N11
-  N16 -- "continues_in_part" --> N11
-  N17 -- "continues_in_part" --> N4
-  N17 -- "continues_in_part" --> N7
+  N16 -- "continues_in_part" --> N4
+  N16 -- "continues_in_part" --> N7
   class N1 seed
   class N2 seed
   class N3 seed
@@ -53,7 +51,6 @@ flowchart LR
   class N14 seed
   class N15 seed
   class N16 seed
-  class N17 seed
   classDef seed fill:#dbeafe,stroke:#1d4ed8,stroke-width:2px,color:#111827
   classDef other fill:#ecfccb,stroke:#4d7c0f,stroke-width:1px,color:#111827
   classDef url fill:#f3f4f6,stroke:#6b7280,stroke-dasharray: 4 3,color:#111827
