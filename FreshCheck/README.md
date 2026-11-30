@@ -44,8 +44,8 @@ rm -rf FreshCheck/smoke_output FreshCheck/smoke_README.md
 ```
 
 <!-- FRESHCHECK_REPORT_START -->
-Generated at: `2026-11-29T20:28:32+00:00`
-As of date: `2026-11-29`
+Generated at: `2026-11-30T08:05:42+00:00`
+As of date: `2026-11-30`
 Packages assessed: `48364`
 Resources assessed: `244829`
 
@@ -68,31 +68,31 @@ pie showData title Package jurisdiction
 ```mermaid
 pie showData title Package freshness status
     "unknown": 38313
-    "late": 5177
+    "late": 5179
     "current": 4698
-    "due_soon": 176
+    "due_soon": 174
 ```
 
 ### Resource Freshness Status
 ```mermaid
 pie showData title Resource freshness status
     "unknown": 174041
-    "late": 39031
+    "late": 39043
     "current": 30599
-    "due_soon": 1158
+    "due_soon": 1146
 ```
 
 ### Package Update Timing
 ```mermaid
 pie showData title Package timing against expected update date
-    "Late > 1 year": 3599
-    "Late 91-365 days": 1077
-    "Late 31-90 days": 252
-    "Late 8-30 days": 97
-    "Late 1-7 days": 152
-    "Due in 0-7 days": 176
-    "Due in 8-30 days": 474
-    "Current > 30 days": 4224
+    "Late > 1 year": 3600
+    "Late 91-365 days": 1076
+    "Late 31-90 days": 261
+    "Late 8-30 days": 88
+    "Late 1-7 days": 154
+    "Due in 0-7 days": 174
+    "Due in 8-30 days": 475
+    "Current > 30 days": 4223
     "Unknown": 38313
 ```
 
