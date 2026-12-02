@@ -1,4 +1,7 @@
 year_annee,month_mois,jurisdiction,visits_visites
+2026,11,federal,442228
+2026,11,provincial,153887
+2026,11,municipal,2460
 2026,10,federal,590170
 2026,10,provincial,254619
 2026,10,municipal,4611
@@ -32,6 +35,3 @@ year_annee,month_mois,jurisdiction,visits_visites
 2025,12,federal,203326
 2025,12,provincial,68266
 2025,12,municipal,1200
-2025,11,federal,258743
-2025,11,provincial,81845
-2025,11,municipal,2282

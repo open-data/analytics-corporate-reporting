@@ -1,4 +1,7 @@
 year_annee,month_mois,jurisdiction,downloads_telechargements
+2026,11,federal,60165
+2026,11,provincial,11188
+2026,11,municipal,236
 2026,10,federal,59742
 2026,10,provincial,10657
 2026,10,municipal,284
@@ -32,6 +35,3 @@ year_annee,month_mois,jurisdiction,downloads_telechargements
 2025,12,federal,49356
 2025,12,provincial,9384
 2025,12,municipal,224
-2025,11,federal,70824
-2025,11,provincial,13365
-2025,11,municipal,420
