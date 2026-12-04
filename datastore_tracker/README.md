@@ -23,7 +23,7 @@ config:
   theme: dark
 ---
 pie showData title Resource Validation Status
-    "success": 4341
+    "success": 4344
     "failure": 2901
 ```
 
@@ -38,7 +38,7 @@ config:
   theme: dark
 ---
 pie showData title Resource View Types
-    "datatables_view": 4077
+    "datatables_view": 4078
     "text_view": 217
     "image_view": 4
     "openapi_view": 4
@@ -59,7 +59,7 @@ pie showData title Resource View Types
 | open.canada.ca | cfia-acia | 226 |
 | open.canada.ca | cic | 1 |
 | open.canada.ca | cnsc-ccsn | 30 |
-| open.canada.ca | cra-arc | 646 |
+| open.canada.ca | cra-arc | 647 |
 | open.canada.ca | crtc | 2 |
 | open.canada.ca | csa-asc | 3 |
 | open.canada.ca | csc-scc | 14 |
@@ -129,7 +129,7 @@ config:
 ---
 pie showData title Top 20 Orgs by View Count
     "pc": 982
-    "cra-arc": 945
+    "cra-arc": 946
     "esdc-edsc": 679
     "tbs-sct": 347
     "cfia-acia": 242
