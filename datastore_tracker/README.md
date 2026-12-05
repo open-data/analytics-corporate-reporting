@@ -23,7 +23,7 @@ config:
   theme: dark
 ---
 pie showData title Resource Validation Status
-    "success": 4344
+    "success": 4342
     "failure": 2901
 ```
 
@@ -38,7 +38,7 @@ config:
   theme: dark
 ---
 pie showData title Resource View Types
-    "datatables_view": 4078
+    "datatables_view": 4076
     "text_view": 217
     "image_view": 4
     "openapi_view": 4
@@ -93,7 +93,7 @@ pie showData title Resource View Types
 | open.canada.ca | pwgsc-tpsgc | 1 |
 | open.canada.ca | rcmp-grc | 1 |
 | open.canada.ca | ssc-spc | 41 |
-| open.canada.ca | tbs-sct | 235 |
+| open.canada.ca | tbs-sct | 233 |
 | open.canada.ca | tc | 41 |
 | open.canada.ca | vac-acc | 12 |
 | open.canada.ca | wd-deo | 10 |
@@ -107,7 +107,7 @@ pie showData title Resource View Types
 ```mermaid
 radar-beta
   axis T["Type"], L["Label"], N["Notes"]
-  curve u["Upload"]{0.00089, 0.00114, 0.00104}
+  curve u["Upload"]{0.00087, 0.00112, 0.00103}
   curve r["Remote"]{0, 0, 0}
 
   showLegend true
@@ -131,7 +131,7 @@ pie showData title Top 20 Orgs by View Count
     "pc": 982
     "cra-arc": 946
     "esdc-edsc": 679
-    "tbs-sct": 347
+    "tbs-sct": 345
     "cfia-acia": 242
     "hc-sc": 211
     "psc-cfp": 158

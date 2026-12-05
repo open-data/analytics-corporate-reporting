@@ -5,7 +5,7 @@ config:
   theme: dark
 ---
 pie showData title Resource View Types
-    "datatables_view": 4078
+    "datatables_view": 4076
     "text_view": 217
     "image_view": 4
     "openapi_view": 4
