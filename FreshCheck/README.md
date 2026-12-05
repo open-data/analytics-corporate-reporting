@@ -44,15 +44,15 @@ rm -rf FreshCheck/smoke_output FreshCheck/smoke_README.md
 ```
 
 <!-- FRESHCHECK_REPORT_START -->
-Generated at: `2026-12-04T13:28:10+00:00`
-As of date: `2026-12-04`
+Generated at: `2026-12-05T07:36:49+00:00`
+As of date: `2026-12-05`
 Packages assessed: `48500`
-Resources assessed: `246105`
+Resources assessed: `246106`
 
 ### Split JSON Outputs
 | File | Group | Jurisdiction values | Packages | Resources |
 | --- | --- | --- | --- | --- |
-| freshness_tree_federal.json | Federal | federal | 36331 | 167269 |
+| freshness_tree_federal.json | Federal | federal | 36331 | 167270 |
 | freshness_tree_provincial.json | Provincial | provincial | 11883 | 77178 |
 | freshness_tree_municipal_user.json | Municipal and user | municipal, user | 286 | 1658 |
 
@@ -68,30 +68,30 @@ pie showData title Package jurisdiction
 ```mermaid
 pie showData title Package freshness status
     "unknown": 38438
-    "late": 5142
-    "current": 4695
-    "due_soon": 225
+    "late": 5162
+    "current": 4713
+    "due_soon": 187
 ```
 
 ### Resource Freshness Status
 ```mermaid
 pie showData title Resource freshness status
-    "unknown": 175222
-    "late": 39050
-    "current": 30455
-    "due_soon": 1378
+    "unknown": 175223
+    "late": 39237
+    "current": 30488
+    "due_soon": 1158
 ```
 
 ### Package Update Timing
 ```mermaid
 pie showData title Package timing against expected update date
-    "Late > 1 year": 3607
-    "Late 91-365 days": 1073
-    "Late 31-90 days": 258
-    "Late 8-30 days": 87
-    "Late 1-7 days": 117
-    "Due in 0-7 days": 225
-    "Due in 8-30 days": 417
+    "Late > 1 year": 3606
+    "Late 91-365 days": 1072
+    "Late 31-90 days": 261
+    "Late 8-30 days": 132
+    "Late 1-7 days": 91
+    "Due in 0-7 days": 187
+    "Due in 8-30 days": 435
     "Current > 30 days": 4278
     "Unknown": 38438
 ```
@@ -102,7 +102,7 @@ xychart-beta
     title "Departments with highest current package share"
     x-axis ["chrc-ccdp", "fintrac-canafe", "apa", "csps-efpc", "pei-ipe", "tf", "pwgsc-tpsgc", "ccohs-cchst", "ns-ne", "ic", "on", "cmc-mcc", "bc-cb", "cer-rec", "cmhc-schl"]
     y-axis "Current packages (%)" 0 --> 100
-    bar [78, 75, 67, 60, 58, 50, 45, 45, 44, 41, 40, 36, 35, 33, 27]
+    bar [78, 75, 67, 60, 58, 50, 45, 45, 44, 41, 40, 36, 35, 32, 27]
 ```
 
 ### Skipped Jurisdictions
