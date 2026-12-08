@@ -44,22 +44,22 @@ rm -rf FreshCheck/smoke_output FreshCheck/smoke_README.md
 ```
 
 <!-- FRESHCHECK_REPORT_START -->
-Generated at: `2026-12-08T01:56:24+00:00`
+Generated at: `2026-12-08T23:31:50+00:00`
 As of date: `2026-12-08`
-Packages assessed: `48505`
-Resources assessed: `246122`
+Packages assessed: `48516`
+Resources assessed: `246168`
 
 ### Split JSON Outputs
 | File | Group | Jurisdiction values | Packages | Resources |
 | --- | --- | --- | --- | --- |
-| freshness_tree_federal.json | Federal | federal | 36336 | 167286 |
+| freshness_tree_federal.json | Federal | federal | 36347 | 167332 |
 | freshness_tree_provincial.json | Provincial | provincial | 11883 | 77178 |
 | freshness_tree_municipal_user.json | Municipal and user | municipal, user | 286 | 1658 |
 
 ### Package Jurisdictions
 ```mermaid
 pie showData title Package jurisdiction
-    "federal": 36336
+    "federal": 36347
     "provincial": 11883
     "municipal": 286
 ```
@@ -67,19 +67,19 @@ pie showData title Package jurisdiction
 ### Package Freshness Status
 ```mermaid
 pie showData title Package freshness status
-    "unknown": 38443
-    "late": 5155
-    "current": 4714
-    "due_soon": 193
+    "unknown": 38446
+    "late": 5141
+    "current": 4764
+    "due_soon": 165
 ```
 
 ### Resource Freshness Status
 ```mermaid
 pie showData title Resource freshness status
-    "unknown": 175239
-    "late": 39214
-    "current": 30456
-    "due_soon": 1213
+    "unknown": 175245
+    "late": 39141
+    "current": 30764
+    "due_soon": 1018
 ```
 
 ### Package Update Timing
@@ -89,11 +89,11 @@ pie showData title Package timing against expected update date
     "Late 91-365 days": 1070
     "Late 31-90 days": 271
     "Late 8-30 days": 130
-    "Late 1-7 days": 78
-    "Due in 0-7 days": 193
-    "Due in 8-30 days": 438
-    "Current > 30 days": 4276
-    "Unknown": 38443
+    "Late 1-7 days": 64
+    "Due in 0-7 days": 165
+    "Due in 8-30 days": 449
+    "Current > 30 days": 4315
+    "Unknown": 38446
 ```
 
 ### Departments Keeping Data Current
