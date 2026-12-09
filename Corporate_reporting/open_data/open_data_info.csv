@@ -30,7 +30,7 @@ Natural Resources Canada ,dataset,002a9efb-7aa9-5dda-9c8f-882aaf3cfec2,2016-09-2
 Natural Resources Canada ,dataset,002eaa04-d85d-5a3c-b2ea-ff3181544559,2016-09-24,2022-02-22,9,"[False, False, False, False, False, False, False, False, False]",False,False,geogratis
 Global Affairs Canada ,info,00311417-b711-4c8a-a6f2-3729a28f7e7c,2026-02-27,2026-12-04,1,[False],False,False,publication
 Parks Canada ,info,00311a21-c6da-4b3d-98be-7cdea45af4bb,2025-05-28,2025-05-28,3,"[False, False, False]",False,False,publication
-"Innovation, Science and Economic Development Canada ",dataset,0032ce54-c5dd-4b66-99a0-320a7b5e99f2,2016-09-23,2026-12-08,10,"[False, False, False, False, False, False, False, False, False, False]",False,False,primary
+"Innovation, Science and Economic Development Canada ",dataset,0032ce54-c5dd-4b66-99a0-320a7b5e99f2,2016-09-23,2026-12-09,10,"[False, False, False, False, False, False, False, False, False, False]",False,False,primary
 Government of Saskatchewan ,dataset,0033605e-98de-32cf-18d1-b5bd18cc88ae,2023-04-22,2025-10-15,12,"[False, False, False, False, False, False, False, False, False, False, False, False]",False,False,fgp
 Natural Resources Canada ,dataset,0033e8c1-49a4-44f0-9706-b22fd638752a,2016-09-24,2020-09-25,2,"[False, False]",False,False,geogratis
 Statistics Canada ,dataset,00342844-06c2-4a34-bacf-d4c0768ce172,2023-05-08,2026-06-29,5,"[False, False, False, False, False]",False,False,primary
@@ -99,7 +99,7 @@ Government of Alberta ,dataset,008e971f-0929-4198-ad30-6d1b9cd2d722,2018-06-27,2
 Natural Resources Canada ,dataset,009a4262-fc88-5a20-a4a6-65c761847a88,2016-09-24,2022-02-22,2,"[False, False]",False,False,geogratis
 Government of New Brunswick ,dataset,009ba67a-86ea-58ff-ce3c-3f2b08bab3ee,2026-03-25,2026-03-25,13,"[False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,fgp
 Natural Resources Canada ,dataset,009d17af-9c3b-5527-9ce6-a7915fc87cd4,2016-09-24,2022-02-22,2,"[False, False]",False,False,geogratis
-Treasury Board of Canada Secretariat ,dataset,009f9a49-c2d9-4d29-a6d4-1a228da335ce,2017-02-20,2026-12-08,9,"[True, True, False, False, False, False, False, False, False]",True,False,primary
+Treasury Board of Canada Secretariat ,dataset,009f9a49-c2d9-4d29-a6d4-1a228da335ce,2017-02-20,2026-12-09,9,"[True, True, False, False, False, False, False, False, False]",True,False,primary
 Government of Nova Scotia ,dataset,009fb81f-cf11-6ac7-bf33-765ff86c87d9,2022-05-03,2026-04-17,8,"[False, False, False, False, False, False, False, False]",False,False,federated
 Statistics Canada ,dataset,00a14022-c611-420e-94d4-54eed8e0fe41,2023-11-08,2023-11-08,5,"[False, False, False, False, False]",False,False,primary
 "Innovation, Science and Economic Development Canada ",dataset,00a331db-121b-445d-b119-35dbbe3eedd9,2016-09-23,2026-06-18,15,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,primary
@@ -341,7 +341,7 @@ Canadian Nuclear Safety Commission ,info,01d008c0-4dd1-403a-b49b-03b1843edcc3,20
 Canadian Food Inspection Agency ,dataset,01d04912-6922-43a3-a548-c0bd108f86b0,2018-02-07,2026-04-02,8,"[False, False, False, False, False, False, False, False]",False,False,primary
 Natural Resources Canada ,dataset,01d0b532-2bb9-5df3-8f1c-0c0540e736ed,2017-04-18,2021-01-11,4,"[False, False, False, False]",False,False,geogratis
 Health Canada ,info,01d0b596-804f-4752-a9ac-bb3715b27aa3,2022-07-26,2022-07-26,2,"[False, False]",False,False,publication
-Government of Alberta ,dataset,01d0d046-35bc-4acc-b82f-0132cd1326f2,2023-05-17,2026-04-17,2,"[False, False]",False,False,federated
+Government of Alberta ,dataset,01d0d046-35bc-4acc-b82f-0132cd1326f2,2023-05-17,2026-12-09,2,"[False, False]",False,False,federated
 Statistics Canada ,dataset,01d0ffd7-1e7a-41a9-a9b8-9d451d10b178,2022-11-30,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Environment and Climate Change Canada ,dataset,01d105a3-b71d-4172-9351-5a32c0e84318,2024-03-12,2026-11-11,2,"[False, False]",False,False,fgp
 Health Canada ,info,01d12e70-b348-43b4-a621-6fc47a5748b2,2021-10-06,2021-10-06,2,"[False, False]",False,False,publication
@@ -1057,7 +1057,7 @@ Government of Yukon ,dataset,0599a96b-342b-4262-8d20-5914dade5ec4,2025-09-17,202
 Government of Ontario ,dataset,0599bcd8-2c9b-497b-8d2d-1b35c7fa7da3,2021-01-27,2026-09-16,30,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,federated
 Government of Yukon ,dataset,059d3b10-a8fd-404d-ae14-cc6b3ab3a889,2025-09-17,2026-08-26,3,"[False, False, False]",False,False,federated
 Government of New Brunswick ,dataset,059d414f-a332-c8dc-841b-c7034e143c0f,2026-12-02,2026-12-02,13,"[False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,fgp
-Treasury Board of Canada Secretariat ,dataset,059f7416-cfb3-44e9-a6f8-4c5f74bd5b4f,2026-06-03,2026-12-08,5,"[True, False, False, False, False]",True,False,primary
+Treasury Board of Canada Secretariat ,dataset,059f7416-cfb3-44e9-a6f8-4c5f74bd5b4f,2026-06-03,2026-12-09,5,"[True, False, False, False, False]",True,False,primary
 Statistics Canada ,dataset,05a00263-2155-4e20-8241-b31996f9e58b,2016-09-24,2022-03-11,1,[False],False,False,primary
 Department of Justice Canada ,info,05a156cd-3373-48eb-8b22-49c254f7dcfe,2025-11-03,2025-11-03,2,"[False, False]",False,False,publication
 Statistics Canada ,dataset,05a4abbf-bf6d-4f6f-9118-2b9d5de21f06,2025-02-14,2025-02-14,5,"[False, False, False, False, False]",False,False,primary
@@ -1078,7 +1078,7 @@ Statistics Canada ,dataset,05bec2f4-b5f8-49c9-b2aa-e1d9bb282753,2018-03-28,2022-
 Global Affairs Canada ,info,05c1674f-7af9-43ee-98c7-db554b0f2dbe,2025-10-07,2025-10-07,4,"[False, False, False, False]",False,False,publication
 Statistics Canada ,dataset,05c6bd34-1220-4abe-8862-f75dde52a0f3,2016-09-24,2022-03-11,1,[False],False,False,primary
 Government of Manitoba ,dataset,05c7701c-f518-2b51-6ab7-c9867ac36c37,2023-04-21,2025-02-05,1,[False],False,False,fgp
-Statistics Canada ,dataset,05c7b9d9-0ac3-467c-840d-24ed60c88dae,2019-12-13,2026-03-30,5,"[False, False, False, False, False]",False,False,primary
+Statistics Canada ,dataset,05c7b9d9-0ac3-467c-840d-24ed60c88dae,2019-12-13,2026-12-09,5,"[False, False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,05c7f8e7-9885-434a-99a2-68d253cb6401,2021-03-11,2021-03-11,5,"[False, False, False, False, False]",False,False,primary
 Environment and Climate Change Canada ,dataset,05c874a8-e7f9-469c-8779-333bca62d8c3,2020-02-21,2026-02-06,8,"[False, False, False, False, False, False, False, False]",False,False,primary
 Government of British Columbia ,dataset,05cb64fb-d8ed-4a2d-9c7b-456fe0ed3bd3,2023-04-13,2026-04-17,2,"[False, False]",False,False,federated
@@ -1391,7 +1391,7 @@ Government of Nova Scotia ,dataset,0794d1a8-1562-7ab5-d57a-9ca0f0cf35a1,2022-05-
 Statistics Canada ,dataset,07957093-c8cf-4d78-ba38-4569b7822413,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Natural Resources Canada ,dataset,0796b610-5860-48d8-9833-2c483b6bee28,2016-09-24,2020-09-25,2,"[False, False]",False,False,geogratis
 Statistics Canada ,dataset,07979bc7-9b0f-4ea1-b451-3b17b21d2081,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
-Treasury Board of Canada Secretariat ,dataset,0797e893-751e-4695-8229-a5066e4fe43c,2016-09-24,2026-12-08,6,"[True, True, False, False, False, False]",True,False,primary
+Treasury Board of Canada Secretariat ,dataset,0797e893-751e-4695-8229-a5066e4fe43c,2016-09-24,2026-12-09,6,"[True, True, False, False, False, False]",True,False,primary
 Health Canada ,info,0798d9ec-0109-4299-a83c-65b73c9187dc,2020-12-14,2020-12-14,2,"[False, False]",False,False,publication
 Natural Resources Canada ,dataset,079f39ee-6a16-584d-9de9-8e8bdd8ba0c1,2016-09-24,2022-02-22,2,"[False, False]",False,False,geogratis
 Government of Yukon ,dataset,07a1dcf0-54bf-48ed-b2f1-eb4f1a81ade9,2025-09-17,2026-12-02,2,"[False, False]",False,False,federated
@@ -1499,7 +1499,7 @@ Government and Municipalities of Québec ,dataset,08166334-889d-4c3a-9b25-b1b85b
 Department of Justice Canada ,info,08167f11-41b4-444a-ab04-8b5a21ea5021,2024-10-15,2024-10-15,2,"[False, False]",False,False,parliament_committee
 Global Affairs Canada ,info,0816b40f-db30-415b-bba3-d0a6caf6f408,2026-01-06,2026-12-04,4,"[False, False, False, False]",False,False,publication
 Government of Saskatchewan ,dataset,0817494a-283b-7b6f-c208-d866eac6cbf6,2023-04-21,2025-12-24,7,"[False, False, False, False, False, False, False]",False,False,fgp
-Government of Ontario ,dataset,08175492-a032-42de-a846-34aadf2c6c0b,2021-01-27,2026-09-16,6,"[False, False, False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,08175492-a032-42de-a846-34aadf2c6c0b,2021-01-27,2026-12-09,6,"[False, False, False, False, False, False]",False,False,federated
 Natural Resources Canada ,dataset,08177168-3af4-5248-b43e-2c4963b70832,2016-09-24,2022-02-22,2,"[False, False]",False,False,geogratis
 Statistics Canada ,dataset,08181e1b-f456-425b-ad7f-e8583ffa13f3,2023-05-08,2025-07-18,5,"[False, False, False, False, False]",False,False,primary
 Office of the Auditor General of Canada ,info,08185a75-bbec-462a-8eea-67e4bb0eab5e,2024-12-17,2024-12-17,4,"[False, False, False, False]",False,False,publication
@@ -2116,7 +2116,7 @@ Statistics Canada ,dataset,0b9747eb-9fdb-4264-85c8-48855a1b75db,2018-12-14,2023-
 Environment and Climate Change Canada ,dataset,0b97e484-309b-41e6-aaab-141a7d38cc33,2022-09-27,2022-09-27,6,"[False, False, False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,0b985486-61b6-45a9-bb99-db4116c29fe1,2022-12-21,2026-11-26,5,"[False, False, False, False, False]",False,False,primary
 Correctional Service of Canada ,info,0b9b4384-47ec-482c-88ad-055e18e332f3,2024-01-02,2025-05-05,2,"[False, False]",False,False,publication
-Government of Alberta ,dataset,0b9bf6cb-cb27-4b96-adec-faeb113a926a,2023-04-05,2026-04-17,2,"[False, False]",False,False,federated
+Government of Alberta ,dataset,0b9bf6cb-cb27-4b96-adec-faeb113a926a,2023-04-05,2026-12-09,2,"[False, False]",False,False,federated
 Statistics Canada ,dataset,0b9d6924-213e-45f3-abd4-6f6532c436e9,2023-02-27,2023-02-27,5,"[False, False, False, False, False]",False,False,primary
 Environment and Climate Change Canada ,dataset,0b9f1db4-035f-489f-b57c-7bc08d414aa6,2022-10-13,2022-10-13,14,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,fgp
 Statistics Canada ,dataset,0b9f9003-aeb5-4390-a111-2a025b631301,2016-09-24,2022-03-11,1,[False],False,False,primary
@@ -4701,7 +4701,7 @@ Natural Resources Canada ,dataset,1933d84e-eae9-5db5-85d5-8275432e0c42,2016-09-2
 Government of Manitoba ,dataset,1933dcf3-4020-1dca-3c60-3940bec130b5,2026-02-18,2026-02-18,12,"[False, False, False, False, False, False, False, False, False, False, False, False]",False,False,fgp
 Government of Yukon ,dataset,19352070-53d5-4d0e-a249-2f9fecad4efa,2025-09-17,2026-08-26,32,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,federated
 Government and Municipalities of Québec ,dataset,1935bceb-4045-436e-9c1b-3997b55752a8,2024-07-17,2026-12-02,7,"[False, False, False, False, False, False, False]",False,False,fgp
-Government of Ontario ,dataset,1936f6cf-f567-4f07-9c71-74f83df12fd7,2021-01-27,2026-09-16,4,"[False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,1936f6cf-f567-4f07-9c71-74f83df12fd7,2021-01-27,2026-12-09,4,"[False, False, False, False]",False,False,federated
 Agriculture and Agri-Food Canada ,dataset,193a4f14-1364-4366-b783-c328bbec671e,2024-01-18,2026-03-26,4,"[False, False, False, False]",False,False,fgp
 Canadian Food Inspection Agency ,info,193a6447-8c35-4a1a-9d86-ab9c04e96009,2021-08-16,2024-11-21,2,"[False, False]",False,False,parliament_committee_deputy
 Government of Yukon ,dataset,193a9ab7-510b-464c-ab64-47e199a74c1d,2025-09-17,2026-12-02,5,"[False, False, False, False, False]",False,False,fgp
@@ -5355,7 +5355,7 @@ Statistics Canada ,dataset,1ca0c947-3176-4386-9d27-359a4a0098af,2023-05-08,2026-
 Government of Alberta ,dataset,1ca1330a-9406-4605-a6ab-edd546a3dc26,2022-03-30,2026-04-17,4,"[False, False, False, False]",False,False,federated
 Statistics Canada ,dataset,1ca17ee9-05de-4f73-82fc-84aa0189f7e5,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Natural Resources Canada ,dataset,1ca2f853-8c95-5494-8883-11a1f0b0c0af,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
-Government of Ontario ,dataset,1ca3b31c-5adc-4d91-b606-c866b71135c2,2022-05-11,2026-11-04,4,"[False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,1ca3b31c-5adc-4d91-b606-c866b71135c2,2022-05-11,2026-12-09,4,"[False, False, False, False]",False,False,federated
 Treasury Board of Canada Secretariat ,info,1ca524fb-068e-4fdc-b1b1-eec5a43d69e6,2025-02-07,2025-02-07,2,"[False, False]",False,False,parliament_committee
 Statistics Canada ,dataset,1ca8ad39-8c51-4f88-85ad-4f6cf64c48a9,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,1ca8b8a6-0146-438e-9e4c-e04850f6e394,2023-05-08,2024-05-16,5,"[False, False, False, False, False]",False,False,primary
@@ -5901,7 +5901,6 @@ Public Services and Procurement Canada ,info,1f92c111-2dfd-4dba-94f0-e62e12d42c5
 Health Canada ,info,1f92d573-3557-41d9-b0f5-dea07e7f0f4f,2022-07-26,2022-07-26,2,"[False, False]",False,False,publication
 Office of the Auditor General of Canada ,info,1f93cf5e-07e9-468e-b841-998a66527342,2024-11-20,2025-01-15,24,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,parliament_committee_deputy
 Government of Alberta ,dataset,1f947aab-6cec-4b0a-aa8e-f21ca9c518b9,2022-03-30,2026-03-04,4,"[False, False, False, False]",False,False,fgp
-Natural Resources Canada ,dataset,1f961450-eab8-4bb3-abde-6c1554efbaed,2025-12-16,2025-12-16,8,"[False, False, False, False, False, False, False, False]",False,False,fgp
 Government of British Columbia ,dataset,1f962187-7686-4247-b060-dd8f9a3777d9,2020-06-05,2026-02-18,5,"[False, False, False, False, False]",False,False,fgp
 Employment and Social Development Canada ,dataset,1f9666a9-c603-4794-a354-41c06901bdc8,2024-09-24,2026-04-30,12,"[True, True, True, True, True, True, True, True, True, True, True, True]",True,True,primary
 Government and Municipalities of Québec ,dataset,1f96d039-4d37-437d-bcc6-a6633c0b8fc2,2026-04-29,2026-12-02,8,"[False, False, False, False, False, False, False, False]",False,False,fgp
@@ -6550,7 +6549,7 @@ Statistics Canada ,dataset,232b1b34-c370-473e-8460-f6d662ac0d73,2020-04-24,2026-
 Environment and Climate Change Canada ,dataset,232c9e2c-636b-40db-b377-6bc91d2bf6a7,2022-12-13,2022-12-13,7,"[False, False, False, False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,232ea0a3-d494-4a29-8dcf-a74bc4fc0a94,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Government and Municipalities of Québec ,dataset,233354e9-9679-4453-8b41-d82575fb1787,2020-09-11,2026-05-27,7,"[False, False, False, False, False, False, False]",False,False,federated
-Transport Canada ,dataset,23344072-7118-4715-84a9-daf630ec76c8,2026-05-26,2026-11-18,3,"[False, True, True]",True,False,primary
+Transport Canada ,dataset,23344072-7118-4715-84a9-daf630ec76c8,2026-05-26,2026-12-08,3,"[False, True, True]",True,False,primary
 Government of Nova Scotia ,dataset,23349abe-6fe2-7e5e-9248-c09ff71b2a45,2022-05-03,2026-12-02,9,"[False, False, False, False, False, False, False, False, False]",False,False,federated
 Health Canada ,info,23368d48-2bba-499d-a61e-6a91e89c77cf,2023-09-01,2023-09-03,2,"[False, False]",False,False,publication
 Natural Resources Canada ,dataset,2337a19a-c918-427e-bdc6-939d86ca4c38,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
@@ -6890,7 +6889,7 @@ Government of Alberta ,dataset,25096956-29fa-4683-b402-7cb8101706be,2022-03-29,2
 Statistics Canada ,dataset,250bfccb-a331-4824-8f1d-4d7c08cb946f,2021-04-13,2025-05-26,5,"[False, False, False, False, False]",False,False,primary
 Natural Resources Canada ,dataset,250c5efa-f5f8-4c9f-b610-767a4582cf48,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
 Office of the Auditor General of Canada ,info,25119e3e-1584-4bf7-bcf8-7a2330d81e83,2021-04-28,2024-11-20,4,"[False, False, False, False]",False,False,parliament_report
-Government of Ontario ,dataset,25123211-880c-4dfb-9ca9-fbfea096afab,2022-03-28,2026-10-07,10,"[False, False, False, False, False, False, False, False, False, False]",False,False,fgp
+Government of Ontario ,dataset,25123211-880c-4dfb-9ca9-fbfea096afab,2022-03-28,2026-12-09,12,"[False, False, False, False, False, False, False, False, False, False, False, False]",False,False,fgp
 Natural Resources Canada ,dataset,2513374b-d342-55fb-8a23-4c2f5667850a,2017-04-18,2021-01-11,4,"[False, False, False, False]",False,False,geogratis
 Office of the Auditor General of Canada ,info,2515e2a1-60c3-461c-8a02-e592472a5928,2023-01-24,2024-11-21,18,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,parliament_committee_deputy
 Natural Resources Canada ,dataset,25166d75-525d-4cce-8dd3-4197d2dfee1a,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
@@ -6963,7 +6962,7 @@ Public Services and Procurement Canada ,dataset,256ea1e0-fe32-4808-a95d-619d54f4
 Government of Nova Scotia ,dataset,256eb4dd-3319-876a-1f3e-3e23e889f546,2022-04-14,2026-12-02,13,"[False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,fgp
 Natural Resources Canada ,dataset,2573458d-becb-5f6b-9562-a206d592e663,2016-09-24,2022-03-14,4,"[False, False, False, False]",False,False,geogratis
 Statistics Canada ,dataset,2574685a-3ac4-4e28-bd24-6973c94931b4,2025-05-27,2025-05-27,5,"[False, False, False, False, False]",False,False,primary
-Government of Ontario ,dataset,2575a095-1d6a-445b-b08b-43855298f7b9,2023-11-01,2026-10-14,4,"[False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,2575a095-1d6a-445b-b08b-43855298f7b9,2023-11-01,2026-12-09,4,"[False, False, False, False]",False,False,federated
 Natural Resources Canada ,dataset,257820c8-9acd-5c52-b067-d21e832c34c4,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
 Health Canada ,info,25795719-e75a-4a82-8f3b-d3ae7d1e9180,2024-01-31,2024-02-02,2,"[False, False]",False,False,publication
 Global Affairs Canada ,info,257a440b-6931-4eac-9b7d-8133dec7ab97,2022-09-28,2025-11-24,2,"[False, False]",False,False,publication
@@ -7349,7 +7348,7 @@ Canadian Food Inspection Agency ,dataset,2782dbc5-ebbb-4ef1-a85f-294a5fe60f47,20
 Government of Nova Scotia ,dataset,27848617-4233-3748-a995-318af72d47aa,2022-05-03,2026-04-17,8,"[False, False, False, False, False, False, False, False]",False,False,federated
 Natural Resources Canada ,dataset,2785c103-9c2d-429b-9f3d-89f5cd9ea94d,2026-02-04,2026-09-02,48,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,fgp
 Natural Resources Canada ,dataset,27874f7a-aa03-4273-a63a-cc115536d93b,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
-Government of Ontario ,dataset,2789f33a-b27e-4d03-b4a3-6f5fdb9f30ef,2021-01-27,2026-09-16,4,"[False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,2789f33a-b27e-4d03-b4a3-6f5fdb9f30ef,2021-01-27,2026-12-09,4,"[False, False, False, False]",False,False,federated
 Natural Resources Canada ,dataset,278a6e45-508f-485c-bb2f-41cc305f302a,2022-04-27,2024-11-21,3,"[False, False, False]",False,False,primary
 Statistics Canada ,dataset,278abb28-d25d-433e-bcb8-0301fa367d6a,2021-04-13,2024-03-22,5,"[False, False, False, False, False]",False,False,primary
 Export Development Canada ,info,278c28ea-2ed1-471f-8ab9-0867db8f75b8,2024-07-17,2024-11-21,3,"[False, False, False]",False,False,publication
@@ -7638,7 +7637,7 @@ Government of New Brunswick ,dataset,29122e72-5762-25f0-732f-c6377f11763f,2025-0
 Natural Resources Canada ,dataset,29149573-ca3a-5e98-991a-3e99e3eb9429,2016-09-24,2022-03-14,2,"[False, False]",False,False,geogratis
 Government of Yukon ,dataset,2915aedc-514d-455e-b32b-faba3af01048,2025-09-17,2026-08-26,4,"[False, False, False, False]",False,False,federated
 Statistics Canada ,dataset,2916dc95-dc60-4534-8f67-d0bcaa3e85e2,2024-02-26,2024-02-26,5,"[False, False, False, False, False]",False,False,primary
-Treasury Board of Canada Secretariat ,dataset,2916fad5-ebcc-4c86-b0f3-4f619b29f412,2016-09-24,2026-12-08,19,"[False, False, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, False, False]",True,False,primary
+Treasury Board of Canada Secretariat ,dataset,2916fad5-ebcc-4c86-b0f3-4f619b29f412,2016-09-24,2026-12-09,19,"[False, False, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, False, False]",True,False,primary
 Government of Alberta ,dataset,291718fa-597b-4a01-8514-c9002097ac08,2022-03-29,2026-03-04,4,"[False, False, False, False]",False,False,fgp
 Natural Resources Canada ,dataset,291733be-8df4-46f0-a676-c60fa23a903f,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
 Natural Resources Canada ,dataset,2919a3c8-65c7-53b5-bc1d-e803fb5c03a7,2016-09-24,2022-02-22,2,"[False, False]",False,False,geogratis
@@ -8197,7 +8196,7 @@ Defence Research and Development Canada ,dataset,2c30e366-ef2b-400e-8363-0b13e4a
 Natural Resources Canada ,dataset,2c31879a-aed5-5e1b-91d6-959d69aea1cf,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
 Environment and Climate Change Canada ,dataset,2c319abb-ff41-4478-adfb-00144868a4ea,2026-03-13,2026-11-23,9,"[False, False, False, False, False, False, False, False, False]",False,False,fgp
 Natural Resources Canada ,dataset,2c34b3ad-c760-49a7-a30d-f5b4927f098d,2026-07-10,2026-10-04,4,"[True, False, False, False]",True,False,primary
-Statistics Canada ,dataset,2c3596b5-e45a-4528-8cc8-7ebbcf9a2c18,2021-04-13,2025-12-09,5,"[False, False, False, False, False]",False,False,primary
+Statistics Canada ,dataset,2c3596b5-e45a-4528-8cc8-7ebbcf9a2c18,2021-04-13,2026-12-09,5,"[False, False, False, False, False]",False,False,primary
 Government of British Columbia ,dataset,2c35ff92-cee8-4e14-8da7-f1f0b11174a6,2023-04-13,2026-04-17,3,"[False, False, False]",False,False,federated
 Natural Resources Canada ,dataset,2c360d9b-99e5-586f-935f-fe20502d0efa,2016-09-24,2022-02-22,2,"[False, False]",False,False,geogratis
 Natural Resources Canada ,dataset,2c3672b6-4c17-4ff5-9861-29e2dd6d03b3,2017-04-07,2022-02-26,10,"[False, False, False, False, False, False, False, False, False, False]",False,False,fgp
@@ -10289,7 +10288,7 @@ Natural Resources Canada ,dataset,373bbec4-a64f-5adf-9e67-e4716aea0170,2016-09-2
 Global Affairs Canada ,info,373d065e-43dd-4c2f-8ad1-d380ab63082e,2026-07-14,2026-07-14,2,"[False, False]",False,False,publication
 Government of Yukon ,dataset,373e9c01-3512-47fb-9f5f-39137f7be7ac,2025-09-17,2026-08-26,3,"[False, False, False]",False,False,federated
 Government of Saskatchewan ,dataset,374006fc-30ec-84cc-f2f2-9eb3767c9b2d,2023-04-21,2026-12-02,7,"[False, False, False, False, False, False, False]",False,False,fgp
-Statistics Canada ,dataset,37405bf5-a28f-4c4a-92e4-8801e9684734,2018-06-27,2025-12-09,5,"[False, False, False, False, False]",False,False,primary
+Statistics Canada ,dataset,37405bf5-a28f-4c4a-92e4-8801e9684734,2018-06-27,2026-12-09,5,"[False, False, False, False, False]",False,False,primary
 Environment and Climate Change Canada ,dataset,3741bc75-2d8a-40de-912e-711d159d4ab8,2017-12-28,2022-02-23,9,"[False, False, False, False, False, False, False, False, False]",False,False,primary
 Government of Saskatchewan ,dataset,3741c8b0-a52f-f954-0c79-6647b2871545,2023-04-21,2026-12-02,7,"[False, False, False, False, False, False, False]",False,False,fgp
 Government of Yukon ,dataset,3742b31e-d206-48c2-ab64-538a659184f3,2025-09-17,2026-12-02,2,"[False, False]",False,False,federated
@@ -10558,7 +10557,7 @@ Agriculture and Agri-Food Canada ,dataset,38d86b01-05c5-4763-aea6-4f3c62bac2a9,2
 Government of Manitoba ,dataset,38d97e8b-3329-612b-5e13-aaceb1d05743,2025-06-11,2025-10-15,7,"[False, False, False, False, False, False, False]",False,False,fgp
 Natural Resources Canada ,dataset,38dbbbd2-574d-5267-9b49-c0164a08de47,2016-09-24,2022-02-22,2,"[False, False]",False,False,geogratis
 Natural Resources Canada ,dataset,38dc3fcf-d3ac-57c2-9f8a-00c8f1c73c9d,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
-Government of Ontario ,dataset,38ddc983-1bf0-4bee-ad18-07dac8cfe884,2021-01-27,2026-12-02,4,"[False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,38ddc983-1bf0-4bee-ad18-07dac8cfe884,2021-01-27,2026-12-09,4,"[False, False, False, False]",False,False,federated
 Government of Nova Scotia ,dataset,38e47c52-8d50-c09d-5919-ca2f294ce786,2022-05-03,2026-04-17,10,"[False, False, False, False, False, False, False, False, False, False]",False,False,federated
 Statistics Canada ,dataset,38e5e758-16cf-4c80-96b3-f2e02c15ee94,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Health Canada ,info,38e6bc6a-6cf4-47cc-9846-3b6ba4cf2e63,2022-09-27,2022-09-27,2,"[False, False]",False,False,publication
@@ -10684,7 +10683,7 @@ Natural Resources Canada ,dataset,39933e75-2313-59a6-8449-977f369c3c70,2016-09-2
 Natural Resources Canada ,dataset,3993e299-80a0-4db1-a9f1-5dd261f256a0,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
 Natural Resources Canada ,dataset,3993e528-cb56-4f25-a770-d783577d366f,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
 Statistics Canada ,dataset,39946bd8-180a-4daf-a68b-70a021deb401,2021-03-29,2026-10-01,5,"[False, False, False, False, False]",False,False,primary
-Treasury Board of Canada Secretariat ,dataset,39954bc7-ff7a-4180-8b6e-b02bee35078a,2021-05-07,2026-12-08,1,[True],True,True,primary
+Treasury Board of Canada Secretariat ,dataset,39954bc7-ff7a-4180-8b6e-b02bee35078a,2021-05-07,2026-12-09,1,[True],True,True,primary
 Natural Resources Canada ,dataset,3995ab19-528d-5768-bee1-8c0d839dd21b,2016-09-24,2022-02-22,2,"[False, False]",False,False,geogratis
 Government of Alberta ,dataset,39965bcf-cb43-40a8-845c-241b29c9bad6,2023-04-05,2026-04-17,2,"[False, False]",False,False,federated
 National Defence ,info,399bed37-bfe4-4801-b0a3-ec2d155a6d38,2025-02-10,2025-02-10,1,[False],False,False,parliament_committee
@@ -10920,7 +10919,7 @@ Veterans Affairs Canada ,info,3aba7b14-2024-4689-bba3-733c19eb4655,2017-08-10,20
 Department of Justice Canada ,info,3abb5c74-3bbf-4647-b1c1-fe8390e98223,2021-06-10,2023-05-17,12,"[False, False, False, False, False, False, False, False, False, False, False, False]",False,False,publication
 Environment and Climate Change Canada ,dataset,3abbdf26-7a0d-4b33-b6be-cf5303167ff2,2017-04-28,2024-12-10,2,"[False, False]",False,False,fgp
 Government of Alberta ,dataset,3abf4b0c-f1ae-40b7-9edc-ecaa4879ffbf,2022-03-30,2026-03-04,4,"[False, False, False, False]",False,False,fgp
-Treasury Board of Canada Secretariat ,dataset,3ac0d080-6149-499a-8b06-7ce5f00ec56c,2018-08-03,2026-12-08,6,"[False, False, True, True, True, True]",True,False,primary
+Treasury Board of Canada Secretariat ,dataset,3ac0d080-6149-499a-8b06-7ce5f00ec56c,2018-08-03,2026-12-09,6,"[False, False, True, True, True, True]",True,False,primary
 Statistics Canada ,dataset,3ac161cf-1517-4183-b22f-8079c80c88a3,2018-06-27,2026-12-08,5,"[False, False, False, False, False]",False,False,primary
 Canadian Nuclear Safety Commission ,dataset,3ac296d1-4a97-45ab-82c5-2a4f963cf4e6,2022-08-24,2024-08-30,8,"[False, False, False, False, False, False, False, False]",False,False,fgp
 Natural Resources Canada ,dataset,3ac36136-daba-50c7-8e3b-08f20646a9a9,2016-09-24,2022-03-14,2,"[False, False]",False,False,geogratis
@@ -11440,7 +11439,7 @@ Government of Yukon ,dataset,3d608c28-11dc-49cf-b05e-4d45d96dde02,2025-09-17,202
 Global Affairs Canada ,info,3d6306bb-2005-405f-a412-1dc583593e0f,2026-11-18,2026-12-04,4,"[False, False, False, False]",False,False,publication
 Government of Alberta ,dataset,3d640221-232f-499f-8a9f-76d811573e46,2018-06-27,2026-04-17,2,"[False, False]",False,False,federated
 Government of Yukon ,dataset,3d647785-73ad-4d25-807c-6b3faab6a804,2025-09-17,2026-08-26,6,"[False, False, False, False, False, False]",False,False,fgp
-Government of Ontario ,dataset,3d652a80-7936-4d0b-9454-52a22eaddb09,2021-01-27,2026-07-15,3,"[False, False, False]",False,False,federated
+Government of Ontario ,dataset,3d652a80-7936-4d0b-9454-52a22eaddb09,2021-01-27,2026-12-09,3,"[False, False, False]",False,False,federated
 Fisheries and Oceans Canada ,dataset,3d659575-4125-44b4-8d8f-c050d6624758,2016-09-24,2026-03-24,8,"[False, False, False, False, False, False, False, False]",False,False,primary
 Public Services and Procurement Canada ,info,3d660210-da7f-4223-938a-fdc2e691f52b,2024-10-02,2026-07-24,12,"[False, False, False, False, False, False, False, False, False, False, False, False]",False,False,publication
 Statistics Canada ,dataset,3d6c9a68-76cf-408a-918c-449165745f72,2018-06-27,2023-01-30,5,"[False, False, False, False, False]",False,False,primary
@@ -11840,7 +11839,7 @@ Employment and Social Development Canada ,dataset,3f948f37-41dd-4b96-b65b-ea78a5
 Global Affairs Canada ,info,3f95cf85-d02e-4658-94db-303460998490,2026-01-21,2026-12-04,1,[False],False,False,publication
 Federal Economic Development Agency for Northern Ontario ,info,3f96d8fb-2621-445c-9684-b83d9aa89171,2025-10-24,2026-04-09,2,"[False, False]",False,False,parliament_report
 Government of Yukon ,dataset,3f974378-82ed-48d4-a8c6-e63874a4fa36,2025-09-17,2026-12-02,5,"[False, False, False, False, False]",False,False,fgp
-Statistics Canada ,dataset,3f989e7b-89f1-4602-9dcb-8b81393da827,2018-06-27,2025-12-09,5,"[False, False, False, False, False]",False,False,primary
+Statistics Canada ,dataset,3f989e7b-89f1-4602-9dcb-8b81393da827,2018-06-27,2026-12-09,5,"[False, False, False, False, False]",False,False,primary
 Government of Yukon ,dataset,3f98c49e-d7ae-4de4-9b58-8bd16883f2ac,2025-09-17,2026-12-02,5,"[False, False, False, False, False]",False,False,fgp
 Statistics Canada ,dataset,3f9b6f6f-6062-49c3-bc53-6e5c507152f2,2026-08-31,2026-08-31,5,"[False, False, False, False, False]",False,False,primary
 Public Health Agency of Canada ,dataset,3f9b9179-aded-4b8d-aeef-20d74ad45bd2,2019-06-11,2022-02-21,18,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,primary
@@ -11931,7 +11930,7 @@ Transportation Safety Board of Canada ,info,400e7cbb-d203-4c35-9edd-9cd5c78d455c
 Statistics Canada ,dataset,400ebc00-1a66-4ad9-8998-24909248caf9,2018-06-27,2026-09-18,5,"[False, False, False, False, False]",False,False,primary
 Government of Alberta ,dataset,401077ba-6afe-4ba8-94d2-786de554857b,2023-04-05,2026-06-24,3,"[False, False, False]",False,False,federated
 Government of Yukon ,dataset,4013da93-02a9-423a-9728-847ee4d07a78,2025-09-17,2026-08-26,3,"[False, False, False]",False,False,federated
-Statistics Canada ,dataset,40154ee1-a60f-421e-8059-0e020f8b6fd0,2021-04-13,2025-12-09,5,"[False, False, False, False, False]",False,False,primary
+Statistics Canada ,dataset,40154ee1-a60f-421e-8059-0e020f8b6fd0,2021-04-13,2026-12-09,5,"[False, False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,40155eca-82b8-40b0-9a9e-1e9e2f842c55,2023-10-13,2026-10-21,5,"[False, False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,4015898a-2042-4568-9fc0-335642da5cb9,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Natural Resources Canada ,dataset,40162ef0-ddde-5dac-8218-94da44a590d4,2016-09-24,2017-02-01,2,"[False, False]",False,False,geogratis
@@ -12078,7 +12077,7 @@ Canada Revenue Agency ,dataset,40c307f9-803d-4a7d-ae04-388d3daf3acb,2022-11-18,2
 Department of Justice Canada ,info,40c4c614-bdae-404e-8721-198bc97a2c0a,2018-09-12,2023-05-17,2,"[False, False]",False,False,publication
 Environment and Climate Change Canada ,dataset,40c5080e-da2f-4dd1-ab60-28dc2ff39e79,2024-10-17,2026-08-06,2,"[False, False]",False,False,primary
 Government of Manitoba ,dataset,40c5bcb8-ff4e-2a3b-d0ef-16a0d471902f,2024-10-16,2026-12-02,1,[False],False,False,fgp
-Statistics Canada ,dataset,40c73a62-6572-4e27-b3c4-0e02f5b44429,2022-04-04,2026-09-09,5,"[False, False, False, False, False]",False,False,primary
+Statistics Canada ,dataset,40c73a62-6572-4e27-b3c4-0e02f5b44429,2022-04-04,2026-12-09,5,"[False, False, False, False, False]",False,False,primary
 Government and Municipalities of Québec ,dataset,40cab1d6-2c7c-4ddc-b38a-71bf9e6f88bc,2021-10-20,2026-06-17,24,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,federated
 Health Canada ,info,40cc5ffe-766d-4528-bc30-0c837e29d868,2023-03-30,2024-11-21,2,"[False, False]",False,False,parliament_committee
 Natural Resources Canada ,dataset,40cd8f62-85ee-5232-a290-865ac3b1e9f0,2016-09-24,2017-02-01,2,"[False, False]",False,False,geogratis
@@ -12355,7 +12354,7 @@ Government of Alberta ,dataset,424b12e5-c5db-44e3-82a6-0022ff402d30,2022-03-30,2
 Statistics Canada ,dataset,424b28f7-73b7-4dd0-b94b-7e0219d8e82b,2021-04-13,2025-09-23,5,"[False, False, False, False, False]",False,False,primary
 Health Canada ,info,424b7d78-f111-41ca-bf38-e5a2b97b1632,2021-12-29,2021-12-29,2,"[False, False]",False,False,publication
 Royal Canadian Mounted Police ,info,424d3956-ee90-4541-91d0-07c65c1c9ff4,2026-06-02,2026-06-02,2,"[False, False]",False,False,publication
-Government of Alberta ,dataset,424d9b2e-ab68-4d92-9b7b-cef47aa1acb8,2023-04-05,2026-04-17,2,"[False, False]",False,False,federated
+Government of Alberta ,dataset,424d9b2e-ab68-4d92-9b7b-cef47aa1acb8,2023-04-05,2026-12-09,2,"[False, False]",False,False,federated
 Statistics Canada ,dataset,424f739b-1819-43f1-b6d4-73c22b014819,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Government and Municipalities of Québec ,dataset,42505498-ce5a-4b87-8505-6a606ddf4229,2025-08-20,2026-12-02,7,"[False, False, False, False, False, False, False]",False,False,fgp
 Government of Alberta ,dataset,4250b055-30d4-48ab-a251-028837ad2fe4,2023-12-06,2026-06-17,2,"[False, False]",False,False,federated
@@ -12510,7 +12509,7 @@ Natural Resources Canada ,dataset,43206406-20a2-4fa0-8633-67d9a004a4ad,2016-09-2
 Federal Economic Development Agency for Southern Ontario ,info,4321295a-c79d-471a-88ba-77299aff3737,2021-12-22,2022-11-09,2,"[False, False]",False,False,transition_deputy
 Health Canada ,info,43225cd1-fe8a-4c49-8d23-1aa80c9aaffb,2023-09-01,2023-09-03,2,"[False, False]",False,False,publication
 Government of Alberta ,dataset,43247aaf-4560-4e79-b6e7-f2052081b5ba,2022-03-30,2026-06-12,5,"[False, False, False, False, False]",False,False,fgp
-Treasury Board of Canada Secretariat ,dataset,432527ab-7aac-45b5-81d6-7597107a7013,2017-02-20,2026-12-08,6,"[False, False, False, False, True, True]",True,False,primary
+Treasury Board of Canada Secretariat ,dataset,432527ab-7aac-45b5-81d6-7597107a7013,2017-02-20,2026-12-09,6,"[False, False, False, False, True, True]",True,False,primary
 Natural Resources Canada ,dataset,432742d2-9bf7-51c3-b859-62b4c43892fc,2016-09-24,2022-02-22,1,[False],False,False,geogratis
 Global Affairs Canada ,info,43278523-a4b4-4ea6-88ba-3122a8a5d366,2024-08-22,2025-10-08,6,"[False, False, False, False, False, False]",False,False,publication
 Global Affairs Canada ,info,4327ab1c-831d-41a4-ad51-9aa1d7798e7f,2025-02-25,2025-10-09,4,"[False, False, False, False]",False,False,publication
@@ -12702,11 +12701,11 @@ Government of Nova Scotia ,dataset,44165366-675f-6e51-aca1-12609c7a774b,2022-05-
 Natural Resources Canada ,dataset,441678f5-4743-4d6d-b882-5e02bd3176df,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
 Statistics Canada ,dataset,4417dfd3-7a7e-400e-9f7f-d2377a98cac9,2025-08-27,2025-08-27,5,"[False, False, False, False, False]",False,False,primary
 Government of British Columbia ,dataset,441b5a83-1650-4e9c-ad44-9164129a715a,2020-06-05,2026-01-28,5,"[False, False, False, False, False]",False,False,fgp
-Statistics Canada ,dataset,441b6bbd-999e-44d1-913c-00d55f8408af,2018-06-27,2025-12-09,5,"[False, False, False, False, False]",False,False,primary
+Statistics Canada ,dataset,441b6bbd-999e-44d1-913c-00d55f8408af,2018-06-27,2026-12-09,5,"[False, False, False, False, False]",False,False,primary
 Government of Yukon ,dataset,441c1350-13f9-4a09-ad9d-6dc00e6609b3,2025-09-17,2026-08-26,14,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,federated
 Natural Resources Canada ,dataset,441c33dd-a51f-5529-a714-debbf88e94dc,2016-09-24,2022-02-22,2,"[False, False]",False,False,geogratis
 Department of Justice Canada ,info,441c7536-8cf5-405d-90f8-ac25149fae76,2018-11-21,2023-05-17,4,"[False, False, False, False]",False,False,publication
-Statistics Canada ,dataset,441f09ce-b61a-4bbd-b29e-4f4694868d53,2018-06-27,2026-11-12,5,"[False, False, False, False, False]",False,False,primary
+Statistics Canada ,dataset,441f09ce-b61a-4bbd-b29e-4f4694868d53,2018-06-27,2026-12-09,5,"[False, False, False, False, False]",False,False,primary
 The Seaway International Bridge Corporation ,info,44206643-a6e8-48ee-a829-9d096355f93a,2022-05-06,2024-11-20,4,"[False, False, False, False]",False,False,parliament_report
 Communications Security Establishment Canada ,info,4420d266-6ba3-45b5-86c9-90653fc7e83c,2025-02-03,2025-02-03,2,"[False, False]",False,False,publication
 Natural Resources Canada ,dataset,4422f4db-99c6-b758-e43d-33c12f082684,2017-07-26,2022-02-26,6,"[False, False, False, False, False, False]",False,False,fgp
@@ -13956,7 +13955,7 @@ Statistics Canada ,dataset,4add5f7d-ec19-411a-aa00-4289f40521a9,2021-04-13,2026-
 Statistics Canada ,dataset,4adde862-c238-4197-8c36-7f7a176751c0,2019-04-17,2026-03-02,5,"[False, False, False, False, False]",False,False,primary
 Fisheries and Oceans Canada ,info,4ade0a9f-5ca3-4eb2-9531-a3e5ff11647e,2016-09-23,2022-02-24,4,"[False, False, False, False]",False,False,publication
 Government of Alberta ,dataset,4ae12d1a-f78d-448e-baeb-8241f9c7fc5e,2022-03-30,2026-03-04,4,"[False, False, False, False]",False,False,fgp
-Treasury Board of Canada Secretariat ,dataset,4ae27978-0931-49ab-9c17-0b119c0ba92f,2017-01-18,2026-12-08,7,"[False, False, False, False, False, False, True]",True,False,primary
+Treasury Board of Canada Secretariat ,dataset,4ae27978-0931-49ab-9c17-0b119c0ba92f,2017-01-18,2026-12-09,7,"[False, False, False, False, False, False, True]",True,False,primary
 Statistics Canada ,dataset,4ae34372-025b-4217-8573-e160171c2597,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Canadian Food Inspection Agency ,dataset,4ae4c2b3-e1b7-451a-b313-02e51d73da73,2026-02-19,2026-02-19,3,"[True, False, False]",True,False,primary
 Agriculture and Agri-Food Canada ,dataset,4ae5b0d1-b811-4238-9aed-ce97363f51eb,2019-08-01,2026-04-29,9,"[False, False, False, False, False, False, False, False, False]",False,False,fgp
@@ -14818,7 +14817,7 @@ Parks Canada ,dataset,4f8bf2ed-3913-4440-9221-c2a0a1a40cd6,2024-01-12,2024-01-12
 Transportation Safety Board of Canada ,dataset,4f8d9b0d-c4af-4be2-b751-3f5a403993ff,2019-11-28,2026-03-06,12,"[False, False, False, False, False, False, False, False, False, False, False, False]",False,False,primary
 Natural Resources Canada ,dataset,4f8daec2-4269-55aa-a8cf-3c2ce3551f99,2016-09-24,2022-02-22,2,"[False, False]",False,False,geogratis
 Environment and Climate Change Canada ,dataset,4f8fe5fb-8af2-4841-96b1-1c624fe37484,2016-09-24,2019-04-24,6,"[False, False, False, False, False, False]",False,False,primary
-Government of Ontario ,dataset,4f9142b7-94f5-4a4d-850c-0b6ad397a321,2021-12-17,2026-05-27,3,"[False, False, False]",False,False,federated
+Government of Ontario ,dataset,4f9142b7-94f5-4a4d-850c-0b6ad397a321,2021-12-17,2026-12-09,3,"[False, False, False]",False,False,federated
 Global Affairs Canada ,info,4f93ee29-634d-4ae3-8b43-457f85b89252,2026-07-15,2026-12-04,4,"[False, False, False, False]",False,False,publication
 Statistics Canada ,dataset,4f946ca1-02d3-4b0c-aca2-f9c79aded403,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,4f9586e5-0134-464a-b1cc-91cda7b984a9,2016-09-24,2022-03-09,1,[False],False,False,primary
@@ -15163,7 +15162,7 @@ Transportation Safety Board of Canada ,info,515e9930-5205-4fd7-93be-4fd563849307
 Statistics Canada ,dataset,51602779-8f13-422e-a24e-f48f6733b51b,2017-11-29,2022-02-23,3,"[False, False, False]",False,False,primary
 Natural Resources Canada ,dataset,51608179-303a-57ca-af20-37d9d2470d35,2016-09-24,2022-02-22,1,[False],False,False,geogratis
 Natural Resources Canada ,dataset,5160a84f-51a7-57fd-8f73-3ef168028447,2016-09-24,2017-02-01,2,"[False, False]",False,False,geogratis
-Government of Alberta ,dataset,5161dfca-bca9-4e11-bfe4-683ef3c8aad7,2018-06-27,2026-11-11,2,"[False, False]",False,False,federated
+Government of Alberta ,dataset,5161dfca-bca9-4e11-bfe4-683ef3c8aad7,2018-06-27,2026-12-09,2,"[False, False]",False,False,federated
 Environment and Climate Change Canada ,dataset,5162776c-43e0-4b26-9228-482039796ac5,2016-09-24,2023-05-02,6,"[False, False, False, False, False, False]",False,False,primary
 Natural Resources Canada ,dataset,5163acd6-73fb-57e4-b76b-312538aff203,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
 Health Canada ,info,51646956-663a-42ec-bfda-2807b8a0adf0,2021-11-05,2021-11-05,2,"[False, False]",False,False,publication
@@ -15452,7 +15451,7 @@ Parks Canada ,dataset,52d45645-007c-4ec0-8c14-a32762e18be6,2018-09-25,2024-12-09
 Natural Resources Canada ,dataset,52da0c80-3bbd-43a1-9875-23b6aea74080,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
 Environment and Climate Change Canada ,dataset,52dae667-e824-44ae-84b6-4297921838c9,2025-09-10,2025-09-10,4,"[False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,52dc7411-9282-46a8-bb15-ab193eb1e1cf,2023-11-08,2025-05-26,5,"[False, False, False, False, False]",False,False,primary
-Statistics Canada ,dataset,52e0578f-4789-4752-a4fd-ba67c14181bf,2021-04-13,2025-12-10,5,"[False, False, False, False, False]",False,False,primary
+Statistics Canada ,dataset,52e0578f-4789-4752-a4fd-ba67c14181bf,2021-04-13,2026-12-09,5,"[False, False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,52e08958-f187-4a27-a8b2-833fc07c6e2d,2018-06-27,2026-11-10,5,"[False, False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,52e26585-f523-4263-9c8f-844e160ffdd8,2021-04-13,2024-06-07,5,"[False, False, False, False, False]",False,False,primary
 Government and Municipalities of Québec ,dataset,52e35caf-ee9d-4446-8c0a-915e35c77efc,2025-10-22,2026-05-27,4,"[False, False, False, False]",False,False,fgp
@@ -16411,7 +16410,7 @@ Statistics Canada ,dataset,57d7d00f-1602-4cbf-a127-b680b1cdba6a,2018-06-27,2026-
 Statistics Canada ,dataset,57d80957-1036-4af5-ba15-94af5f974a46,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,57d8af7d-b79d-4085-9ad0-3255674c3ac2,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Government and Municipalities of Québec ,dataset,57d9922e-7e01-4780-801f-0697d6459f70,2023-12-27,2026-11-18,48,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,federated
-Government of Saskatchewan ,dataset,57db3683-0082-d2fe-7d8a-fb1ca2b018db,2024-07-03,2026-12-02,7,"[False, False, False, False, False, False, False]",False,False,fgp
+Government of Saskatchewan ,dataset,57db3683-0082-d2fe-7d8a-fb1ca2b018db,2024-07-03,2026-12-09,7,"[False, False, False, False, False, False, False]",False,False,fgp
 Health Canada ,info,57dc1f33-cf6e-40d8-9d64-f219fff06451,2020-09-24,2020-09-24,2,"[False, False]",False,False,publication
 Health Canada ,info,57dc94f4-6704-40df-9d0c-71f2ef7fa9f1,2021-03-01,2021-03-01,2,"[False, False]",False,False,publication
 Government of Alberta ,dataset,57e26cb4-cc3d-437b-9145-55548ba4008f,2018-06-27,2026-05-27,6,"[False, False, False, False, False, False]",False,False,federated
@@ -16432,7 +16431,7 @@ Government of Yukon ,dataset,57f1197b-5d61-4453-b473-0008a479b583,2025-09-17,202
 Global Affairs Canada ,info,57f49c46-b264-4da5-933a-83aac820872d,2024-04-05,2025-10-07,10,"[False, False, False, False, False, False, False, False, False, False]",False,False,publication
 Natural Resources Canada ,dataset,57f5130b-945e-5a29-b2fe-a948370667bb,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
 Statistics Canada ,dataset,57f74d6b-14bd-4e3f-b5af-ae4f1fd9c3e1,2016-09-24,2022-03-09,1,[False],False,False,primary
-Statistics Canada ,dataset,57f9007f-f415-4159-bc9d-79c899dfe6cc,2019-12-13,2026-03-30,5,"[False, False, False, False, False]",False,False,primary
+Statistics Canada ,dataset,57f9007f-f415-4159-bc9d-79c899dfe6cc,2019-12-13,2026-12-09,5,"[False, False, False, False, False]",False,False,primary
 Health Canada ,info,57f93d91-e7ba-4af4-a4fe-82bb6172f8dd,2024-05-07,2024-05-09,2,"[False, False]",False,False,publication
 Government of Manitoba ,dataset,57fda804-4428-bdf9-fb6b-0717ca075d87,2023-04-21,2025-02-05,1,[False],False,False,fgp
 Natural Resources Canada ,dataset,57fdc0c1-ed4a-48fd-906b-ed2309ee7f99,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
@@ -17926,7 +17925,7 @@ Statistics Canada ,dataset,5fe10d47-1698-47d3-9b6f-96c2a4795742,2018-06-27,2023-
 Health Canada ,info,5fe32230-b435-4635-9951-38ccb4b192ea,2022-04-27,2022-04-27,2,"[False, False]",False,False,publication
 Statistics Canada ,dataset,5fe325c9-2fe6-4250-9f54-9975f7fbd13c,2023-11-08,2024-10-21,5,"[False, False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,5fe46395-0c47-43cd-bea8-6bcd4b9435a9,2017-11-29,2022-02-23,3,"[False, False, False]",False,False,primary
-Government of Ontario ,dataset,5fe854bf-3c17-4e60-b2a3-f1dba6732663,2022-05-11,2026-11-04,4,"[False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,5fe854bf-3c17-4e60-b2a3-f1dba6732663,2022-05-11,2026-12-09,4,"[False, False, False, False]",False,False,federated
 Government of Alberta ,dataset,5fe90738-cf6b-4464-88b1-f814c4709088,2023-04-05,2026-05-20,2,"[False, False]",False,False,federated
 Canadian Food Inspection Agency ,dataset,5fea1fec-49e3-4b31-bc0d-8ed806dd8a80,2021-07-02,2026-03-31,1,[True],True,True,primary
 Government of Alberta ,dataset,5feaffdd-9068-4f52-9541-0b209d7383be,2022-03-30,2026-03-04,4,"[False, False, False, False]",False,False,fgp
@@ -18725,7 +18724,7 @@ Global Affairs Canada ,info,64480319-105b-4a3d-ae4e-b16f1720a1fb,2026-03-12,2026
 Natural Resources Canada ,dataset,644816dc-1826-42c6-ab60-be7d502a5782,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
 Government of Yukon ,dataset,644f8f82-fc1f-4e8e-9a7f-568100d4bb10,2026-10-14,2026-10-14,12,"[False, False, False, False, False, False, False, False, False, False, False, False]",False,False,federated
 Statistics Canada ,dataset,64525ffb-4d9e-4446-a392-21430942818f,2016-09-24,2022-03-09,1,[False],False,False,primary
-Government of Ontario ,dataset,645356b2-2b7b-46e1-88f2-c5db2aaa0b37,2021-01-27,2026-08-19,26,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,645356b2-2b7b-46e1-88f2-c5db2aaa0b37,2021-01-27,2026-12-09,26,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,federated
 Statistics Canada ,dataset,64542cef-0b1e-4b08-9d6a-9e8f9bb2a0d3,2023-10-13,2026-10-21,5,"[False, False, False, False, False]",False,False,primary
 Fisheries and Oceans Canada ,dataset,6454594e-c8f9-41c4-801a-db125b8a8875,2019-11-22,2026-03-24,6,"[False, False, False, False, False, False]",False,False,fgp
 Natural Resources Canada ,dataset,6454a05a-b90a-5a2a-97e3-d07a9d956ff4,2016-09-24,2022-02-22,2,"[False, False]",False,False,geogratis
@@ -19918,7 +19917,7 @@ Fisheries and Oceans Canada ,dataset,6ab2803a-aace-4e60-83ed-44a7e0ccd1d8,2020-0
 Natural Resources Canada ,dataset,6ab3d840-ae19-58f4-b090-332f0538df82,2016-09-24,2017-02-01,2,"[False, False]",False,False,geogratis
 Health Canada ,info,6ab6c12e-c2e7-4d11-bec9-9363febc78a9,2024-04-02,2024-04-04,2,"[False, False]",False,False,publication
 Environment and Climate Change Canada ,dataset,6ab784be-1197-4820-8bc2-fd20da32632c,2017-03-22,2026-11-26,7,"[False, False, False, False, False, False, False]",False,False,fgp
-Public Services and Procurement Canada ,dataset,6abd20d4-7a1c-4b38-baa2-9525d0bb2fd2,2023-04-27,2026-12-08,12,"[False, False, False, False, False, False, False, False, False, False, False, False]",False,False,primary
+Public Services and Procurement Canada ,dataset,6abd20d4-7a1c-4b38-baa2-9525d0bb2fd2,2023-04-27,2026-12-09,12,"[False, False, False, False, False, False, False, False, False, False, False, False]",False,False,primary
 Public Health Agency of Canada ,info,6ac089df-9721-47e1-ad9d-5eb1ad3f33bb,2021-08-25,2021-08-31,2,"[False, False]",False,False,publication
 Natural Resources Canada ,dataset,6ac23f7d-7c13-4038-84b7-3bf7efe5c527,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
 Government of Nova Scotia ,dataset,6ac5555e-7df4-6201-8462-3a2d5c4f1721,2022-05-03,2026-08-12,8,"[False, False, False, False, False, False, False, False]",False,False,federated
@@ -20324,7 +20323,7 @@ Department of Justice Canada ,info,6d1d5e4d-9ce0-45c5-8859-148e4b6b81e3,2018-08-
 Natural Resources Canada ,dataset,6d1d8f90-1c25-5fd0-880d-138d27c8cb57,2016-09-24,2022-02-22,1,[False],False,False,geogratis
 Natural Resources Canada ,dataset,6d1e796e-eae6-516e-870d-bacb8f6c1d16,2016-09-24,2017-01-26,2,"[False, False]",False,False,geogratis
 Statistics Canada ,dataset,6d1e8082-5f14-49d0-bbd1-f947edcc0e59,2025-05-27,2025-05-27,5,"[False, False, False, False, False]",False,False,primary
-Canadian Nuclear Safety Commission ,info,6d1e869d-8c98-4c23-a638-f6ad471cb7dc,2024-10-11,2026-10-23,8,"[False, False, False, False, False, False, False, False]",False,False,publication
+Canadian Nuclear Safety Commission ,info,6d1e869d-8c98-4c23-a638-f6ad471cb7dc,2024-10-11,2026-12-08,10,"[False, False, False, False, False, False, False, False, False, False]",False,False,publication
 Canadian Heritage ,dataset,6d21d2f8-cef8-4911-af4f-221364a2332b,2021-10-26,2021-10-26,4,"[False, False, False, False]",False,False,fgp
 Natural Resources Canada ,dataset,6d249bf6-d2b2-42f7-9be9-197a746922c1,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
 Government of Alberta ,dataset,6d27f0e9-8b48-4402-b8c0-4ca7f8429664,2022-03-30,2026-03-04,4,"[False, False, False, False]",False,False,fgp
@@ -20578,7 +20577,7 @@ Office of the Superintendent of Financial Institutions Canada ,info,6e7227b9-614
 Impact Assessment Agency of Canada ,info,6e733dd0-e6f0-4566-832e-263dd4ac3f42,2021-03-12,2021-03-12,2,"[False, False]",False,False,parliament_committee_deputy
 Health Canada ,info,6e7413e9-683a-48fc-9755-9c6586afda71,2021-12-29,2021-12-29,2,"[False, False]",False,False,publication
 Statistics Canada ,dataset,6e74e878-ce7f-4d6d-9438-85a48923c18b,2017-11-29,2022-02-23,3,"[False, False, False]",False,False,primary
-Treasury Board of Canada Secretariat ,dataset,6e75f19c-d19d-48aa-984e-609c8d9bc403,2017-03-02,2026-12-08,5,"[False, False, False, False, True]",True,False,primary
+Treasury Board of Canada Secretariat ,dataset,6e75f19c-d19d-48aa-984e-609c8d9bc403,2017-03-02,2026-12-09,5,"[False, False, False, False, True]",True,False,primary
 Natural Resources Canada ,dataset,6e769b98-637d-593f-9c6b-3e4fe0d2fbab,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
 Government of Alberta ,dataset,6e769cb0-9b01-49c6-87aa-9d9a0c484761,2022-03-29,2026-03-04,4,"[False, False, False, False]",False,False,fgp
 Veterans Affairs Canada ,info,6e7736d9-1963-475e-8957-bf0a9ece6437,2017-09-27,2025-11-15,6,"[False, False, False, False, False, False]",False,False,publication
@@ -22641,6 +22640,7 @@ Government of Ontario ,dataset,7959c804-8fba-45e1-b764-8bdd7f883a13,2024-08-14,2
 Natural Resources Canada ,dataset,795b61fc-8a8d-5b5f-9f92-bd2e8c6fc15d,2016-09-24,2022-02-22,1,[False],False,False,geogratis
 Government of Alberta ,dataset,795ba971-28f7-4ed6-89c9-2fc54de31971,2022-03-29,2026-03-04,4,"[False, False, False, False]",False,False,fgp
 Natural Resources Canada ,dataset,795c8f27-f89e-5e3e-aefc-a9a04356af2f,2017-04-18,2021-01-11,4,"[False, False, False, False]",False,False,geogratis
+Statistics Canada ,dataset,795d3165-a8af-4b08-97ac-33d78a7a620b,2026-12-09,2026-12-09,5,"[False, False, False, False, False]",False,False,primary
 Fisheries and Oceans Canada ,dataset,795e649f-c595-46b2-bc41-156c05cb7c41,2020-03-11,2026-03-24,4,"[False, False, False, False]",False,False,fgp
 Statistics Canada ,dataset,795e6f9a-cf61-47bd-a889-f007aeee28d4,2016-09-24,2022-03-09,1,[False],False,False,primary
 Global Affairs Canada ,info,795f6b86-9bf9-4ff9-a1a9-887111fc8721,2023-09-15,2026-09-01,2,"[False, False]",False,False,publication
@@ -22764,7 +22764,7 @@ Government of Yukon ,dataset,79fe4561-41fd-460b-8d36-313a9708b1ae,2025-09-17,202
 Statistics Canada ,dataset,7a00335b-6804-44b6-b8f9-036162b2aa4f,2016-09-24,2022-02-21,1,[False],False,False,primary
 Government of Yukon ,dataset,7a00d126-8a04-49d5-b6cb-13817c8899fe,2025-09-17,2026-12-02,5,"[False, False, False, False, False]",False,False,fgp
 Health Canada ,info,7a01965a-cef0-44d3-890a-d3f7c6da4c12,2020-09-24,2020-09-24,2,"[False, False]",False,False,publication
-Government of Ontario ,dataset,7a049187-cf29-4ffe-9028-235b95c61fa3,2021-01-27,2026-10-28,10,"[False, False, False, False, False, False, False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,7a049187-cf29-4ffe-9028-235b95c61fa3,2021-01-27,2026-12-09,10,"[False, False, False, False, False, False, False, False, False, False]",False,False,federated
 Natural Resources Canada ,dataset,7a04ac9c-2174-53dc-b9f6-fe631bf5069e,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
 Government of Alberta ,dataset,7a04affd-577f-4f60-9894-1d7751de1e32,2018-06-27,2026-05-13,3,"[False, False, False]",False,False,federated
 Public Health Agency of Canada ,info,7a057dd1-1447-4ca2-9290-074e8ea666f6,2021-01-20,2021-01-20,8,"[False, False, False, False, False, False, False, False]",False,False,publication
@@ -23138,7 +23138,7 @@ Statistics Canada ,dataset,7bfd4117-97ac-4563-90d2-383dfc35a80a,2018-03-28,2022-
 Statistics Canada ,dataset,7bfdd93b-5806-474a-9821-fdb1daf6f1b1,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Natural Resources Canada ,dataset,7bff9226-65be-4bdf-a819-e3e30017bb9c,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
 Government of Yukon ,dataset,7c01702c-b379-48d2-afd5-7085b2390ad9,2025-09-17,2026-08-26,3,"[False, False, False]",False,False,federated
-Privy Council Office ,dataset,7c03f039-3753-4093-af60-74b0f7b2385d,2018-11-26,2026-12-08,4,"[True, False, False, False]",True,False,primary
+Privy Council Office ,dataset,7c03f039-3753-4093-af60-74b0f7b2385d,2018-11-26,2026-12-09,4,"[True, False, False, False]",True,False,primary
 Government of Yukon ,dataset,7c04f220-0449-4e72-af7f-0ab6a6c56651,2025-09-17,2026-12-02,2,"[False, False]",False,False,federated
 Government and Municipalities of Québec ,dataset,7c05a680-6615-4fab-825d-588c2234f160,2020-09-11,2024-07-24,2,"[False, False]",False,False,federated
 Public Health Agency of Canada ,dataset,7c0688d3-4878-466e-8397-ca51c2debdb7,2016-09-24,2025-10-30,14,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,primary
@@ -23402,7 +23402,7 @@ Fisheries and Oceans Canada ,dataset,7d6f64fd-f181-4274-b9af-1ef1676495c1,2025-0
 Natural Resources Canada ,dataset,7d6f98d4-5106-54dc-850c-d199c46960d6,2016-09-24,2022-03-14,4,"[False, False, False, False]",False,False,geogratis
 Government of Alberta ,dataset,7d716a8a-75ca-4835-ba8c-d81d76fa080f,2018-06-27,2026-06-24,3,"[False, False, False]",False,False,federated
 Statistics Canada ,dataset,7d722d40-981d-4709-8722-c1d16cee0c74,2025-03-21,2026-10-14,5,"[False, False, False, False, False]",False,False,primary
-Government of Ontario ,dataset,7d7f4c1a-4c54-4721-8992-0e0212d34aad,2021-01-27,2026-09-16,8,"[False, False, False, False, False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,7d7f4c1a-4c54-4721-8992-0e0212d34aad,2021-01-27,2026-12-09,8,"[False, False, False, False, False, False, False, False]",False,False,federated
 Government of Yukon ,dataset,7d80ecfa-b9da-49c3-920f-5b6bbb9e4d22,2025-09-17,2026-08-26,23,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,federated
 Government of Alberta ,dataset,7d8aaad2-4482-4948-a04c-1c0e6077bfea,2022-03-30,2026-03-04,4,"[False, False, False, False]",False,False,fgp
 Health Canada ,info,7d8b1555-b205-4c80-a984-b2ffc13a00ed,2021-07-07,2021-07-07,2,"[False, False]",False,False,publication
@@ -24371,7 +24371,7 @@ Statistics Canada ,dataset,82a150a0-2531-4569-b5d6-f58aa5e78e01,2025-06-10,2026-
 Statistics Canada ,dataset,82a1855b-5e30-4daf-8b4c-38db58481b0d,2016-09-24,2022-03-09,1,[False],False,False,primary
 Global Affairs Canada ,info,82a6ff27-adc7-4064-ac2f-02682c8f9385,2025-12-11,2026-12-04,2,"[False, False]",False,False,publication
 Natural Resources Canada ,dataset,82a8b340-a36c-50f1-83a5-9831774bbd2b,2016-09-24,2017-01-26,2,"[False, False]",False,False,geogratis
-Government of Ontario ,dataset,82a8c0e3-063f-4422-83a9-dcd93e6773a1,2025-05-28,2026-12-02,4,"[False, False, False, False]",False,False,fgp
+Government of Ontario ,dataset,82a8c0e3-063f-4422-83a9-dcd93e6773a1,2025-05-28,2026-12-09,6,"[False, False, False, False, False, False]",False,False,fgp
 Natural Resources Canada ,dataset,82aa5cfd-400e-40d7-8866-0a95e45e5876,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
 Environment and Climate Change Canada ,dataset,82ab6e33-e41d-4f45-9dde-72c7886e1b16,2016-12-19,2022-02-23,5,"[False, False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,82ac0ae1-0f56-4892-b69c-d4118c75a0e4,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
@@ -24784,7 +24784,7 @@ Statistics Canada ,dataset,8500bfcd-7fa4-4cbc-b872-363270c18384,2016-09-24,2022-
 Canada Revenue Agency ,dataset,8501445f-0e84-45a1-8c2b-e88f78e9495c,2022-11-18,2022-11-18,30,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,primary
 Natural Resources Canada ,dataset,8502aed9-c67b-5a2d-9de3-f49d9d3524ad,2016-09-24,2022-02-22,2,"[False, False]",False,False,geogratis
 Global Affairs Canada ,info,8502f706-88f0-4b83-8694-efe99929a754,2023-12-19,2025-10-10,2,"[False, False]",False,False,publication
-Government of Ontario ,dataset,8506fe16-fe11-4dde-aa77-3d4c2ca54fdb,2021-01-27,2026-09-16,4,"[False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,8506fe16-fe11-4dde-aa77-3d4c2ca54fdb,2021-01-27,2026-12-09,4,"[False, False, False, False]",False,False,federated
 Statistics Canada ,dataset,85095fd5-3bb0-495f-ac4a-30cea7b6d145,2018-06-27,2026-01-09,5,"[False, False, False, False, False]",False,False,primary
 Natural Resources Canada ,dataset,850a64a1-ccf9-4771-a78e-aba8af4e1e4a,2016-09-24,2017-01-30,2,"[False, False]",False,False,geogratis
 Government of Alberta ,dataset,850b8f85-0aaf-4900-9ece-90ee1d803242,2024-02-28,2026-07-01,4,"[False, False, False, False]",False,False,federated
@@ -25010,7 +25010,7 @@ Statistics Canada ,dataset,86315526-6ceb-4aec-bcab-195188072f60,2024-03-22,2025-
 Government of Yukon ,dataset,8631af08-58da-4088-be8f-a1c15cc455f0,2026-06-17,2026-08-26,10,"[False, False, False, False, False, False, False, False, False, False]",False,False,federated
 Health Canada ,info,8632ba5e-01c4-4f88-990b-c8f2f87f122a,2022-09-28,2022-09-28,2,"[False, False]",False,False,publication
 Natural Resources Canada ,dataset,86347e49-eb08-5467-ac9a-5470b095f065,2016-09-24,2022-03-14,2,"[False, False]",False,False,geogratis
-Treasury Board of Canada Secretariat ,dataset,8634f1c9-597e-416d-91f2-df24d2ffbeea,2018-10-17,2026-12-08,4,"[False, False, False, True]",True,False,primary
+Treasury Board of Canada Secretariat ,dataset,8634f1c9-597e-416d-91f2-df24d2ffbeea,2018-10-17,2026-12-09,4,"[False, False, False, True]",True,False,primary
 Global Affairs Canada ,info,8637b376-143c-4cef-b0f6-abca4ba202d1,2025-10-07,2025-10-07,8,"[False, False, False, False, False, False, False, False]",False,False,publication
 Government of Alberta ,dataset,86387963-d8b6-49c2-b5f9-0ad377d4c633,2022-03-29,2026-03-04,4,"[False, False, False, False]",False,False,fgp
 The Seaway International Bridge Corporation ,info,86387cc5-d894-47f4-b03f-c38538de23d5,2023-11-07,2024-11-20,2,"[False, False]",False,False,parliament_report
@@ -25108,7 +25108,7 @@ Canadian Heritage ,dataset,86c37418-0efb-4b4c-b8fe-7d54b1833055,2018-11-05,2024-
 Government of Ontario ,dataset,86c39199-5786-4953-bcd6-6ac14d91450e,2021-01-27,2026-03-11,6,"[False, False, False, False, False, False]",False,False,federated
 Global Affairs Canada ,info,86c3d2af-35be-4b1f-9ba1-3f8d3cf3cbc2,2026-08-20,2026-12-04,22,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,publication
 Natural Resources Canada ,dataset,86c41aea-8fcb-5024-b7db-b24a409e601e,2016-09-24,2022-02-22,2,"[False, False]",False,False,geogratis
-Government of Ontario ,dataset,86c4668b-37fa-4f15-92a7-e85922489152,2023-11-01,2026-11-18,4,"[False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,86c4668b-37fa-4f15-92a7-e85922489152,2023-11-01,2026-12-09,4,"[False, False, False, False]",False,False,federated
 Government of Alberta ,dataset,86c50fc8-2bcd-4268-9466-f5cb010bc111,2022-03-30,2026-03-04,4,"[False, False, False, False]",False,False,fgp
 Natural Resources Canada ,dataset,86c5737d-df2c-5df6-b193-7dc6507c3fe9,2016-09-24,2022-03-14,4,"[False, False, False, False]",False,False,geogratis
 Statistics Canada ,dataset,86c6bd1f-ed9d-454f-b1fe-71fd420cd212,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
@@ -26392,7 +26392,7 @@ Natural Resources Canada ,dataset,8dab0b35-a469-58bf-84ee-3fd00aa69696,2016-09-2
 Global Affairs Canada ,info,8dabd429-de95-4499-8442-2a97be47f99d,2026-11-02,2026-11-16,10,"[False, False, False, False, False, False, False, False, False, False]",False,False,publication
 Impact Assessment Agency of Canada ,info,8dacf2aa-1fbe-4ce2-9dc6-686d10c4935a,2024-05-28,2024-05-30,2,"[False, False]",False,False,parliament_committee_deputy
 Public Health Agency of Canada ,info,8dad9271-31f4-48f7-b295-aeaa2f802cf3,2020-04-14,2020-04-14,20,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,publication
-Government of Alberta ,dataset,8dae0ffd-dbb7-46f7-89eb-efa64b2ce385,2018-06-27,2026-04-17,24,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,federated
+Government of Alberta ,dataset,8dae0ffd-dbb7-46f7-89eb-efa64b2ce385,2018-06-27,2026-12-09,25,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,federated
 Government of Alberta ,dataset,8db08fa3-a181-4d9b-b091-0f65270ff18b,2022-03-30,2026-03-04,5,"[False, False, False, False, False]",False,False,fgp
 Royal Canadian Mounted Police ,info,8db231c7-ea98-41c5-9eff-02877fc13720,2023-04-21,2026-07-20,2,"[False, False]",False,False,parliament_committee_deputy
 Statistics Canada ,dataset,8db2d0f9-8c61-4fdd-a65e-5f91b70e0963,2021-04-13,2024-06-07,5,"[False, False, False, False, False]",False,False,primary
@@ -26779,7 +26779,7 @@ Health Canada ,info,8fb2d580-6ccd-48cf-8655-349bfd7a98b2,2023-12-01,2023-12-02,2
 Environment and Climate Change Canada ,dataset,8fb91584-0bdf-4fc0-a1c6-dcbd9ca30fb9,2016-09-24,2022-02-21,21,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,primary
 Environment and Climate Change Canada ,dataset,8fb93948-8e64-4cc5-be22-32f24e1f3b9c,2022-10-14,2022-10-14,6,"[False, False, False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,8fba2120-11fa-4bf0-bc40-100cbaedae2d,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
-Environment and Climate Change Canada ,dataset,8fbd7b5e-0fbc-49c2-a4c9-8be758ae43b4,2024-08-15,2026-09-29,2,"[False, False]",False,False,primary
+Environment and Climate Change Canada ,dataset,8fbd7b5e-0fbc-49c2-a4c9-8be758ae43b4,2024-08-15,2026-12-08,3,"[False, False, False]",False,False,primary
 Fisheries and Oceans Canada ,dataset,8fbd81a4-ce4a-40e3-81f6-e2a5c44955de,2023-03-13,2026-09-24,4,"[False, False, False, False]",False,False,fgp
 Government of Saskatchewan ,dataset,8fbee1ca-740e-7bf2-25a0-9087b9687407,2023-04-22,2026-12-02,7,"[False, False, False, False, False, False, False]",False,False,fgp
 Statistics Canada ,dataset,8fbef2e8-843b-4619-b6f6-9a14ef3e8c57,2023-02-27,2024-05-15,5,"[False, False, False, False, False]",False,False,primary
@@ -26823,7 +26823,7 @@ Canada Revenue Agency ,dataset,8ffaf6e9-219f-4f91-a6e1-8cbc2fa3a719,2022-02-25,2
 Statistics Canada ,dataset,8ffc840b-9197-4528-898b-2cd1345dcb7d,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,8ffe0324-eb9d-4bb6-924c-642b7fec5aff,2023-10-13,2026-02-05,5,"[False, False, False, False, False]",False,False,primary
 Transportation Safety Board of Canada ,info,9004363c-9b4e-4886-9efa-4ee02d05c889,2019-08-01,2026-03-16,28,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,parliament_report
-Government of Alberta ,dataset,900787f2-0d0c-4ea6-9386-a308eea966eb,2023-05-17,2026-04-17,2,"[False, False]",False,False,federated
+Government of Alberta ,dataset,900787f2-0d0c-4ea6-9386-a308eea966eb,2023-05-17,2026-12-09,2,"[False, False]",False,False,federated
 Fisheries and Oceans Canada ,dataset,90081ffa-60fb-47d1-a1fe-c279e42dda47,2020-02-26,2026-03-24,4,"[False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,9008c839-f107-4b6c-9ce0-33d063de712e,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,900a5966-6f26-41b6-901e-825519e128c7,2023-12-19,2023-12-19,5,"[False, False, False, False, False]",False,False,primary
@@ -27004,7 +27004,7 @@ Global Affairs Canada ,info,90f82696-7da3-449d-963c-6b68f5d7c80e,2025-05-16,2025
 Government of Ontario ,dataset,90f8f3ad-9661-43b4-b13f-f75c1be9c35a,2025-09-17,2026-10-07,6,"[False, False, False, False, False, False]",False,False,fgp
 Statistics Canada ,dataset,90fa8670-1f0a-4dee-8fe0-4bf05a2d6b8b,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,90fb5403-d796-451b-af1d-887ecced53d2,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
-Government of New Brunswick ,dataset,90fb70ae-54d8-e520-97a6-42a9d96c0d4a,2026-01-28,2026-12-02,8,"[False, False, False, False, False, False, False, False]",False,False,federated
+Government of New Brunswick ,dataset,90fb70ae-54d8-e520-97a6-42a9d96c0d4a,2026-01-28,2026-12-09,8,"[False, False, False, False, False, False, False, False]",False,False,federated
 Transportation Safety Board of Canada ,info,90fc3c87-404d-4060-8765-a2ce4d1916c3,2019-09-27,2026-03-07,4,"[False, False, False, False]",False,False,publication
 Government of Yukon ,dataset,90fd98f3-f0d0-4acb-9489-ea94dca60f86,2025-09-17,2026-08-26,3,"[False, False, False]",False,False,federated
 Natural Resources Canada ,dataset,90fe728f-eb8b-4d6a-b179-b4646f6285cc,2016-09-25,2017-01-30,2,"[False, False]",False,False,geogratis
@@ -27439,7 +27439,7 @@ Government of Yukon ,dataset,9338bea3-702e-467b-9689-0bd97107dddb,2025-09-17,202
 Natural Resources Canada ,dataset,9339d32c-b71c-5685-adc8-aa696051102c,2016-09-25,2022-02-22,3,"[False, False, False]",False,False,geogratis
 Government of Alberta ,dataset,933a2c6f-8440-4cb3-8128-8e9950f3ead7,2022-03-30,2026-03-04,4,"[False, False, False, False]",False,False,fgp
 Statistics Canada ,dataset,933b7bea-ee8a-4798-87b6-ba6c60d59e4f,2023-05-08,2024-09-26,5,"[False, False, False, False, False]",False,False,primary
-Treasury Board of Canada Secretariat ,dataset,933c7f9d-deb0-4367-940d-06c38f494153,2019-02-11,2026-12-08,1,[True],True,True,primary
+Treasury Board of Canada Secretariat ,dataset,933c7f9d-deb0-4367-940d-06c38f494153,2019-02-11,2026-12-09,1,[True],True,True,primary
 Statistics Canada ,dataset,933da31c-8891-4954-a7ce-ba60442e24bb,2024-08-14,2024-08-14,5,"[False, False, False, False, False]",False,False,primary
 Health Canada ,info,933da5aa-2d87-4baa-b0eb-6f4417610e1f,2023-12-01,2023-12-02,2,"[False, False]",False,False,publication
 Treasury Board of Canada Secretariat ,dataset,933f8f6e-daee-4368-a7dc-4eadc8b5ecfa,2016-09-25,2019-08-09,4,"[False, False, False, False]",False,False,primary
@@ -28305,7 +28305,7 @@ Global Affairs Canada ,info,97ffe786-c9f4-4665-b2e4-a2510dd7ef1e,2024-08-23,2025
 Statistics Canada ,dataset,980237d3-4b93-49c9-825c-99a16cdc0b67,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Government of Alberta ,dataset,9803377c-97e4-49cd-a60b-7555b59659a8,2022-03-30,2026-04-17,19,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,federated
 Statistics Canada ,dataset,98044f66-8331-4d09-b8b4-16828a0d91c1,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
-Statistics Canada ,dataset,9805f335-bc86-4174-88fd-036b5bbad4cb,2021-04-13,2025-12-10,5,"[False, False, False, False, False]",False,False,primary
+Statistics Canada ,dataset,9805f335-bc86-4174-88fd-036b5bbad4cb,2021-04-13,2026-12-09,5,"[False, False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,9807f8eb-9069-436b-8cbb-4320a5fcc756,2018-06-25,2022-02-21,8,"[False, False, False, False, False, False, False, False]",False,False,primary
 National Defence ,dataset,98081802-a765-4656-bab0-d87b6afa5da2,2022-06-17,2025-05-12,1,[False],False,False,primary
 Statistics Canada ,dataset,98090830-1e11-435c-b6fb-8f139f3e6795,2016-09-25,2022-03-09,1,[False],False,False,primary
@@ -28411,7 +28411,7 @@ Global Affairs Canada ,info,98a8d74c-743a-4312-8ea3-c8ab9f946d2d,2026-04-02,2026
 Natural Resources Canada ,dataset,98a8d8e5-dd28-4a8b-a62a-2aa06c2d9fe2,2016-09-25,2017-01-30,2,"[False, False]",False,False,geogratis
 Natural Resources Canada ,dataset,98a92f8d-2792-41b9-b4a9-00a6483b8a9f,2016-09-25,2017-01-30,2,"[False, False]",False,False,geogratis
 Natural Resources Canada ,dataset,98a9c05f-4781-47d2-9e2c-fa71a4014945,2016-09-25,2017-01-30,2,"[False, False]",False,False,geogratis
-Treasury Board of Canada Secretariat ,dataset,98abeb62-7c76-4dfb-a134-1551f55ede55,2022-02-17,2026-12-08,5,"[False, False, False, False, True]",True,False,primary
+Treasury Board of Canada Secretariat ,dataset,98abeb62-7c76-4dfb-a134-1551f55ede55,2022-02-17,2026-12-09,5,"[False, False, False, False, True]",True,False,primary
 Natural Resources Canada ,dataset,98ac66d1-00e2-49c0-a582-d46140e78d23,2016-09-25,2017-01-30,2,"[False, False]",False,False,geogratis
 Government of Nova Scotia ,dataset,98adde39-a8c8-4094-f9c4-43a1b1909d54,2022-05-03,2026-04-17,8,"[False, False, False, False, False, False, False, False]",False,False,federated
 Natural Resources Canada ,dataset,98af79d7-d0de-425a-b70e-14cf5b526583,2016-09-25,2017-01-30,2,"[False, False]",False,False,geogratis
@@ -29958,7 +29958,7 @@ Statistics Canada ,dataset,a1a63522-454e-44a1-9a07-aa70a2d53e95,2023-02-20,2025-
 Natural Resources Canada ,dataset,a1aacd9b-a21b-5648-8a86-84a860a75110,2016-09-25,2022-03-14,4,"[False, False, False, False]",False,False,geogratis
 Government of Yukon ,dataset,a1abb3ec-185a-41a4-8c41-fe2a3da5428b,2025-09-17,2026-08-26,3,"[False, False, False]",False,False,federated
 Health Canada ,info,a1abf3db-d3b3-4f72-bb50-b125322ca365,2022-12-29,2022-12-29,2,"[False, False]",False,False,publication
-Public Services and Procurement Canada ,dataset,a1acb126-9ce8-40a9-b889-5da2b1dd20cb,2023-04-27,2026-12-08,12,"[False, False, False, False, False, False, False, False, False, False, False, False]",False,False,primary
+Public Services and Procurement Canada ,dataset,a1acb126-9ce8-40a9-b889-5da2b1dd20cb,2023-04-27,2026-12-09,12,"[False, False, False, False, False, False, False, False, False, False, False, False]",False,False,primary
 Government of British Columbia ,dataset,a1acf53f-e7e7-4be5-bc63-af25180a2807,2023-04-13,2026-04-17,2,"[False, False]",False,False,federated
 Health Canada ,info,a1b26b47-7364-4194-9f88-c6cb1e0ed4b5,2024-01-31,2024-02-02,2,"[False, False]",False,False,publication
 Natural Resources Canada ,dataset,a1b2e68a-c220-5f13-865e-b4ec248b72c8,2017-04-18,2021-01-11,4,"[False, False, False, False]",False,False,geogratis
@@ -30254,7 +30254,7 @@ Government of Alberta ,dataset,a32c4e8f-043a-4938-957d-ed3988035606,2022-03-29,2
 Transportation Safety Board of Canada ,info,a32cb1a8-699a-46cd-ab6b-028ed98715de,2024-01-08,2026-03-06,2,"[False, False]",False,False,publication
 Natural Resources Canada ,dataset,a32f729a-308a-5535-a5d7-1cfb7b9e1882,2016-09-25,2017-01-30,2,"[False, False]",False,False,geogratis
 Government and Municipalities of Québec ,dataset,a330a4d1-f635-4f75-89e2-ccb402388b21,2026-03-18,2026-05-27,5,"[False, False, False, False, False]",False,False,federated
-Government of Ontario ,dataset,a33275b4-5ac4-4347-a39c-62adc2b0d510,2022-05-11,2026-11-04,4,"[False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,a33275b4-5ac4-4347-a39c-62adc2b0d510,2022-05-11,2026-12-09,4,"[False, False, False, False]",False,False,federated
 Office of the Auditor General of Canada ,info,a336e3e0-3b41-4989-9aa5-e76d09c01407,2021-07-13,2024-11-21,12,"[False, False, False, False, False, False, False, False, False, False, False, False]",False,False,parliament_committee_deputy
 "Innovation, Science and Economic Development Canada ",dataset,a3371d23-f8f9-41ed-9aaa-11b6db5e54a9,2021-02-01,2024-11-20,6,"[False, False, False, False, False, False]",False,False,primary
 Health Canada ,info,a339f466-9f08-4d7c-997c-5d190dbe14b8,2022-10-06,2024-11-21,2,"[False, False]",False,False,parliament_committee
@@ -31081,7 +31081,7 @@ Statistics Canada ,dataset,a7618ff3-0537-4a3b-b2c7-1e9996d781fa,2018-06-27,2023-
 Statistics Canada ,dataset,a761c691-3bc5-41fd-87ee-80fc9df508d0,2023-11-08,2023-11-08,5,"[False, False, False, False, False]",False,False,primary
 Natural Resources Canada ,dataset,a7620c8d-dcd8-47e8-a1ea-0aa8e3f82fdd,2016-09-25,2017-01-30,2,"[False, False]",False,False,geogratis
 Statistics Canada ,dataset,a762fe1f-1ee9-478c-b1f3-4ffafd797f01,2016-09-25,2022-03-09,1,[False],False,False,primary
-Government of Ontario ,dataset,a763088c-018d-48b7-bf47-3027a8c725b8,2020-11-27,2026-11-11,19,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,fgp
+Government of Ontario ,dataset,a763088c-018d-48b7-bf47-3027a8c725b8,2020-11-27,2026-12-09,19,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,fgp
 Public Health Agency of Canada ,info,a76387c4-db62-490e-9b20-9b8961144003,2021-09-17,2024-11-21,2,"[False, False]",False,False,parliament_committee_deputy
 Natural Resources Canada ,dataset,a763e64a-f3e7-5dfc-b969-ff17b020d5d1,2016-09-25,2022-02-22,3,"[False, False, False]",False,False,geogratis
 Government of New Brunswick ,dataset,a7655c45-e993-a767-f4c7-3bdcc5406177,2026-01-28,2026-01-28,13,"[False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,fgp
@@ -31721,7 +31721,7 @@ Natural Resources Canada ,dataset,aac28b8a-737c-448b-badb-43c409ae4810,2016-09-2
 Statistics Canada ,dataset,aac30d60-4fb9-437f-bbac-9ba5a62a43a8,2016-09-25,2022-02-21,1,[False],False,False,primary
 Canada Revenue Agency ,dataset,aac45a95-fc4f-4834-bd14-dfa4899a9a56,2025-11-19,2025-11-19,2,"[True, True]",True,True,primary
 Communications Security Establishment Canada ,info,aac5b202-438a-4550-b61c-69f4f9b645ad,2022-04-13,2023-03-01,2,"[False, False]",False,False,publication
-Government of Ontario ,dataset,aac6695e-a8c0-4e0b-ae47-55f3a840ec21,2024-01-31,2026-11-11,4,"[False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,aac6695e-a8c0-4e0b-ae47-55f3a840ec21,2024-01-31,2026-12-09,4,"[False, False, False, False]",False,False,federated
 Statistics Canada ,dataset,aac712ee-d623-404d-8c24-467e30a4c97e,2016-09-25,2022-03-09,1,[False],False,False,primary
 Natural Resources Canada ,dataset,aac72bb2-237d-5f38-af9f-102d6bc34d1c,2016-09-25,2022-02-22,2,"[False, False]",False,False,geogratis
 Government and Municipalities of Québec ,dataset,aac77691-7bfd-40fb-9f1c-af71b8270fa8,2020-09-14,2026-05-27,5,"[False, False, False, False, False]",False,False,fgp
@@ -34011,7 +34011,7 @@ Statistics Canada ,dataset,b6e35b8e-80e9-43dd-b4ed-907fe6759840,2020-03-05,2025-
 Natural Resources Canada ,dataset,b6e6eadf-ae93-5145-aa05-ad1a9ec3520a,2016-09-25,2022-02-22,2,"[False, False]",False,False,geogratis
 Natural Resources Canada ,dataset,b6e87ab9-e773-5335-b4e6-c81714d9ddf0,2016-09-25,2022-02-22,3,"[False, False, False]",False,False,geogratis
 Statistics Canada ,dataset,b6e8850c-4516-4652-9b1f-3bd7f17ba310,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
-Government of Ontario ,dataset,b6ea63a0-e952-4ed1-b1fe-544456dc4897,2020-11-27,2026-12-02,4,"[False, False, False, False]",False,False,fgp
+Government of Ontario ,dataset,b6ea63a0-e952-4ed1-b1fe-544456dc4897,2020-11-27,2026-12-09,6,"[False, False, False, False, False, False]",False,False,fgp
 Government of Yukon ,dataset,b6ead823-c347-476f-988c-2db5cba36a66,2025-09-17,2026-12-02,2,"[False, False]",False,False,federated
 Government of British Columbia ,dataset,b6ec4d0d-b89a-49cd-b455-62511314bee9,2020-04-24,2026-01-28,2,"[False, False]",False,False,fgp
 Natural Resources Canada ,dataset,b6ed22dd-153b-4e2d-911e-083ad0f6d0b3,2016-09-25,2017-01-30,2,"[False, False]",False,False,geogratis
@@ -34483,7 +34483,7 @@ Administrative Tribunals Support Service of Canada ,dataset,b94cc077-a2b8-4ab9-8
 Health Canada ,info,b94e3655-40c2-4653-8d34-ea7ea96be7ee,2022-09-26,2022-09-26,2,"[False, False]",False,False,publication
 Office of the Auditor General of Canada ,info,b94e4c92-19fa-40d7-ad06-369d575972e0,2024-12-18,2024-12-18,4,"[False, False, False, False]",False,False,publication
 Natural Resources Canada ,dataset,b94ec937-0e09-4ce1-92f4-062e9df83bcf,2016-09-25,2017-01-30,2,"[False, False]",False,False,geogratis
-Government of Ontario ,dataset,b94f3a8a-7af1-4414-87fe-9e9c226e134a,2023-11-01,2026-12-02,4,"[False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,b94f3a8a-7af1-4414-87fe-9e9c226e134a,2023-11-01,2026-12-09,4,"[False, False, False, False]",False,False,federated
 Treasury Board of Canada Secretariat ,dataset,b94ff2b5-9adc-4951-ab07-c7430dee01d2,2018-06-14,2018-06-14,1,[False],False,False,primary
 Fisheries and Oceans Canada ,dataset,b9501839-dde6-4098-b490-37214a842cfc,2021-01-25,2026-03-24,9,"[False, False, False, False, False, False, False, False, False]",False,False,fgp
 Canadian Heritage ,info,b951fbcc-54ff-4c03-9c19-2c8ddc46566c,2021-09-13,2021-09-13,2,"[False, False]",False,False,parliament_committee
@@ -34607,7 +34607,7 @@ Employment and Social Development Canada ,dataset,b9f150d7-d55d-445c-994e-269f1a
 Government of Alberta ,dataset,b9f155bf-69b4-4ad0-b6c0-7c7ea033c3ba,2022-03-30,2026-04-17,4,"[False, False, False, False]",False,False,federated
 Parks Canada ,dataset,b9f21e91-d34d-4730-8195-edf051121e9d,2018-06-05,2024-12-09,2,"[True, True]",True,True,primary
 Statistics Canada ,dataset,b9f3e088-b22a-405a-82dd-50ab4650dbd5,2020-09-22,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
-Treasury Board of Canada Secretariat ,dataset,b9f51ef4-4605-4ef2-8231-62a2edda1b54,2017-02-20,2026-12-08,8,"[True, True, False, False, False, False, False, False]",True,False,primary
+Treasury Board of Canada Secretariat ,dataset,b9f51ef4-4605-4ef2-8231-62a2edda1b54,2017-02-20,2026-12-09,8,"[True, True, False, False, False, False, False, False]",True,False,primary
 Government of British Columbia ,dataset,b9f74385-e5b2-4c84-a049-ce2f5d207338,2020-04-24,2026-01-28,2,"[False, False]",False,False,fgp
 Government and Municipalities of Québec ,dataset,b9f97b6a-0b5c-4930-9240-501ebe8c0a55,2020-09-14,2026-05-27,5,"[False, False, False, False, False]",False,False,fgp
 Fisheries and Oceans Canada ,info,b9faba87-b4e7-465e-9bc5-8c21223db5b3,2021-10-12,2021-10-12,2,"[False, False]",False,False,parliament_committee
@@ -34664,7 +34664,7 @@ Statistics Canada ,dataset,ba442c51-daa4-4694-a25b-c99cdc77e4d4,2021-06-01,2025-
 Public Health Agency of Canada ,info,ba481eaf-ae38-4924-b6f8-dbbb9f449840,2019-02-11,2019-02-11,4,"[False, False, False, False]",False,False,publication
 Office of the Commissioner of Official Languages ,info,ba4892b3-90d8-4123-9fd1-0eb6594a2f35,2025-12-18,2025-12-18,1,[False],False,False,parliament_committee
 Statistics Canada ,dataset,ba496d14-1c52-4c97-9721-30524d51d623,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
-Statistics Canada ,dataset,ba4b40be-8f08-4910-b4ba-8557676a0c81,2019-11-18,2025-12-09,5,"[False, False, False, False, False]",False,False,primary
+Statistics Canada ,dataset,ba4b40be-8f08-4910-b4ba-8557676a0c81,2019-11-18,2026-12-09,5,"[False, False, False, False, False]",False,False,primary
 Natural Resources Canada ,dataset,ba4bfd5e-e4b8-4f5d-88c0-195081d40086,2016-09-25,2017-01-30,2,"[False, False]",False,False,geogratis
 Natural Resources Canada ,dataset,ba4e7a8f-f1e3-4fbf-8a35-f8b6b45292fe,2016-09-25,2017-01-30,2,"[False, False]",False,False,geogratis
 Government of Yukon ,dataset,ba4ea4c0-c755-439c-86d6-50b22a84e7b3,2025-09-17,2026-12-02,5,"[False, False, False, False, False]",False,False,fgp
@@ -34891,7 +34891,7 @@ Government of Yukon ,dataset,bb64d26f-84a8-4852-b3f6-2abab18199c7,2026-06-17,202
 Natural Resources Canada ,dataset,bb65122c-d958-5a5c-955d-1b69df5995b9,2016-09-25,2022-02-22,1,[False],False,False,geogratis
 Health Canada ,info,bb65518f-6462-44d7-ac47-7932d3e52506,2020-05-01,2020-05-01,2,"[False, False]",False,False,publication
 Health Canada ,info,bb662bb8-1e2c-492f-9afb-86e8f5d943c2,2023-02-01,2023-02-01,2,"[False, False]",False,False,publication
-Statistics Canada ,dataset,bb66787c-9509-456d-bd72-5016abdf39c5,2018-06-27,2026-12-08,5,"[False, False, False, False, False]",False,False,primary
+Statistics Canada ,dataset,bb66787c-9509-456d-bd72-5016abdf39c5,2018-06-27,2026-12-09,5,"[False, False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,bb69e7c9-2491-4687-b981-b263d866cc70,2021-03-25,2026-11-04,5,"[False, False, False, False, False]",False,False,primary
 Canadian Nuclear Safety Commission ,info,bb6a831d-633f-48ae-a66e-8ca550ff9aa6,2024-11-27,2024-12-17,1,[False],False,False,publication
 Government of Alberta ,dataset,bb6c3ed0-2b0f-46c0-ac06-d670037fedef,2024-12-11,2026-04-17,2,"[False, False]",False,False,federated
@@ -35070,7 +35070,7 @@ Government of Yukon ,dataset,bc536542-49ae-4603-bb7b-d95afe8eef19,2025-09-17,202
 Government of British Columbia ,dataset,bc53b7c8-b137-4e2c-91a9-1d5c87c8a186,2023-04-13,2026-04-17,2,"[False, False]",False,False,federated
 Health Canada ,info,bc5513ac-e278-4974-aad9-d8348dce1aa0,2023-02-01,2023-02-01,2,"[False, False]",False,False,publication
 Natural Resources Canada ,dataset,bc552e58-50d8-52b7-bb46-6eb52a5b0106,2016-09-25,2022-02-22,22,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,geogratis
-Statistics Canada ,dataset,bc557543-0126-42a4-8027-b3012bcad258,2018-06-27,2025-12-11,5,"[False, False, False, False, False]",False,False,primary
+Statistics Canada ,dataset,bc557543-0126-42a4-8027-b3012bcad258,2018-06-27,2026-12-09,5,"[False, False, False, False, False]",False,False,primary
 Government of Ontario ,dataset,bc55acfd-9078-4b84-b6ab-d98af5c36018,2021-01-27,2026-04-17,3,"[False, False, False]",False,False,federated
 Statistics Canada ,dataset,bc5737ff-5403-46ed-9bb7-ec97a81f2674,2018-06-27,2026-01-09,5,"[False, False, False, False, False]",False,False,primary
 Canadian Food Inspection Agency ,dataset,bc57859d-9fb0-4b24-b743-dd289a9e3c85,2021-02-05,2026-03-31,4,"[False, False, False, False]",False,False,primary
@@ -36011,6 +36011,7 @@ Natural Resources Canada ,dataset,c1419e6b-9452-5796-b755-e1b2d70c5382,2016-09-2
 Government of Alberta ,dataset,c14225ba-9af5-40ad-aefa-cfbb85b12214,2018-06-27,2026-09-16,4,"[False, False, False, False]",False,False,federated
 Statistics Canada ,dataset,c14251f5-2b1a-445d-a23e-2951f5e16d09,2019-04-17,2024-07-31,5,"[False, False, False, False, False]",False,False,primary
 Canada Energy Regulator ,dataset,c14358a3-a1b0-417b-8abd-34c0cb109135,2020-11-23,2020-11-23,4,"[False, False, False, False]",False,False,primary
+Environment and Climate Change Canada ,dataset,c144bea3-327e-48c1-a42b-6659b86cf862,2026-12-08,2026-12-08,6,"[False, False, False, False, False, False]",False,False,fgp
 Government of Ontario ,dataset,c14b7d2b-7c42-4727-92c6-99f140ed3a57,2020-11-27,2026-10-07,6,"[False, False, False, False, False, False]",False,False,fgp
 Natural Resources Canada ,dataset,c14c24e5-da41-5a95-bfff-6c2841cc857f,2017-04-18,2021-01-11,6,"[False, False, False, False, False, False]",False,False,geogratis
 Government and Municipalities of Québec ,dataset,c14d1ead-6b64-4088-ba19-37376724f7cd,2020-09-14,2026-05-27,6,"[False, False, False, False, False, False]",False,False,fgp
@@ -36659,7 +36660,7 @@ Government of Yukon ,dataset,c4b1d497-3436-4e83-ac13-3e28822258ac,2026-06-17,202
 Natural Resources Canada ,dataset,c4b34270-f154-5074-babc-9a67bc96455f,2016-09-25,2022-03-14,2,"[False, False]",False,False,geogratis
 Health Canada ,info,c4b5809c-b78d-4bb0-8fdf-844ea550d2ef,2021-06-30,2021-06-30,2,"[False, False]",False,False,publication
 Government and Municipalities of Québec ,dataset,c4c5104e-1c44-40d8-862e-4019cf104d26,2020-09-11,2026-05-27,4,"[False, False, False, False]",False,False,federated
-Treasury Board of Canada Secretariat ,dataset,c4c5c7f1-bfa6-4ff6-b4a0-c164cb2060f7,2016-09-25,2026-12-07,10,"[False, False, False, True, True, True, True, True, False, False]",True,False,primary
+Treasury Board of Canada Secretariat ,dataset,c4c5c7f1-bfa6-4ff6-b4a0-c164cb2060f7,2016-09-25,2026-12-08,10,"[False, False, False, True, True, True, True, True, False, False]",True,False,primary
 Health Canada ,info,c4c5e924-f72f-4c8e-83a3-e588dd4d43ca,2024-01-31,2024-02-02,3,"[False, False, False]",False,False,publication
 Statistics Canada ,dataset,c4c79395-a0d9-4f32-a5ad-040fde9b292a,2025-03-14,2026-11-16,5,"[False, False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,c4c832ca-c54b-44a8-86b2-61076ddf08e1,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
@@ -37597,7 +37598,7 @@ Natural Resources Canada ,dataset,c9ce139c-38d9-5432-ac6c-fd846b883e38,2016-09-2
 Fisheries and Oceans Canada ,dataset,c9ce635c-a6e6-430b-95da-62241d03ceba,2024-06-17,2026-03-24,3,"[False, False, False]",False,False,fgp
 Parks Canada ,dataset,c9cea2ce-ab00-4a5c-a2f9-df07a4793662,2020-02-28,2024-11-20,2,"[False, False]",False,False,primary
 Statistics Canada ,dataset,c9d055d1-479e-4f15-9663-2b4685aac9de,2018-06-27,2026-11-30,5,"[False, False, False, False, False]",False,False,primary
-Government of Ontario ,dataset,c9d3b9a3-45fe-45ad-a687-a2569ea507ba,2021-01-27,2026-09-16,6,"[False, False, False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,c9d3b9a3-45fe-45ad-a687-a2569ea507ba,2021-01-27,2026-12-09,6,"[False, False, False, False, False, False]",False,False,federated
 Fisheries and Oceans Canada ,dataset,c9d45753-5820-4fa2-a1d1-55e3bf8e68f3,2017-08-28,2026-03-24,10,"[False, False, False, False, False, False, False, False, False, False]",False,False,fgp
 Government of Nova Scotia ,dataset,c9d4d126-647a-9d2e-bdad-949c58338708,2022-05-03,2026-04-17,8,"[False, False, False, False, False, False, False, False]",False,False,federated
 Natural Resources Canada ,dataset,c9d64df0-8893-11e0-9b9e-6cf049291510,2016-09-25,2022-03-14,4,"[False, False, False, False]",False,False,geogratis
@@ -38119,7 +38120,7 @@ Public Health Agency of Canada ,info,cc3b6ebd-eb3a-45b4-8ecd-213203e0d941,2020-0
 Environment and Climate Change Canada ,dataset,cc3c0551-1bf7-47cf-9510-f2df2de55730,2023-12-18,2025-07-21,6,"[False, False, False, False, False, False]",False,False,fgp
 Natural Resources Canada ,dataset,cc3d6729-16bb-5cd5-906c-99e530f9ae36,2016-09-25,2022-02-22,2,"[False, False]",False,False,geogratis
 Parks Canada ,dataset,cc3d7dc6-db8a-4bd8-85e5-4244452cbf7a,2018-04-16,2024-12-09,2,"[True, True]",True,True,primary
-Fisheries and Oceans Canada ,dataset,cc3e54d1-354a-4b03-8188-db64a79b7491,2025-05-26,2026-03-24,9,"[False, False, False, False, False, False, False, False, False]",False,False,fgp
+Fisheries and Oceans Canada ,dataset,cc3e54d1-354a-4b03-8188-db64a79b7491,2025-05-26,2026-12-08,13,"[False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,fgp
 Government and Municipalities of Québec ,dataset,cc3ec1dc-d751-4e5c-b99f-e701de7cc211,2025-09-24,2026-09-09,5,"[False, False, False, False, False]",False,False,federated
 Government and Municipalities of Québec ,dataset,cc3fbf3d-f93c-479d-a807-9ae042721aba,2020-09-11,2026-05-27,3,"[False, False, False]",False,False,federated
 Statistics Canada ,dataset,cc425221-b5b6-465b-8c6c-0998271b9a42,2023-05-08,2026-07-28,5,"[False, False, False, False, False]",False,False,primary
@@ -39639,7 +39640,7 @@ Government of Nova Scotia ,dataset,d3b5838c-706a-0459-2236-57d73cc527d2,2022-04-
 Statistics Canada ,dataset,d3b5a6c0-f80b-403a-a9de-b4adf755fc25,2018-06-27,2025-01-24,5,"[False, False, False, False, False]",False,False,primary
 Health Canada ,info,d3b75046-a6a8-4180-8de8-d6b66ef71554,2024-06-25,2024-06-25,2,"[False, False]",False,False,publication
 Statistics Canada ,dataset,d3b7f30f-6187-4961-84d2-fece3be561ea,2018-06-27,2023-08-14,5,"[False, False, False, False, False]",False,False,primary
-Government of Ontario ,dataset,d3bb068f-39e1-4b2e-8586-9f3d1e0d9465,2025-10-29,2026-05-13,6,"[False, False, False, False, False, False]",False,False,fgp
+Government of Ontario ,dataset,d3bb068f-39e1-4b2e-8586-9f3d1e0d9465,2025-10-29,2026-12-09,4,"[False, False, False, False]",False,False,fgp
 Natural Resources Canada ,dataset,d3bb6a80-8893-11e0-a448-6cf049291510,2016-09-25,2022-03-14,4,"[False, False, False, False]",False,False,geogratis
 Statistics Canada ,dataset,d3bc228f-34ae-48e3-9c8b-546753a7d519,2016-09-25,2022-03-09,1,[False],False,False,primary
 Public Health Agency of Canada ,info,d3bda2c3-0ca4-4768-a09d-9322e3b47ac0,2020-05-11,2021-09-24,2,"[False, False]",False,False,publication
@@ -39782,7 +39783,7 @@ Shared Services Canada ,info,d45f1583-b404-423d-89e8-8ccf4ef41e36,2026-05-12,202
 Communications Security Establishment Canada ,info,d461370f-e6dc-4cfb-b027-b197e015b4c2,2025-02-03,2025-02-03,2,"[False, False]",False,False,publication
 Government of Alberta ,dataset,d46461e9-d38f-4b06-8e6d-414cea90a455,2018-06-27,2026-06-24,3,"[False, False, False]",False,False,federated
 Government of Alberta ,dataset,d4656d05-acfd-4cbc-a73e-bcc8681eefe6,2022-03-29,2026-03-04,4,"[False, False, False, False]",False,False,fgp
-Government of Ontario ,dataset,d46a91b9-727d-45d6-9e8c-e2b3b265ea5d,2020-11-27,2026-10-07,10,"[False, False, False, False, False, False, False, False, False, False]",False,False,fgp
+Government of Ontario ,dataset,d46a91b9-727d-45d6-9e8c-e2b3b265ea5d,2020-11-27,2026-12-09,8,"[False, False, False, False, False, False, False, False]",False,False,fgp
 Government of Yukon ,dataset,d46aa927-6d01-47b6-84fc-11d53bd805a1,2025-09-17,2026-08-26,3,"[False, False, False]",False,False,federated
 Health Canada ,info,d46cb023-0f84-4387-a3ee-e89deb2d9b11,2024-03-28,2024-03-30,2,"[False, False]",False,False,publication
 Health Canada ,info,d46ffb51-902a-4a3b-8135-8043a4646029,2022-06-07,2022-06-07,2,"[False, False]",False,False,publication
@@ -40102,7 +40103,7 @@ Natural Resources Canada ,dataset,d5fcddf4-0392-5b62-bf8c-a3238cdcebc4,2017-04-1
 Parks Canada ,dataset,d5fd45b9-7c70-4339-a68b-e60d7cbf42e8,2018-04-06,2024-12-09,1,[True],True,True,primary
 Environment and Climate Change Canada ,dataset,d5fe01ba-9315-4ab0-9083-abec447daa27,2019-02-21,2024-06-08,5,"[False, False, False, False, False]",False,False,primary
 National Defence ,dataset,d5ff6db3-831b-488d-8f10-64b690386fe0,2024-03-22,2026-04-09,1,[False],False,False,primary
-Statistics Canada ,dataset,d5ffb2fb-3607-4bda-8f74-2f7b264a9a85,2018-06-27,2026-12-08,5,"[False, False, False, False, False]",False,False,primary
+Statistics Canada ,dataset,d5ffb2fb-3607-4bda-8f74-2f7b264a9a85,2018-06-27,2026-12-09,5,"[False, False, False, False, False]",False,False,primary
 Global Affairs Canada ,info,d60133f7-0680-4a8c-8733-c3cf0d4d4846,2026-02-27,2026-12-07,1,[False],False,False,publication
 Parks Canada ,dataset,d602fbd0-0159-414e-9ea5-72c3127340d9,2018-04-12,2024-12-09,1,[True],True,True,primary
 Natural Resources Canada ,dataset,d603d3de-8893-11e0-9d21-6cf049291510,2016-09-25,2022-03-14,4,"[False, False, False, False]",False,False,geogratis
@@ -40372,7 +40373,7 @@ Public Health Agency of Canada ,dataset,d76f0b1f-fd06-4cab-899b-6d971fd6027a,201
 Agriculture and Agri-Food Canada ,info,d7717a20-142b-48e6-be29-02ea1aaf0b52,2020-11-06,2024-11-20,2,"[False, False]",False,False,publication
 Global Affairs Canada ,info,d772a9a4-4969-40f1-a84e-346832a309b5,2026-02-24,2026-12-07,7,"[False, False, False, False, False, False, False]",False,False,publication
 Natural Resources Canada ,dataset,d77405b0-8893-11e0-b21a-6cf049291510,2016-09-25,2022-03-14,4,"[False, False, False, False]",False,False,geogratis
-Government of Ontario ,dataset,d7750fd8-368b-479e-9c5d-4b9834340960,2021-01-27,2026-09-16,4,"[False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,d7750fd8-368b-479e-9c5d-4b9834340960,2021-01-27,2026-12-09,4,"[False, False, False, False]",False,False,federated
 Natural Resources Canada ,dataset,d7752323-85e4-481c-a736-249035dcceef,2016-09-25,2017-01-30,2,"[False, False]",False,False,geogratis
 Government of Yukon ,dataset,d777e81f-d700-4486-8d2a-aff00c034827,2025-09-17,2026-12-02,5,"[False, False, False, False, False]",False,False,fgp
 Canadian Security Intelligence Service ,dataset,d77a24fe-eb38-4d02-8e00-32148a708b11,2016-09-25,2025-01-04,1,[False],False,False,primary
@@ -40566,6 +40567,7 @@ Public Service Commission of Canada ,info,d84be067-d494-4f28-b0cf-61b03f3f7e0c,2
 Department of Justice Canada ,info,d84c02db-a60f-4840-a5d9-e57f31612319,2021-07-07,2023-05-17,2,"[False, False]",False,False,publication
 Public Health Agency of Canada ,info,d84ca03c-992f-4b5b-ae49-67717b55f790,2020-01-24,2020-01-24,36,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,publication
 Government of Yukon ,dataset,d84d0f9f-fb55-44e1-b481-58eb88a75c59,2025-09-17,2026-08-26,5,"[False, False, False, False, False]",False,False,fgp
+Royal Canadian Mounted Police ,info,d84d5fdc-732e-4769-baa3-6b6dc34ee8f0,2026-12-08,2026-12-08,2,"[False, False]",False,False,parliament_report
 Health Canada ,info,d84fcbcf-4bff-4b5f-9cd5-41a86d05b78e,2022-07-25,2024-11-20,2,"[False, False]",False,False,parliament_committee_deputy
 Statistics Canada ,dataset,d851a99c-b59f-499a-8999-3b8ab145c921,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Natural Resources Canada ,dataset,d851e291-8893-11e0-beac-6cf049291510,2016-09-25,2022-03-14,4,"[False, False, False, False]",False,False,geogratis
@@ -40700,7 +40702,7 @@ Natural Resources Canada ,dataset,d8f19df3-cdec-479b-9584-27f3ac12b665,2016-09-2
 Health Canada ,info,d8f1d077-9a73-4ab1-9bd5-af8a02a11d62,2021-09-09,2021-09-09,2,"[False, False]",False,False,publication
 Impact Assessment Agency of Canada ,info,d8f4f2f3-0b64-4d54-8661-6219a0315a47,2022-06-14,2025-08-20,12,"[False, False, False, False, False, False, False, False, False, False, False, False]",False,False,publication
 Statistics Canada ,dataset,d8f63081-a0ee-48f9-9fb4-32da0de7e74d,2025-03-21,2025-03-21,5,"[False, False, False, False, False]",False,False,primary
-Treasury Board of Canada Secretariat ,dataset,d8f85d91-7dec-4fd1-8055-483b77225d8b,2016-09-25,2026-12-08,11,"[False, True, True, True, False, False, False, False, False, False, True]",True,False,primary
+Treasury Board of Canada Secretariat ,dataset,d8f85d91-7dec-4fd1-8055-483b77225d8b,2016-09-25,2026-12-09,11,"[False, True, True, True, False, False, False, False, False, False, True]",True,False,primary
 Government of Yukon ,dataset,d8fa4761-83e1-48e5-b069-65201b7d6018,2025-09-17,2026-08-26,3,"[False, False, False]",False,False,federated
 Natural Resources Canada ,dataset,d8fa9a38-c4df-442a-8319-9bbcbdc29060,2019-09-20,2026-10-21,10,"[False, False, False, False, False, False, False, False, False, False]",False,False,fgp
 Global Affairs Canada ,info,d8fb12db-0f3a-487f-baad-7ed76911c91a,2024-12-27,2025-10-08,14,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,publication
@@ -42256,7 +42258,7 @@ Global Affairs Canada ,info,e07da062-519a-43f7-a38b-82976679782a,2026-01-09,2026
 Government of Saskatchewan ,dataset,e07e5bb8-1910-6090-a0df-a81aeaaf439a,2023-04-21,2026-10-21,7,"[False, False, False, False, False, False, False]",False,False,fgp
 Public Services and Procurement Canada ,dataset,e07f566f-fb09-44b0-bd41-5edd897a2f90,2024-06-11,2026-11-17,4,"[False, False, False, False]",False,False,primary
 Natural Resources Canada ,dataset,e080857a-ecf9-5251-a2b0-88575c9ebbd1,2016-09-26,2017-01-30,2,"[False, False]",False,False,geogratis
-Government of Ontario ,dataset,e083d20d-8a6d-4864-8c88-21a8fd03949c,2022-05-11,2026-11-04,4,"[False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,e083d20d-8a6d-4864-8c88-21a8fd03949c,2022-05-11,2026-12-09,4,"[False, False, False, False]",False,False,federated
 Statistics Canada ,dataset,e084cd0a-d72c-4018-9140-72bba9d72c75,2017-11-29,2022-02-23,3,"[False, False, False]",False,False,primary
 Government of Manitoba ,dataset,e08513e3-7ca3-8812-7724-1c69f278b29c,2025-06-18,2026-12-02,1,[False],False,False,fgp
 Natural Resources Canada ,dataset,e08641de-8893-11e0-9c82-6cf049291510,2016-09-26,2022-03-14,4,"[False, False, False, False]",False,False,geogratis
@@ -42325,11 +42327,11 @@ Natural Resources Canada ,dataset,e0cac4f0-8893-11e0-942a-6cf049291510,2016-09-2
 Statistics Canada ,dataset,e0cd9b51-6679-46b4-976d-a92d6b353b20,2022-12-19,2025-12-19,5,"[False, False, False, False, False]",False,False,primary
 Global Affairs Canada ,info,e0cf1fde-e7f4-455d-b30a-7d121b43e038,2026-03-12,2026-12-07,2,"[False, False]",False,False,publication
 Government of Yukon ,dataset,e0d0b610-487d-405c-9d78-88d438737a80,2025-09-17,2026-08-26,3,"[False, False, False]",False,False,federated
-Treasury Board of Canada Secretariat ,dataset,e0d1f0bf-699f-437e-805d-4aaa428f96b8,2022-09-22,2026-12-08,5,"[True, False, False, False, False]",True,False,primary
+Treasury Board of Canada Secretariat ,dataset,e0d1f0bf-699f-437e-805d-4aaa428f96b8,2022-09-22,2026-12-09,5,"[True, False, False, False, False]",True,False,primary
 Health Canada ,info,e0d30160-ff74-4e94-9efb-302b3414ec15,2023-03-28,2023-03-28,2,"[False, False]",False,False,publication
 Statistics Canada ,dataset,e0d3d657-de21-4737-93bd-b37b379d2fc1,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Health Canada ,info,e0d41bc2-771e-424f-afc6-a931b08b5e88,2022-10-31,2022-10-31,2,"[False, False]",False,False,publication
-Statistics Canada ,dataset,e0d5dd94-a753-4725-8f94-d3576299ae95,2018-06-27,2026-08-13,5,"[False, False, False, False, False]",False,False,primary
+Statistics Canada ,dataset,e0d5dd94-a753-4725-8f94-d3576299ae95,2018-06-27,2026-12-09,5,"[False, False, False, False, False]",False,False,primary
 Natural Resources Canada ,dataset,e0da8068-6f08-453f-9684-7d00cd6f6f93,2020-12-23,2024-11-20,1,[False],False,False,primary
 Natural Resources Canada ,dataset,e0db53a7-9c0c-516a-a0cd-42c7269c2157,2016-09-26,2022-02-22,2,"[False, False]",False,False,geogratis
 Natural Resources Canada ,dataset,e0db610b-97e4-50d1-ac71-57de37f18caf,2016-09-26,2022-02-22,1,[False],False,False,geogratis
@@ -42404,7 +42406,7 @@ Office of the Privacy Commissioner of Canada ,info,e1289a8d-dbbb-40ab-9714-da566
 Statistics Canada ,dataset,e1295486-e4fc-4c6c-95c5-b93150a0a6c8,2017-08-04,2022-02-23,4,"[False, False, False, False]",False,False,primary
 Natural Resources Canada ,dataset,e12990e7-91ad-55a0-98dc-5916d49a3aea,2016-09-26,2022-02-22,1,[False],False,False,geogratis
 Transportation Safety Board of Canada ,dataset,e12aeb59-f0d0-4d90-bb5f-e667a194fb56,2020-04-27,2026-11-30,22,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,primary
-Government of Ontario ,dataset,e12b6c1b-8319-429e-8440-50a7edf0d840,2021-01-27,2026-02-25,5,"[False, False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,e12b6c1b-8319-429e-8440-50a7edf0d840,2021-01-27,2026-12-09,5,"[False, False, False, False, False]",False,False,federated
 Agriculture and Agri-Food Canada ,dataset,e12bb583-ba4d-473d-a740-539dee3cbfa0,2016-09-26,2024-02-15,3,"[False, False, False]",False,False,fgp
 Government of British Columbia ,dataset,e12ecabf-05cb-440c-82e0-b3709877e472,2023-04-13,2026-04-17,2,"[False, False]",False,False,federated
 Government of British Columbia ,dataset,e1300bac-fe25-4121-9b5d-81aca8f27be3,2023-04-13,2026-04-17,3,"[False, False, False]",False,False,federated
@@ -43266,7 +43268,7 @@ Statistics Canada ,dataset,e5559c86-b748-41ac-b7b2-f7e62dbd46f6,2023-01-13,2025-
 Health Canada ,info,e55711d4-02b7-4664-8305-c0add090eb97,2023-09-01,2023-09-03,2,"[False, False]",False,False,publication
 Environment and Climate Change Canada ,dataset,e55959c6-ee52-46e9-9fb2-ef993f040ea6,2018-09-27,2026-09-01,9,"[False, False, False, False, False, False, False, False, False]",False,False,fgp
 Natural Resources Canada ,dataset,e55d6c70-8893-11e0-893f-6cf049291510,2016-09-26,2022-03-14,4,"[False, False, False, False]",False,False,geogratis
-Government of Ontario ,dataset,e560486a-61c2-4949-bd3c-799128518c4a,2021-01-27,2026-09-16,4,"[False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,e560486a-61c2-4949-bd3c-799128518c4a,2021-01-27,2026-12-09,4,"[False, False, False, False]",False,False,federated
 Health Canada ,info,e563aa9e-8ff7-46dc-90f4-c5b32cfb9719,2023-03-29,2023-03-29,2,"[False, False]",False,False,publication
 Natural Resources Canada ,dataset,e56534a1-8893-11e0-ad68-6cf049291510,2016-09-26,2022-03-14,4,"[False, False, False, False]",False,False,geogratis
 Statistics Canada ,dataset,e569c7c3-262e-43d5-873e-58ad765f08d7,2023-02-01,2025-01-24,5,"[False, False, False, False, False]",False,False,primary
@@ -44835,7 +44837,7 @@ Global Affairs Canada ,info,ecccd850-fd12-4f7c-963b-8be70209b9cb,2026-09-08,2026
 Statistics Canada ,dataset,eccd8a96-0c90-4c1c-ab16-bf41705f7829,2018-06-27,2026-05-25,5,"[False, False, False, False, False]",False,False,primary
 Communications Security Establishment Canada ,info,ecd0006b-4681-44c6-8f7d-7b138d4dda17,2022-04-13,2023-03-01,2,"[False, False]",False,False,publication
 Department of Justice Canada ,info,ecd04d83-aee3-4107-8fb6-5919527031f4,2023-01-27,2023-05-17,4,"[False, False, False, False]",False,False,publication
-Treasury Board of Canada Secretariat ,dataset,ecd1a913-47da-47fc-8f96-2432be420986,2020-01-12,2026-12-08,6,"[False, False, False, False, True, True]",True,False,primary
+Treasury Board of Canada Secretariat ,dataset,ecd1a913-47da-47fc-8f96-2432be420986,2020-01-12,2026-12-09,6,"[False, False, False, False, True, True]",True,False,primary
 Impact Assessment Agency of Canada ,info,ecd245f4-6d4d-4660-b478-7301fbbbfcb8,2025-06-06,2025-06-06,2,"[False, False]",False,False,parliament_report
 Government and Municipalities of Québec ,dataset,ecd2af68-731c-4896-be5f-55e58adaad0e,2020-09-11,2026-05-27,4,"[False, False, False, False]",False,False,federated
 Statistics Canada ,dataset,ecd47463-2611-4943-84c6-83cf3751b670,2016-09-26,2022-03-09,1,[False],False,False,primary
@@ -45200,7 +45202,7 @@ Statistics Canada ,dataset,ee9542f3-39c7-4300-b505-29da50f9af9d,2023-11-08,2023-
 Statistics Canada ,dataset,ee96b614-36e2-413a-8bfc-e205828e3897,2017-08-04,2022-02-23,5,"[False, False, False, False, False]",False,False,primary
 Natural Resources Canada ,dataset,ee96dfb0-8893-11e0-aee8-6cf049291510,2016-09-26,2022-03-14,4,"[False, False, False, False]",False,False,geogratis
 Public Services and Procurement Canada ,dataset,ee980903-5f14-4667-aa29-5ef3761fb591,2024-02-21,2026-07-24,4,"[False, False, False, False]",False,False,primary
-Treasury Board of Canada Secretariat ,dataset,ee9bd7e8-90a5-45db-9287-85c8cf3589b6,2019-06-24,2026-12-08,6,"[False, False, False, False, True, True]",True,False,primary
+Treasury Board of Canada Secretariat ,dataset,ee9bd7e8-90a5-45db-9287-85c8cf3589b6,2019-06-24,2026-12-09,6,"[False, False, False, False, True, True]",True,False,primary
 Government of Northwest Territories ,dataset,ee9ce40e-1ae4-2db0-354c-cf98289a563b,2023-04-05,2026-12-02,1,[False],False,False,federated
 Environment and Climate Change Canada ,dataset,ee9ee66d-dda9-4a49-9a41-b97ebaae137a,2019-03-22,2019-03-22,3,"[False, False, False]",False,False,primary
 Government of British Columbia ,dataset,eea00d0d-a3a6-4a32-b5cc-372359546ca9,2020-06-05,2026-01-28,5,"[False, False, False, False, False]",False,False,fgp
@@ -45745,7 +45747,7 @@ Environment and Climate Change Canada ,dataset,f12e387b-5c72-4358-9dc1-c58a1121e
 Government of Nova Scotia ,dataset,f12edf82-54a5-c0c7-6203-d86824961f3e,2022-05-03,2026-12-02,10,"[False, False, False, False, False, False, False, False, False, False]",False,False,federated
 Natural Resources Canada ,dataset,f12f30ac-491c-588a-9f10-0e3ef5940414,2016-09-26,2022-03-14,2,"[False, False]",False,False,geogratis
 Statistics Canada ,dataset,f130fd17-3382-4932-ae60-fb167d62dc58,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
-Treasury Board of Canada Secretariat ,dataset,f132b8a6-abad-43d6-b6ad-2301e778b1b6,2017-03-02,2026-12-08,6,"[True, True, False, False, False, False]",True,False,primary
+Treasury Board of Canada Secretariat ,dataset,f132b8a6-abad-43d6-b6ad-2301e778b1b6,2017-03-02,2026-12-09,6,"[True, True, False, False, False, False]",True,False,primary
 Natural Resources Canada ,dataset,f133d1ae-8893-11e0-8082-6cf049291510,2016-09-26,2022-03-14,4,"[False, False, False, False]",False,False,geogratis
 Natural Resources Canada ,dataset,f134038e-ba9f-5815-bebd-70f74bbda004,2016-09-26,2022-02-23,2,"[False, False]",False,False,geogratis
 Government and Municipalities of Québec ,dataset,f1341a6b-3741-47d8-9dfd-a8e68e0f88b5,2023-10-05,2026-12-02,5,"[False, False, False, False, False]",False,False,fgp
@@ -45986,7 +45988,7 @@ Health Canada ,info,f259559f-7f75-4a24-b675-859f0d8d7aea,2021-11-23,2021-11-23,2
 Global Affairs Canada ,info,f25aa8ef-4b70-4476-92d0-0ef5b318ca53,2024-05-09,2025-10-08,2,"[False, False]",False,False,publication
 Canadian Food Inspection Agency ,dataset,f25c3a49-839d-44f1-89c8-00c3e385b086,2026-10-07,2026-10-09,1,[True],True,True,primary
 Statistics Canada ,dataset,f25c57e9-8111-4a54-88b6-7e639c5d8477,2026-03-26,2026-03-26,5,"[False, False, False, False, False]",False,False,primary
-Government of Ontario ,dataset,f25e730a-0b31-44e5-8f86-78205be465a1,2022-05-11,2026-11-04,4,"[False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,f25e730a-0b31-44e5-8f86-78205be465a1,2022-05-11,2026-12-09,4,"[False, False, False, False]",False,False,federated
 Communications Security Establishment Canada ,info,f2609edd-0979-430e-b9ba-e1331ec566b8,2024-03-27,2024-03-29,2,"[False, False]",False,False,publication
 Canadian Space Agency ,info,f2635b2e-ff67-4e7e-a3e1-85d783814fb3,2019-12-18,2024-11-20,16,"[False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]",False,False,parliament_report
 Statistics Canada ,dataset,f263d40f-3965-4d79-b49d-182e00b339b9,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
@@ -46620,7 +46622,7 @@ Government of Ontario ,dataset,f5c4e4af-ddc5-4f54-a70b-8390e4a4268e,2022-03-29,2
 Statistics Canada ,dataset,f5c58af2-6595-4da9-a45a-03f932444cb3,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Natural Resources Canada ,dataset,f5c63b7b-7d05-49df-907a-910d178466d9,2017-05-15,2022-02-07,11,"[False, False, False, False, False, False, False, False, False, False, False]",False,False,fgp
 Parks Canada ,dataset,f5c897f1-f971-4219-98f5-6ce9e089f7e7,2018-04-18,2024-12-09,1,[True],True,True,primary
-Public Services and Procurement Canada ,dataset,f5c8a5a0-354d-455a-99ab-8276aa38032e,2016-09-26,2026-12-08,2,"[False, False]",False,False,primary
+Public Services and Procurement Canada ,dataset,f5c8a5a0-354d-455a-99ab-8276aa38032e,2016-09-26,2026-12-09,2,"[False, False]",False,False,primary
 Environment and Climate Change Canada ,dataset,f5cac6d2-ee6e-4a57-be61-141886a3ae3f,2018-07-03,2026-06-10,10,"[False, False, False, False, False, False, False, False, False, False]",False,False,primary
 Global Affairs Canada ,info,f5cb73f4-809a-4071-bff0-72e71b589fd9,2024-11-25,2025-10-08,4,"[False, False, False, False]",False,False,publication
 Statistics Canada ,dataset,f5cc8e92-9db3-4cf9-9032-bac1b32c5174,2025-09-29,2026-03-17,5,"[False, False, False, False, False]",False,False,primary
@@ -47432,7 +47434,7 @@ Health Canada ,info,fa14c31b-e85c-4132-94be-2762e6b9bcd5,2021-10-06,2021-10-06,2
 Canada Border Services Agency ,info,fa152a11-2343-4cde-aa7b-c3d67153a891,2016-09-23,2021-12-19,4,"[False, False, False, False]",False,False,publication
 Office of the Auditor General of Canada ,info,fa156452-be7c-4a0b-939e-3b9525becfce,2022-05-11,2024-11-20,10,"[False, False, False, False, False, False, False, False, False, False]",False,False,parliament_committee_deputy
 Atlantic Canada Opportunities Agency ,info,fa1586e7-f834-4c28-af13-a16a6cd8fe0f,2024-10-02,2024-10-03,2,"[False, False]",False,False,parliament_committee_deputy
-Statistics Canada ,dataset,fa19533a-6b4e-4aa0-b53b-9df71830f47a,2021-04-13,2025-12-09,5,"[False, False, False, False, False]",False,False,primary
+Statistics Canada ,dataset,fa19533a-6b4e-4aa0-b53b-9df71830f47a,2021-04-13,2026-12-09,5,"[False, False, False, False, False]",False,False,primary
 Government of Alberta ,dataset,fa1a46c5-e2fe-446d-8072-e06064b4350c,2022-03-30,2026-03-04,4,"[False, False, False, False]",False,False,fgp
 Statistics Canada ,dataset,fa1abf9b-e4d6-4eca-9be2-e2d9259585da,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Health Canada ,info,fa1be0ff-a494-4163-aedf-664b43d28eb0,2021-03-25,2021-03-25,2,"[False, False]",False,False,publication
@@ -47683,7 +47685,7 @@ Health Canada ,info,fb54d121-7805-4230-b5a4-967ac3cb74ef,2022-06-07,2022-06-07,2
 Natural Resources Canada ,dataset,fb554e5c-5d64-4a21-b9af-7cdfe9daee9c,2016-09-26,2017-01-30,2,"[False, False]",False,False,geogratis
 Administrative Tribunals Support Service of Canada ,dataset,fb55a0a8-4451-43d2-ab4f-819c34a00772,2020-09-17,2024-12-09,2,"[True, False]",True,False,primary
 Government of Alberta ,dataset,fb57ea21-5288-4dce-869c-9b27b915b249,2018-06-27,2026-05-27,2,"[False, False]",False,False,federated
-Government of Ontario ,dataset,fb5c5f98-6b8d-4a30-ba35-ad3ee810961d,2021-01-27,2026-09-16,4,"[False, False, False, False]",False,False,federated
+Government of Ontario ,dataset,fb5c5f98-6b8d-4a30-ba35-ad3ee810961d,2021-01-27,2026-12-09,4,"[False, False, False, False]",False,False,federated
 Natural Resources Canada ,info,fb63c85c-4d1c-45ea-94be-dda88a95c5b1,2021-07-05,2024-11-20,2,"[False, False]",False,False,parliament_committee
 Government of Alberta ,dataset,fb644f92-1b61-4e88-8e60-95f4e187acfe,2022-03-29,2026-03-04,4,"[False, False, False, False]",False,False,fgp
 Government of British Columbia ,dataset,fb64bc6f-4a96-4cc9-a4f4-f84578968ca6,2023-04-13,2026-04-17,2,"[False, False]",False,False,federated
@@ -48030,7 +48032,7 @@ Government of Nova Scotia ,dataset,fd4878a7-2756-beea-7062-011f49342d0c,2022-05-
 Government of Yukon ,dataset,fd495d65-8cf5-4bac-bbce-1348eceff55d,2025-09-17,2026-08-26,3,"[False, False, False]",False,False,federated
 Natural Resources Canada ,dataset,fd49b194-3bcc-565e-9022-88a921fa683b,2016-09-26,2017-01-30,2,"[False, False]",False,False,geogratis
 Global Affairs Canada ,info,fd4cac26-e12a-4a2e-875b-b946f0626911,2024-07-16,2025-10-08,2,"[False, False]",False,False,publication
-Government of Alberta ,dataset,fd4d584a-305e-432e-b2e8-60b11cc47973,2018-06-27,2026-11-04,2,"[False, False]",False,False,federated
+Government of Alberta ,dataset,fd4d584a-305e-432e-b2e8-60b11cc47973,2018-06-27,2026-12-09,2,"[False, False]",False,False,federated
 Statistics Canada ,dataset,fd4e1b73-57ec-45f1-93f8-d301fbaa2f10,2018-06-27,2023-03-30,5,"[False, False, False, False, False]",False,False,primary
 Statistics Canada ,dataset,fd4fd4ee-4179-45f3-a22d-00fee4673de8,2018-06-27,2023-01-17,5,"[False, False, False, False, False]",False,False,primary
 Canadian Food Inspection Agency ,dataset,fd506849-f400-4a3f-8a0f-63e73794fd57,2020-06-25,2026-01-01,1,[True],True,True,primary
