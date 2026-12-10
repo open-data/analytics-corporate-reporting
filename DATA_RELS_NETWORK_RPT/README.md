@@ -2,7 +2,7 @@
 
 <!-- RELATIONSHIP_NETWORK_REPORT_START -->
 [![Data Relationships Network Report](https://github.com/open-data/analytics-corporate-reporting/actions/workflows/data_rels_network_rpt.yml/badge.svg)](https://github.com/open-data/analytics-corporate-reporting/actions/workflows/data_rels_network_rpt.yml)
-![Last updated](https://img.shields.io/badge/last%20updated-2026--12--09-2f855a)
+![Last updated](https://img.shields.io/badge/last%20updated-2026--12--10-2f855a)
 
 [![Open in Flatdata Viewer](https://img.shields.io/badge/Open%20in%20Flatdata%20Viewer-FF00E8?style=for-the-badge&logo=github&logoColor=black)](https://flatgithub.com/open-data/analytics-corporate-reporting?filename=DATA_RELS_NETWORK_RPT/relationship_network_stats.csv)
 
@@ -10,31 +10,27 @@
 
 ## Current Summary
 
-- Last updated: `2026-12-09`
-- Departments with relationships: `18`
-- Source relationship edges: `65`
-- Expanded relationship edges: `65`
-- Rendered nodes across department charts: `91`
-- Package nodes: `55`
-- Resource nodes: `29`
-- External URL nodes: `7`
-- Cross-department resolved edges: `4`
-- Department chart files changed on this run: `0`
+- Last updated: `2026-12-10`
+- Departments with relationships: `6`
+- Source relationship edges: `27`
+- Expanded relationship edges: `27`
+- Rendered nodes across department charts: `35`
+- Package nodes: `26`
+- Resource nodes: `7`
+- External URL nodes: `2`
+- Cross-department resolved edges: `0`
+- Department chart files changed on this run: `3`
 
 ## Largest Department Networks
 
 | Department | Nodes | Source edges | Expanded edges | Connected departments |
 |---|---:|---:|---:|---|
-| tbs-sct | 17 | 8 | 8 | tbs-sct |
-| ec | 16 | 17 | 17 | ec |
-| isc-sac | 8 | 11 | 11 | isc-sac |
-| osfi-bsif | 7 | 4 | 4 | osfi-bsif |
-| esdc-edsc | 6 | 4 | 4 | esdc-edsc;tbs-sct |
-| pwgsc-tpsgc | 5 | 5 | 5 | pwgsc-tpsgc |
+| ec | 12 | 12 | 12 | ec |
+| tbs-sct | 8 | 3 | 3 | tbs-sct |
+| isc-sac | 6 | 7 | 7 | isc-sac |
 | cra-arc | 4 | 2 | 2 | cra-arc |
-| tc | 4 | 2 | 2 | tc |
-| cmc-mcc | 3 | 2 | 2 | cmc-mcc |
-| pch | 3 | 1 | 1 | pch |
+| vac-acc | 3 | 2 | 2 | vac-acc |
+| lac-bac | 2 | 1 | 1 | lac-bac |
 <!-- RELATIONSHIP_NETWORK_REPORT_END -->
 
 ## REPORT INFO

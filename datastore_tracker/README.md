@@ -23,8 +23,8 @@ config:
   theme: dark
 ---
 pie showData title Resource Validation Status
-    "success": 4342
-    "failure": 2901
+    "success": 1942
+    "failure": 838
 ```
 
 <!-- VALIDATION_STATUS_CHART_END -->
@@ -38,11 +38,11 @@ config:
   theme: dark
 ---
 pie showData title Resource View Types
-    "datatables_view": 4076
-    "text_view": 217
-    "image_view": 4
-    "openapi_view": 4
-    "power_bi_view": 4
+    "datatables_view": 1836
+    "text_view": 72
+    "openapi_view": 2
+    "power_bi_view": 2
+    "image_view": 1
 ```
 
 <!-- RESOURCE_VIEW_TYPES_CHART_END -->
@@ -51,54 +51,47 @@ pie showData title Resource View Types
 <!-- RESOURCE_COUNTS_START -->
 | url_host | owner | resource_count |
 |---|---|---|
-| od-do.agr.gc.ca | aafc-aac | 25 |
+| od-do.agr.gc.ca | aafc-aac | 3 |
 | open.canada.ca | aafc-aac | 2 |
-| open.canada.ca | atssc-scdata | 4 |
-| open.canada.ca | cbsa-asfc | 6 |
-| open.canada.ca | cer-rec | 3 |
-| open.canada.ca | cfia-acia | 226 |
+| open.canada.ca | cbsa-asfc | 4 |
+| open.canada.ca | cer-rec | 2 |
+| open.canada.ca | cfia-acia | 95 |
 | open.canada.ca | cic | 1 |
-| open.canada.ca | cnsc-ccsn | 30 |
-| open.canada.ca | cra-arc | 647 |
+| open.canada.ca | cnsc-ccsn | 22 |
+| open.canada.ca | cra-arc | 364 |
 | open.canada.ca | crtc | 2 |
 | open.canada.ca | csa-asc | 3 |
-| open.canada.ca | csc-scc | 14 |
-| open.canada.ca | csec-cstc | 16 |
-| open.canada.ca | csps-efpc | 7 |
-| open.canada.ca | dfatd-maecd | 68 |
-| open.canada.ca | dfo-mpo | 2 |
-| open.canada.ca | dnd-mdn | 22 |
-| open.canada.ca | ec | 23 |
-| open.canada.ca | elections | 23 |
-| open.canada.ca | esdc-edsc | 632 |
-| open.canada.ca | fcac-acfc | 10 |
-| open.canada.ca | fin | 18 |
-| open.canada.ca | hc-sc | 186 |
+| open.canada.ca | csec-cstc | 3 |
+| open.canada.ca | csps-efpc | 1 |
+| open.canada.ca | dfatd-maecd | 36 |
+| open.canada.ca | dnd-mdn | 8 |
+| open.canada.ca | ec | 21 |
+| open.canada.ca | elections | 22 |
+| open.canada.ca | esdc-edsc | 284 |
+| open.canada.ca | fin | 13 |
+| open.canada.ca | hc-sc | 84 |
 | open.canada.ca | iaac-aeic | 2 |
-| open.canada.ca | ic | 23 |
-| open.canada.ca | infc | 6 |
-| open.canada.ca | irb-cisr | 10 |
-| open.canada.ca | isc-sac | 17 |
-| open.canada.ca | lac-bac | 8 |
+| open.canada.ca | ic | 9 |
+| open.canada.ca | irb-cisr | 9 |
+| open.canada.ca | isc-sac | 10 |
+| open.canada.ca | lac-bac | 6 |
 | open.canada.ca | nrc-cnrc | 1 |
-| open.canada.ca | nrcan-rncan | 53 |
-| open.canada.ca | opc-cpvp | 17 |
-| open.canada.ca | osfi-bsif | 74 |
-| open.canada.ca | pc | 969 |
-| open.canada.ca | pch | 11 |
-| open.canada.ca | pco-bcp | 3 |
-| open.canada.ca | phac-aspc | 54 |
-| open.canada.ca | ps-sp | 6 |
-| open.canada.ca | psc-cfp | 145 |
-| open.canada.ca | pwgsc-tpsgc | 1 |
+| open.canada.ca | nrcan-rncan | 23 |
+| open.canada.ca | opc-cpvp | 4 |
+| open.canada.ca | osfi-bsif | 33 |
+| open.canada.ca | pc | 408 |
+| open.canada.ca | pch | 3 |
+| open.canada.ca | pco-bcp | 2 |
+| open.canada.ca | phac-aspc | 6 |
+| open.canada.ca | ps-sp | 2 |
+| open.canada.ca | psc-cfp | 45 |
 | open.canada.ca | rcmp-grc | 1 |
-| open.canada.ca | ssc-spc | 41 |
-| open.canada.ca | tbs-sct | 233 |
-| open.canada.ca | tc | 41 |
-| open.canada.ca | vac-acc | 12 |
-| open.canada.ca | wd-deo | 10 |
-| www.canada.ca | cra-arc | 301 |
-| www.canada.ca | tbs-sct | 43 |
+| open.canada.ca | ssc-spc | 13 |
+| open.canada.ca | tbs-sct | 86 |
+| open.canada.ca | tc | 17 |
+| open.canada.ca | wd-deo | 5 |
+| www.canada.ca | cra-arc | 177 |
+| www.canada.ca | tbs-sct | 2 |
 <!-- RESOURCE_COUNTS_END -->
 
 
@@ -107,7 +100,7 @@ pie showData title Resource View Types
 ```mermaid
 radar-beta
   axis T["Type"], L["Label"], N["Notes"]
-  curve u["Upload"]{0.00087, 0.00112, 0.00103}
+  curve u["Upload"]{0.00052, 0.00102, 0.00099}
   curve r["Remote"]{0, 0, 0}
 
   showLegend true
@@ -128,26 +121,26 @@ config:
   theme: dark
 ---
 pie showData title Top 20 Orgs by View Count
-    "pc": 982
-    "cra-arc": 946
-    "esdc-edsc": 679
-    "tbs-sct": 345
-    "cfia-acia": 242
-    "hc-sc": 211
-    "psc-cfp": 158
-    "osfi-bsif": 74
-    "dfatd-maecd": 68
-    "nrcan-rncan": 65
-    "phac-aspc": 63
-    "ssc-spc": 43
-    "tc": 40
-    "cnsc-ccsn": 35
-    "ec": 24
-    "ic": 24
-    "dnd-mdn": 23
-    "elections": 22
-    "fin": 19
-    "isc-sac": 19
+    "cra-arc": 541
+    "pc": 410
+    "esdc-edsc": 297
+    "tbs-sct": 107
+    "cfia-acia": 103
+    "hc-sc": 88
+    "psc-cfp": 45
+    "dfatd-maecd": 36
+    "osfi-bsif": 33
+    "nrcan-rncan": 29
+    "cnsc-ccsn": 27
+    "ec": 22
+    "elections": 21
+    "tc": 18
+    "fin": 15
+    "ssc-spc": 15
+    "isc-sac": 11
+    "csa-asc": 9
+    "ic": 9
+    "irb-cisr": 9
 ```
 
 <!-- TOP_20_OWNERS_CHART_END -->
@@ -163,10 +156,10 @@ config:
   theme: dark
 ---
 pie showData title Resource Relation Type
-    "defined_by": 7
-    "references": 7
-    "defines": 3
-    "referenced_by": 3
+    "defines": 2
+    "references": 2
+    "defined_by": 1
+    "referenced_by": 1
 ```
 
 <!-- RESOURCE_RELATION_TYPE_CHART_END -->

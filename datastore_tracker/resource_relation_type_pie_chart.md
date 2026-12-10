@@ -5,8 +5,8 @@ config:
   theme: dark
 ---
 pie showData title Resource Relation Type
-    "defined_by": 7
-    "references": 7
-    "defines": 3
-    "referenced_by": 3
+    "defines": 2
+    "references": 2
+    "defined_by": 1
+    "referenced_by": 1
 ```

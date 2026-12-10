@@ -1,4 +1,10 @@
 date,department,source_relation_edges,expanded_relation_edges,package_relation_edges,resource_relation_edges,total_nodes,package_nodes,resource_nodes,url_nodes,connected_departments_count,connected_departments,internal_open_canada_edges,external_url_edges,cross_department_edges,relation_types,chart_changed
+2026-12-10,cra-arc,2,2,0,2,4,1,2,1,1,cra-arc,0,2,0,"{""defined_by"":1,""defines"":1}",N
+2026-12-10,ec,12,12,12,0,12,12,0,0,1,ec,7,0,0,"{""continued_in_part_by"":4,""continues_in_part"":8}",Y
+2026-12-10,isc-sac,7,7,7,0,6,6,0,0,1,isc-sac,6,0,0,"{""continued_by"":5,""continues"":2}",Y
+2026-12-10,lac-bac,1,1,1,0,2,2,0,0,1,lac-bac,1,0,0,"{""continues"":1}",N
+2026-12-10,tbs-sct,3,3,1,2,8,4,3,1,1,tbs-sct,1,1,0,"{""references"":2,""supersedes"":1}",Y
+2026-12-10,vac-acc,2,2,0,2,3,1,2,0,1,vac-acc,2,0,0,"{""defines"":1,""referenced_by"":1}",N
 2026-12-09,acoa-apeca,1,1,1,0,2,1,0,1,1,acoa-apeca,0,1,0,"{""formed_by_the_union_of"":1}",N
 2026-12-09,ced-dec,1,1,1,0,2,2,0,0,1,ced-dec,1,0,0,"{""continues"":1}",N
 2026-12-09,cmc-mcc,2,2,2,0,3,2,0,1,1,cmc-mcc,0,2,0,"{""continues"":2}",N
