@@ -5,24 +5,24 @@ config:
   theme: dark
 ---
 pie showData title Top 20 Orgs by View Count
-    "cra-arc": 541
-    "pc": 410
-    "esdc-edsc": 297
-    "tbs-sct": 107
-    "cfia-acia": 103
-    "hc-sc": 88
-    "psc-cfp": 45
-    "dfatd-maecd": 36
-    "osfi-bsif": 33
-    "nrcan-rncan": 29
-    "cnsc-ccsn": 27
-    "ec": 22
-    "elections": 21
-    "tc": 18
-    "fin": 15
-    "ssc-spc": 15
-    "isc-sac": 11
-    "csa-asc": 9
-    "ic": 9
-    "irb-cisr": 9
+    "pc": 982
+    "cra-arc": 957
+    "esdc-edsc": 679
+    "tbs-sct": 345
+    "cfia-acia": 242
+    "hc-sc": 211
+    "psc-cfp": 158
+    "osfi-bsif": 74
+    "dfatd-maecd": 68
+    "nrcan-rncan": 65
+    "phac-aspc": 63
+    "ssc-spc": 43
+    "tc": 40
+    "cnsc-ccsn": 35
+    "ec": 24
+    "ic": 24
+    "dnd-mdn": 23
+    "elections": 22
+    "fin": 19
+    "isc-sac": 19
 ```
