@@ -39,7 +39,7 @@ config:
 ---
 pie showData title Resource View Types
     "datatables_view": 4087
-    "text_view": 218
+    "text_view": 219
     "image_view": 4
     "openapi_view": 4
     "power_bi_view": 4
@@ -107,7 +107,7 @@ pie showData title Resource View Types
 ```mermaid
 radar-beta
   axis T["Type"], L["Label"], N["Notes"]
-  curve u["Upload"]{0.00081, 0.0011, 0.00103}
+  curve u["Upload"]{0.0008, 0.00116, 0.00109}
   curve r["Remote"]{0, 0, 0}
 
   showLegend true
@@ -133,7 +133,7 @@ pie showData title Top 20 Orgs by View Count
     "esdc-edsc": 679
     "tbs-sct": 345
     "cfia-acia": 242
-    "hc-sc": 211
+    "hc-sc": 212
     "psc-cfp": 158
     "osfi-bsif": 74
     "dfatd-maecd": 68
