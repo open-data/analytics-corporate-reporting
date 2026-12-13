@@ -44,22 +44,22 @@ rm -rf FreshCheck/smoke_output FreshCheck/smoke_README.md
 ```
 
 <!-- FRESHCHECK_REPORT_START -->
-Generated at: `2026-12-12T05:49:02+00:00`
-As of date: `2026-12-12`
-Packages assessed: `48538`
-Resources assessed: `246424`
+Generated at: `2026-12-13T04:21:01+00:00`
+As of date: `2026-12-13`
+Packages assessed: `48540`
+Resources assessed: `246430`
 
 ### Split JSON Outputs
 | File | Group | Jurisdiction values | Packages | Resources |
 | --- | --- | --- | --- | --- |
-| freshness_tree_federal.json | Federal | federal | 36355 | 167422 |
+| freshness_tree_federal.json | Federal | federal | 36357 | 167428 |
 | freshness_tree_provincial.json | Provincial | provincial | 11896 | 77341 |
 | freshness_tree_municipal_user.json | Municipal and user | municipal, user | 287 | 1661 |
 
 ### Package Jurisdictions
 ```mermaid
 pie showData title Package jurisdiction
-    "federal": 36355
+    "federal": 36357
     "provincial": 11896
     "municipal": 287
 ```
@@ -67,33 +67,33 @@ pie showData title Package jurisdiction
 ### Package Freshness Status
 ```mermaid
 pie showData title Package freshness status
-    "unknown": 38457
-    "late": 5170
-    "current": 4683
-    "due_soon": 228
+    "unknown": 38459
+    "late": 5195
+    "current": 4677
+    "due_soon": 209
 ```
 
 ### Resource Freshness Status
 ```mermaid
 pie showData title Resource freshness status
-    "unknown": 175361
-    "late": 39421
-    "current": 29773
-    "due_soon": 1869
+    "unknown": 175365
+    "late": 39489
+    "current": 29806
+    "due_soon": 1770
 ```
 
 ### Package Update Timing
 ```mermaid
 pie showData title Package timing against expected update date
-    "Late > 1 year": 3790
-    "Late 91-365 days": 896
-    "Late 31-90 days": 256
-    "Late 8-30 days": 136
-    "Late 1-7 days": 92
-    "Due in 0-7 days": 228
-    "Due in 8-30 days": 428
-    "Current > 30 days": 4255
-    "Unknown": 38457
+    "Late > 1 year": 3789
+    "Late 91-365 days": 895
+    "Late 31-90 days": 258
+    "Late 8-30 days": 135
+    "Late 1-7 days": 118
+    "Due in 0-7 days": 209
+    "Due in 8-30 days": 420
+    "Current > 30 days": 4257
+    "Unknown": 38459
 ```
 
 ### Departments Keeping Data Current
@@ -102,7 +102,7 @@ xychart-beta
     title "Departments with highest current package share"
     x-axis ["chrc-ccdp", "fintrac-canafe", "apa", "csps-efpc", "pei-ipe", "pwgsc-tpsgc", "tf", "ccohs-cchst", "ns-ne", "ic", "on", "cmc-mcc", "bc-cb", "cer-rec", "ab"]
     y-axis "Current packages (%)" 0 --> 100
-    bar [78, 75, 67, 60, 58, 50, 50, 45, 44, 40, 40, 36, 35, 29, 27]
+    bar [78, 75, 67, 60, 58, 51, 50, 45, 44, 40, 40, 36, 35, 29, 27]
 ```
 
 ### Skipped Jurisdictions
