@@ -107,7 +107,7 @@ pie showData title Resource View Types
 ```mermaid
 radar-beta
   axis T["Type"], L["Label"], N["Notes"]
-  curve u["Upload"]{0.0008, 0.00116, 0.00109}
+  curve u["Upload"]{0.00086, 0.00117, 0.00108}
   curve r["Remote"]{0, 0, 0}
 
   showLegend true
