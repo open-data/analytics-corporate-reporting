@@ -44,8 +44,8 @@ rm -rf FreshCheck/smoke_output FreshCheck/smoke_README.md
 ```
 
 <!-- FRESHCHECK_REPORT_START -->
-Generated at: `2026-12-16T21:05:29+00:00`
-As of date: `2026-12-16`
+Generated at: `2026-12-17T05:44:53+00:00`
+As of date: `2026-12-17`
 Packages assessed: `48567`
 Resources assessed: `246574`
 
@@ -68,31 +68,31 @@ pie showData title Package jurisdiction
 ```mermaid
 pie showData title Package freshness status
     "unknown": 38487
-    "late": 5184
-    "current": 4742
-    "due_soon": 154
+    "late": 5214
+    "current": 4733
+    "due_soon": 133
 ```
 
 ### Resource Freshness Status
 ```mermaid
 pie showData title Resource freshness status
     "unknown": 175510
-    "late": 39362
-    "current": 30126
-    "due_soon": 1576
+    "late": 39570
+    "current": 30085
+    "due_soon": 1409
 ```
 
 ### Package Update Timing
 ```mermaid
 pie showData title Package timing against expected update date
-    "Late > 1 year": 3791
-    "Late 91-365 days": 890
-    "Late 31-90 days": 263
-    "Late 8-30 days": 129
-    "Late 1-7 days": 111
-    "Due in 0-7 days": 154
-    "Due in 8-30 days": 478
-    "Current > 30 days": 4264
+    "Late > 1 year": 3792
+    "Late 91-365 days": 899
+    "Late 31-90 days": 254
+    "Late 8-30 days": 138
+    "Late 1-7 days": 131
+    "Due in 0-7 days": 133
+    "Due in 8-30 days": 521
+    "Current > 30 days": 4212
     "Unknown": 38487
 ```
 
@@ -102,7 +102,7 @@ xychart-beta
     title "Departments with highest current package share"
     x-axis ["chrc-ccdp", "fintrac-canafe", "apa", "csps-efpc", "pei-ipe", "pwgsc-tpsgc", "tf", "ccohs-cchst", "ns-ne", "on", "ic", "cmc-mcc", "bc-cb", "cer-rec", "ab"]
     y-axis "Current packages (%)" 0 --> 100
-    bar [78, 75, 67, 60, 58, 51, 50, 45, 44, 40, 40, 36, 35, 33, 27]
+    bar [78, 75, 67, 60, 58, 51, 50, 45, 44, 40, 40, 36, 35, 32, 27]
 ```
 
 ### Skipped Jurisdictions
