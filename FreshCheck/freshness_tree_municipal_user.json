@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:44:53+00:00",
+  "generated_at": "2026-12-17T17:55:42+00:00",
   "as_of_date": "2026-12-17",
   "source": "https://open.canada.ca/static/od-do-canada.jsonl.gz",
   "group": "municipal_user",
@@ -21680,57 +21680,57 @@
       "package_name": "ecd2af68-731c-4896-be5f-55e58adaad0e",
       "title": "Data inventory",
       "metadata_created": "2020-09-11T15:31:04.678695",
-      "metadata_modified": "2026-05-27T16:13:45.777789",
-      "frequency": "P3M",
+      "metadata_modified": "2026-12-16T17:02:09.442582",
+      "frequency": "P1Y",
       "resources": [
         {
-          "id": "22babc6a-9d01-4272-a761-99670e3058e8",
-          "name": "Data inventory",
-          "format": "XLSX",
-          "metadata_modified": "2026-05-27T16:13:45.774238",
-          "last_modified": null,
-          "created": "2026-05-27T16:13:45.815368",
-          "expected_update_date": "2026-08-27",
-          "days_until_expected_update": -112,
-          "freshness_status": "late"
-        },
-        {
-          "id": "703e8efa-1384-40cc-a7f3-b6e8c8251afd",
-          "name": "Data visualization",
-          "format": "HTML",
-          "metadata_modified": "2026-05-27T16:13:45.774050",
-          "last_modified": null,
-          "created": "2026-05-27T16:13:45.815360",
-          "expected_update_date": "2026-08-27",
-          "days_until_expected_update": -112,
-          "freshness_status": "late"
-        },
-        {
-          "id": "867a1747-4c57-4e4f-8e65-f2e7e171dcf8",
-          "name": "Data inventory",
-          "format": "CSV",
-          "metadata_modified": "2026-05-27T16:13:45.774147",
-          "last_modified": null,
-          "created": "2026-05-27T16:13:45.815366",
-          "expected_update_date": "2026-08-27",
-          "days_until_expected_update": -112,
-          "freshness_status": "late"
-        },
-        {
-          "id": "dc2f89d9-5e5c-4e1d-87b6-059b4858e801",
+          "id": "027c6820-527b-45ab-9432-9c0fd82b5f2b",
           "name": "Original metadata (https://www.donneesquebec.ca)",
           "format": "HTML",
-          "metadata_modified": "2026-05-27T16:13:45.774352",
+          "metadata_modified": "2026-12-16T17:02:09.438265",
           "last_modified": null,
-          "created": "2026-05-27T16:13:45.815369",
-          "expected_update_date": "2026-08-27",
-          "days_until_expected_update": -112,
-          "freshness_status": "late"
+          "created": "2026-12-16T17:02:09.482775",
+          "expected_update_date": "2027-12-16",
+          "days_until_expected_update": 364,
+          "freshness_status": "current"
+        },
+        {
+          "id": "7303d4c8-cfd8-47bc-a073-7fa1a0c2593e",
+          "name": "Data inventory",
+          "format": "CSV",
+          "metadata_modified": "2026-12-16T17:02:09.438111",
+          "last_modified": null,
+          "created": "2026-12-16T17:02:09.482771",
+          "expected_update_date": "2027-12-16",
+          "days_until_expected_update": 364,
+          "freshness_status": "current"
+        },
+        {
+          "id": "c2ed42a7-30ba-4233-a8ef-1ab041b62262",
+          "name": "Data inventory",
+          "format": "XLSX",
+          "metadata_modified": "2026-12-16T17:02:09.438190",
+          "last_modified": null,
+          "created": "2026-12-16T17:02:09.482773",
+          "expected_update_date": "2027-12-16",
+          "days_until_expected_update": 364,
+          "freshness_status": "current"
+        },
+        {
+          "id": "e72e984f-eb33-4c12-bdf8-89ade1ea5c31",
+          "name": "Data visualization",
+          "format": "HTML",
+          "metadata_modified": "2026-12-16T17:02:09.438020",
+          "last_modified": null,
+          "created": "2026-12-16T17:02:09.482761",
+          "expected_update_date": "2027-12-16",
+          "days_until_expected_update": 364,
+          "freshness_status": "current"
         }
       ],
-      "expected_update_date": "2026-08-27",
-      "days_until_expected_update": -112,
-      "freshness_status": "late"
+      "expected_update_date": "2027-12-16",
+      "days_until_expected_update": 364,
+      "freshness_status": "current"
     },
     {
       "name": "qc",
