@@ -44,22 +44,22 @@ rm -rf FreshCheck/smoke_output FreshCheck/smoke_README.md
 ```
 
 <!-- FRESHCHECK_REPORT_START -->
-Generated at: `2026-12-19T05:01:42+00:00`
+Generated at: `2026-12-19T16:59:04+00:00`
 As of date: `2026-12-19`
-Packages assessed: `48594`
-Resources assessed: `246688`
+Packages assessed: `48596`
+Resources assessed: `246709`
 
 ### Split JSON Outputs
 | File | Group | Jurisdiction values | Packages | Resources |
 | --- | --- | --- | --- | --- |
-| freshness_tree_federal.json | Federal | federal | 36369 | 167531 |
+| freshness_tree_federal.json | Federal | federal | 36371 | 167552 |
 | freshness_tree_provincial.json | Provincial | provincial | 11938 | 77496 |
 | freshness_tree_municipal_user.json | Municipal and user | municipal, user | 287 | 1661 |
 
 ### Package Jurisdictions
 ```mermaid
 pie showData title Package jurisdiction
-    "federal": 36369
+    "federal": 36371
     "provincial": 11938
     "municipal": 287
 ```
@@ -67,33 +67,33 @@ pie showData title Package jurisdiction
 ### Package Freshness Status
 ```mermaid
 pie showData title Package freshness status
-    "unknown": 38512
-    "late": 5208
-    "current": 4747
-    "due_soon": 127
+    "unknown": 38514
+    "late": 5205
+    "current": 4749
+    "due_soon": 128
 ```
 
 ### Resource Freshness Status
 ```mermaid
 pie showData title Resource freshness status
-    "unknown": 175612
-    "late": 40013
-    "current": 30154
-    "due_soon": 909
+    "unknown": 175623
+    "late": 39968
+    "current": 30208
+    "due_soon": 910
 ```
 
 ### Package Update Timing
 ```mermaid
 pie showData title Package timing against expected update date
-    "Late > 1 year": 3794
+    "Late > 1 year": 3792
     "Late 91-365 days": 901
     "Late 31-90 days": 248
     "Late 8-30 days": 151
-    "Late 1-7 days": 114
-    "Due in 0-7 days": 127
-    "Due in 8-30 days": 507
-    "Current > 30 days": 4240
-    "Unknown": 38512
+    "Late 1-7 days": 113
+    "Due in 0-7 days": 128
+    "Due in 8-30 days": 502
+    "Current > 30 days": 4247
+    "Unknown": 38514
 ```
 
 ### Departments Keeping Data Current
