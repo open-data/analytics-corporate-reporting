@@ -23,8 +23,8 @@ config:
   theme: dark
 ---
 pie showData title Resource Validation Status
-    "success": 4354
-    "failure": 2897
+    "success": 4363
+    "failure": 2898
 ```
 
 <!-- VALIDATION_STATUS_CHART_END -->
@@ -73,7 +73,7 @@ pie showData title Resource View Types
 | open.canada.ca | esdc-edsc | 632 |
 | open.canada.ca | fcac-acfc | 10 |
 | open.canada.ca | fin | 18 |
-| open.canada.ca | hc-sc | 186 |
+| open.canada.ca | hc-sc | 190 |
 | open.canada.ca | iaac-aeic | 2 |
 | open.canada.ca | ic | 23 |
 | open.canada.ca | infc | 6 |
@@ -97,6 +97,7 @@ pie showData title Resource View Types
 | open.canada.ca | tc | 41 |
 | open.canada.ca | vac-acc | 12 |
 | open.canada.ca | wd-deo | 10 |
+| www.canada.ca | cgc-ccg | 5 |
 | www.canada.ca | cra-arc | 301 |
 | www.canada.ca | tbs-sct | 43 |
 <!-- RESOURCE_COUNTS_END -->
