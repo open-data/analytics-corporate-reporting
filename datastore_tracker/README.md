@@ -38,7 +38,7 @@ config:
   theme: dark
 ---
 pie showData title Resource View Types
-    "datatables_view": 4089
+    "datatables_view": 4098
     "text_view": 219
     "image_view": 4
     "openapi_view": 4
@@ -134,7 +134,7 @@ pie showData title Top 20 Orgs by View Count
     "esdc-edsc": 679
     "tbs-sct": 346
     "cfia-acia": 242
-    "hc-sc": 212
+    "hc-sc": 216
     "psc-cfp": 158
     "osfi-bsif": 74
     "dfatd-maecd": 68

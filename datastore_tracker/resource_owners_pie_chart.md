@@ -10,7 +10,7 @@ pie showData title Top 20 Orgs by View Count
     "esdc-edsc": 679
     "tbs-sct": 346
     "cfia-acia": 242
-    "hc-sc": 212
+    "hc-sc": 216
     "psc-cfp": 158
     "osfi-bsif": 74
     "dfatd-maecd": 68
