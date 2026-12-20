@@ -44,7 +44,7 @@ rm -rf FreshCheck/smoke_output FreshCheck/smoke_README.md
 ```
 
 <!-- FRESHCHECK_REPORT_START -->
-Generated at: `2026-12-20T04:52:42+00:00`
+Generated at: `2026-12-20T17:17:26+00:00`
 As of date: `2026-12-20`
 Packages assessed: `48596`
 Resources assessed: `246709`
@@ -91,8 +91,8 @@ pie showData title Package timing against expected update date
     "Late 8-30 days": 161
     "Late 1-7 days": 102
     "Due in 0-7 days": 126
-    "Due in 8-30 days": 501
-    "Current > 30 days": 4234
+    "Due in 8-30 days": 496
+    "Current > 30 days": 4239
     "Unknown": 38514
 ```
 
