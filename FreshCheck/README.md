@@ -44,22 +44,22 @@ rm -rf FreshCheck/smoke_output FreshCheck/smoke_README.md
 ```
 
 <!-- FRESHCHECK_REPORT_START -->
-Generated at: `2026-12-22T06:39:31+00:00`
+Generated at: `2026-12-22T19:17:00+00:00`
 As of date: `2026-12-22`
-Packages assessed: `48596`
-Resources assessed: `246709`
+Packages assessed: `48598`
+Resources assessed: `246741`
 
 ### Split JSON Outputs
 | File | Group | Jurisdiction values | Packages | Resources |
 | --- | --- | --- | --- | --- |
-| freshness_tree_federal.json | Federal | federal | 36371 | 167552 |
+| freshness_tree_federal.json | Federal | federal | 36373 | 167584 |
 | freshness_tree_provincial.json | Provincial | provincial | 11938 | 77496 |
 | freshness_tree_municipal_user.json | Municipal and user | municipal, user | 287 | 1661 |
 
 ### Package Jurisdictions
 ```mermaid
 pie showData title Package jurisdiction
-    "federal": 36371
+    "federal": 36373
     "provincial": 11938
     "municipal": 287
 ```
@@ -67,42 +67,42 @@ pie showData title Package jurisdiction
 ### Package Freshness Status
 ```mermaid
 pie showData title Package freshness status
-    "unknown": 38514
-    "late": 5212
-    "current": 4749
-    "due_soon": 121
+    "unknown": 38516
+    "late": 5208
+    "current": 4755
+    "due_soon": 119
 ```
 
 ### Resource Freshness Status
 ```mermaid
 pie showData title Resource freshness status
-    "unknown": 175623
-    "late": 40159
-    "current": 30188
-    "due_soon": 739
+    "unknown": 175651
+    "late": 40139
+    "current": 30219
+    "due_soon": 732
 ```
 
 ### Package Update Timing
 ```mermaid
 pie showData title Package timing against expected update date
-    "Late > 1 year": 3798
+    "Late > 1 year": 3797
     "Late 91-365 days": 923
     "Late 31-90 days": 245
     "Late 8-30 days": 156
-    "Late 1-7 days": 90
-    "Due in 0-7 days": 121
-    "Due in 8-30 days": 519
-    "Current > 30 days": 4230
-    "Unknown": 38514
+    "Late 1-7 days": 87
+    "Due in 0-7 days": 119
+    "Due in 8-30 days": 514
+    "Current > 30 days": 4241
+    "Unknown": 38516
 ```
 
 ### Departments Keeping Data Current
 ```mermaid
 xychart-beta
     title "Departments with highest current package share"
-    x-axis ["chrc-ccdp", "fintrac-canafe", "apa", "csps-efpc", "pei-ipe", "ccohs-cchst", "pwgsc-tpsgc", "tf", "ns-ne", "ic", "on", "cmc-mcc", "bc-cb", "cer-rec", "ab"]
+    x-axis ["fintrac-canafe", "chrc-ccdp", "apa", "csps-efpc", "pei-ipe", "ccohs-cchst", "pwgsc-tpsgc", "tf", "ns-ne", "ic", "on", "cmc-mcc", "bc-cb", "cer-rec", "ab"]
     y-axis "Current packages (%)" 0 --> 100
-    bar [78, 75, 67, 60, 58, 52, 51, 50, 43, 40, 40, 36, 35, 32, 27]
+    bar [79, 78, 67, 60, 58, 52, 51, 50, 43, 40, 40, 36, 35, 32, 27]
 ```
 
 ### Skipped Jurisdictions
