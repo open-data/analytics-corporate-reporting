@@ -24,7 +24,7 @@ config:
 ---
 pie showData title Resource Validation Status
     "success": 4362
-    "failure": 2899
+    "failure": 2895
 ```
 
 <!-- VALIDATION_STATUS_CHART_END -->
