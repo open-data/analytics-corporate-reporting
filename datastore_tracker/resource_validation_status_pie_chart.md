@@ -6,5 +6,5 @@ config:
 ---
 pie showData title Resource Validation Status
     "success": 4362
-    "failure": 2895
+    "failure": 2891
 ```
