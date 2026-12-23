@@ -44,42 +44,42 @@ rm -rf FreshCheck/smoke_output FreshCheck/smoke_README.md
 ```
 
 <!-- FRESHCHECK_REPORT_START -->
-Generated at: `2026-12-23T05:54:01+00:00`
+Generated at: `2026-12-23T19:00:28+00:00`
 As of date: `2026-12-23`
 Packages assessed: `48598`
-Resources assessed: `246741`
+Resources assessed: `246422`
 
 ### Split JSON Outputs
 | File | Group | Jurisdiction values | Packages | Resources |
 | --- | --- | --- | --- | --- |
-| freshness_tree_federal.json | Federal | federal | 36373 | 167584 |
-| freshness_tree_provincial.json | Provincial | provincial | 11938 | 77496 |
+| freshness_tree_federal.json | Federal | federal | 36375 | 167596 |
+| freshness_tree_provincial.json | Provincial | provincial | 11936 | 77165 |
 | freshness_tree_municipal_user.json | Municipal and user | municipal, user | 287 | 1661 |
 
 ### Package Jurisdictions
 ```mermaid
 pie showData title Package jurisdiction
-    "federal": 36373
-    "provincial": 11938
+    "federal": 36375
+    "provincial": 11936
     "municipal": 287
 ```
 
 ### Package Freshness Status
 ```mermaid
 pie showData title Package freshness status
-    "unknown": 38516
-    "late": 5219
-    "current": 4736
-    "due_soon": 127
+    "unknown": 38515
+    "late": 5212
+    "current": 4773
+    "due_soon": 98
 ```
 
 ### Resource Freshness Status
 ```mermaid
 pie showData title Resource freshness status
-    "unknown": 175651
-    "late": 40210
-    "current": 30128
-    "due_soon": 752
+    "unknown": 175299
+    "late": 40076
+    "current": 30383
+    "due_soon": 664
 ```
 
 ### Package Update Timing
@@ -87,13 +87,13 @@ pie showData title Resource freshness status
 pie showData title Package timing against expected update date
     "Late > 1 year": 3797
     "Late 91-365 days": 946
-    "Late 31-90 days": 222
-    "Late 8-30 days": 159
-    "Late 1-7 days": 95
-    "Due in 0-7 days": 127
-    "Due in 8-30 days": 504
-    "Current > 30 days": 4232
-    "Unknown": 38516
+    "Late 31-90 days": 220
+    "Late 8-30 days": 157
+    "Late 1-7 days": 92
+    "Due in 0-7 days": 98
+    "Due in 8-30 days": 499
+    "Current > 30 days": 4274
+    "Unknown": 38515
 ```
 
 ### Departments Keeping Data Current
