@@ -23,7 +23,7 @@ config:
   theme: dark
 ---
 pie showData title Resource Validation Status
-    "success": 4362
+    "success": 4364
     "failure": 2891
 ```
 
@@ -38,7 +38,7 @@ config:
   theme: dark
 ---
 pie showData title Resource View Types
-    "datatables_view": 4098
+    "datatables_view": 4100
     "text_view": 219
     "image_view": 4
     "openapi_view": 4
@@ -81,7 +81,7 @@ pie showData title Resource View Types
 | open.canada.ca | isc-sac | 17 |
 | open.canada.ca | lac-bac | 8 |
 | open.canada.ca | nrc-cnrc | 1 |
-| open.canada.ca | nrcan-rncan | 53 |
+| open.canada.ca | nrcan-rncan | 55 |
 | open.canada.ca | opc-cpvp | 17 |
 | open.canada.ca | osfi-bsif | 74 |
 | open.canada.ca | pc | 969 |
@@ -138,7 +138,7 @@ pie showData title Top 20 Orgs by View Count
     "psc-cfp": 158
     "osfi-bsif": 74
     "dfatd-maecd": 68
-    "nrcan-rncan": 65
+    "nrcan-rncan": 67
     "phac-aspc": 63
     "ssc-spc": 43
     "tc": 40
