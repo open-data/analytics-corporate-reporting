@@ -44,22 +44,22 @@ rm -rf FreshCheck/smoke_output FreshCheck/smoke_README.md
 ```
 
 <!-- FRESHCHECK_REPORT_START -->
-Generated at: `2026-12-25T05:53:00+00:00`
+Generated at: `2026-12-25T18:42:23+00:00`
 As of date: `2026-12-25`
-Packages assessed: `48616`
-Resources assessed: `244397`
+Packages assessed: `48624`
+Resources assessed: `244509`
 
 ### Split JSON Outputs
 | File | Group | Jurisdiction values | Packages | Resources |
 | --- | --- | --- | --- | --- |
-| freshness_tree_federal.json | Federal | federal | 36387 | 167640 |
+| freshness_tree_federal.json | Federal | federal | 36395 | 167752 |
 | freshness_tree_provincial.json | Provincial | provincial | 11942 | 75092 |
 | freshness_tree_municipal_user.json | Municipal and user | municipal, user | 287 | 1665 |
 
 ### Package Jurisdictions
 ```mermaid
 pie showData title Package jurisdiction
-    "federal": 36387
+    "federal": 36395
     "provincial": 11942
     "municipal": 287
 ```
@@ -67,19 +67,19 @@ pie showData title Package jurisdiction
 ### Package Freshness Status
 ```mermaid
 pie showData title Package freshness status
-    "unknown": 38532
-    "late": 5183
-    "current": 4826
-    "due_soon": 75
+    "unknown": 38538
+    "late": 5182
+    "current": 4828
+    "due_soon": 76
 ```
 
 ### Resource Freshness Status
 ```mermaid
 pie showData title Resource freshness status
-    "unknown": 174653
-    "late": 39406
-    "current": 29837
-    "due_soon": 501
+    "unknown": 174709
+    "late": 39398
+    "current": 29893
+    "due_soon": 509
 ```
 
 ### Package Update Timing
@@ -89,11 +89,11 @@ pie showData title Package timing against expected update date
     "Late 91-365 days": 940
     "Late 31-90 days": 211
     "Late 8-30 days": 160
-    "Late 1-7 days": 76
-    "Due in 0-7 days": 75
-    "Due in 8-30 days": 573
-    "Current > 30 days": 4253
-    "Unknown": 38532
+    "Late 1-7 days": 75
+    "Due in 0-7 days": 76
+    "Due in 8-30 days": 567
+    "Current > 30 days": 4261
+    "Unknown": 38538
 ```
 
 ### Departments Keeping Data Current
