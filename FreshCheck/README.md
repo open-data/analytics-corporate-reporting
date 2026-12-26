@@ -44,8 +44,8 @@ rm -rf FreshCheck/smoke_output FreshCheck/smoke_README.md
 ```
 
 <!-- FRESHCHECK_REPORT_START -->
-Generated at: `2026-12-25T18:42:23+00:00`
-As of date: `2026-12-25`
+Generated at: `2026-12-26T05:45:50+00:00`
+As of date: `2026-12-26`
 Packages assessed: `48624`
 Resources assessed: `244509`
 
@@ -68,31 +68,31 @@ pie showData title Package jurisdiction
 ```mermaid
 pie showData title Package freshness status
     "unknown": 38538
-    "late": 5182
-    "current": 4828
-    "due_soon": 76
+    "late": 5199
+    "current": 4814
+    "due_soon": 73
 ```
 
 ### Resource Freshness Status
 ```mermaid
 pie showData title Resource freshness status
     "unknown": 174709
-    "late": 39398
-    "current": 29893
-    "due_soon": 509
+    "late": 39512
+    "current": 29764
+    "due_soon": 524
 ```
 
 ### Package Update Timing
 ```mermaid
 pie showData title Package timing against expected update date
-    "Late > 1 year": 3796
-    "Late 91-365 days": 940
-    "Late 31-90 days": 211
+    "Late > 1 year": 3797
+    "Late 91-365 days": 942
+    "Late 31-90 days": 213
     "Late 8-30 days": 160
-    "Late 1-7 days": 75
-    "Due in 0-7 days": 76
-    "Due in 8-30 days": 567
-    "Current > 30 days": 4261
+    "Late 1-7 days": 87
+    "Due in 0-7 days": 73
+    "Due in 8-30 days": 559
+    "Current > 30 days": 4255
     "Unknown": 38538
 ```
 
@@ -100,9 +100,9 @@ pie showData title Package timing against expected update date
 ```mermaid
 xychart-beta
     title "Departments with highest current package share"
-    x-axis ["fintrac-canafe", "chrc-ccdp", "apa", "csps-efpc", "pei-ipe", "ccohs-cchst", "pwgsc-tpsgc", "tf", "ns-ne", "ic", "on", "cmc-mcc", "bc-cb", "cer-rec", "ab"]
+    x-axis ["fintrac-canafe", "chrc-ccdp", "apa", "csps-efpc", "pei-ipe", "ccohs-cchst", "pwgsc-tpsgc", "tf", "ns-ne", "ic", "on", "cmc-mcc", "bc-cb", "ab", "cstm-mstc"]
     y-axis "Current packages (%)" 0 --> 100
-    bar [79, 78, 67, 60, 58, 52, 51, 50, 46, 41, 40, 36, 35, 32, 27]
+    bar [79, 78, 67, 60, 58, 52, 51, 50, 46, 41, 40, 36, 35, 27, 26]
 ```
 
 ### Skipped Jurisdictions
