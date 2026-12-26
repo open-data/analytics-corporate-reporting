@@ -5,8 +5,8 @@ config:
   theme: dark
 ---
 pie showData title Top 20 Orgs by View Count
+    "cra-arc": 1014
     "pc": 982
-    "cra-arc": 958
     "esdc-edsc": 679
     "tbs-sct": 346
     "cfia-acia": 242
