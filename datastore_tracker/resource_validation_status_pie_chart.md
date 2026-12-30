@@ -5,6 +5,6 @@ config:
   theme: dark
 ---
 pie showData title Resource Validation Status
-    "success": 4420
-    "failure": 2891
+    "success": 4421
+    "failure": 2892
 ```
