@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:08:52+00:00",
+  "generated_at": "2026-12-30T19:30:26+00:00",
   "as_of_date": "2026-12-30",
   "source": "https://open.canada.ca/static/od-do-canada.jsonl.gz",
   "group": "federal",
@@ -75664,7 +75664,7 @@
       "package_name": "09447a8e-3fad-441b-a670-b7becf38e9d3",
       "title": "Oilseed, pulse and minor grain varieties by acreage insured ",
       "metadata_created": "2021-02-26T17:10:15.745897",
-      "metadata_modified": "2026-12-20T19:20:37.084337",
+      "metadata_modified": "2026-12-30T14:01:22.073077",
       "frequency": "P1Y",
       "resources": [
         {
@@ -75952,10 +75952,32 @@
           "expected_update_date": "2027-12-18",
           "days_until_expected_update": 353,
           "freshness_status": "current"
+        },
+        {
+          "id": "29a5a4e2-8d39-420c-a900-e11e1a6c7539",
+          "name": "Oilseed, pulse and minor grain varieties by acreage insured in 2026",
+          "format": "CSV",
+          "metadata_modified": "2026-12-30T14:01:22.058285",
+          "last_modified": null,
+          "created": "2026-12-30T14:01:22.090251",
+          "expected_update_date": "2027-12-30",
+          "days_until_expected_update": 365,
+          "freshness_status": "current"
+        },
+        {
+          "id": "83663d1f-b869-46d7-a69b-ad8e5167162b",
+          "name": "Oilseed, pulse and minor grain varieties by acreage insured in 2026",
+          "format": "CSV",
+          "metadata_modified": "2026-12-30T14:01:22.061179",
+          "last_modified": null,
+          "created": "2026-12-30T14:01:22.090271",
+          "expected_update_date": "2027-12-30",
+          "days_until_expected_update": 365,
+          "freshness_status": "current"
         }
       ],
-      "expected_update_date": "2027-12-20",
-      "days_until_expected_update": 355,
+      "expected_update_date": "2027-12-30",
+      "days_until_expected_update": 365,
       "freshness_status": "current"
     },
     {
@@ -76465,7 +76487,7 @@
       "package_name": "5103e1c1-d34d-4775-88a3-fd7cdd536967",
       "title": "Cereal varieties by acreage insured",
       "metadata_created": "2017-10-30T14:10:12.394257",
-      "metadata_modified": "2026-12-20T19:00:38.639365",
+      "metadata_modified": "2026-12-30T14:21:18.077474",
       "frequency": "P1Y",
       "resources": [
         {
@@ -76678,17 +76700,6 @@
           "freshness_status": "current"
         },
         {
-          "id": "d6627906-5a00-4df0-96f1-92468b7a8333",
-          "name": "Cereal varieties by acreage insured in 2026",
-          "format": "CSV",
-          "metadata_modified": "2026-12-18T19:11:15.842699",
-          "last_modified": null,
-          "created": "2026-12-18T19:11:15.922066",
-          "expected_update_date": "2027-12-18",
-          "days_until_expected_update": 353,
-          "freshness_status": "current"
-        },
-        {
           "id": "db2001b8-eba9-41e4-9f9d-619dbae62401",
           "name": "Cereal varieties by acreage insured in 2015",
           "format": "CSV",
@@ -76731,10 +76742,21 @@
           "expected_update_date": "2027-12-18",
           "days_until_expected_update": 353,
           "freshness_status": "current"
+        },
+        {
+          "id": "d6627906-5a00-4df0-96f1-92468b7a8333",
+          "name": "Cereal varieties by acreage insured in 2026",
+          "format": "CSV",
+          "metadata_modified": "2026-12-30T14:11:11.057887",
+          "last_modified": null,
+          "created": "2026-12-18T19:11:15.922066",
+          "expected_update_date": "2027-12-30",
+          "days_until_expected_update": 365,
+          "freshness_status": "current"
         }
       ],
-      "expected_update_date": "2027-12-20",
-      "days_until_expected_update": 355,
+      "expected_update_date": "2027-12-30",
+      "days_until_expected_update": 365,
       "freshness_status": "current"
     },
     {
@@ -682772,74 +682794,74 @@
       "package_name": "dfa4daf1-669e-4514-82cd-982f27707ed0",
       "title": "Old Age Security (OAS) - Table of Benefit Amounts by marital status and income level",
       "metadata_created": "2016-09-25T15:28:20.763069",
-      "metadata_modified": "2026-11-12T16:50:44.920064",
+      "metadata_modified": "2026-12-29T15:41:18.998494",
       "frequency": "P3M",
       "resources": [
-        {
-          "id": "f015e958-829b-44bb-b201-641584b818dd",
-          "name": "Table of Amounts October to December 2026",
-          "format": "PDF",
-          "metadata_modified": "2026-11-10T16:59:26.006156",
-          "last_modified": "2026-11-10T16:51:07.015504",
-          "created": "2023-10-12T15:21:33.707170",
-          "expected_update_date": "2027-02-10",
-          "days_until_expected_update": 42,
-          "freshness_status": "current"
-        },
         {
           "id": "0a7918f0-6e8a-433b-9ea2-60e2b8674cb5",
           "name": "Table 1 - GIS for single person who receives an OAS pension",
           "format": "CSV",
-          "metadata_modified": "2026-10-01T18:05:55.385032",
-          "last_modified": "2026-09-29T14:15:24.382676",
+          "metadata_modified": "2026-12-29T15:21:06.007545",
+          "last_modified": "2026-12-29T15:18:49.979472",
           "created": "2016-12-29T12:10:17.254609",
-          "expected_update_date": "2027-01-01",
-          "days_until_expected_update": 2,
-          "freshness_status": "due_soon"
+          "expected_update_date": "2027-03-29",
+          "days_until_expected_update": 89,
+          "freshness_status": "current"
         },
         {
           "id": "5efa3920-83f6-4108-bb51-db2456e7b37c",
           "name": "Table 2 - GIS for spouse/common-law partner of someone who receives an OAS pension",
           "format": "CSV",
-          "metadata_modified": "2026-10-01T18:05:55.385087",
-          "last_modified": "2026-09-29T14:16:11.204797",
+          "metadata_modified": "2026-12-29T15:21:06.007606",
+          "last_modified": "2026-12-29T15:19:37.300075",
           "created": "2016-12-29T12:20:17.757598",
-          "expected_update_date": "2027-01-01",
-          "days_until_expected_update": 2,
-          "freshness_status": "due_soon"
-        },
-        {
-          "id": "89b0fa2c-af49-4fb5-a74c-1cf2268fb521",
-          "name": "Table 4 - GIS and Allowance for couple",
-          "format": "CSV",
-          "metadata_modified": "2026-10-01T18:05:55.385186",
-          "last_modified": "2026-09-29T14:17:26.718450",
-          "created": "2016-12-29T12:30:17.927871",
-          "expected_update_date": "2027-01-01",
-          "days_until_expected_update": 2,
-          "freshness_status": "due_soon"
-        },
-        {
-          "id": "b4e1258c-2a72-4c64-b202-d0ab6aa2d21a",
-          "name": "Table 3 - GIS for spouse/common-law partner of someone who does not receive an OAS pension",
-          "format": "CSV",
-          "metadata_modified": "2026-10-01T18:05:55.385137",
-          "last_modified": "2026-09-29T14:16:54.411352",
-          "created": "2016-12-29T12:20:17.757684",
-          "expected_update_date": "2027-01-01",
-          "days_until_expected_update": 2,
-          "freshness_status": "due_soon"
+          "expected_update_date": "2027-03-29",
+          "days_until_expected_update": 89,
+          "freshness_status": "current"
         },
         {
           "id": "807c638f-10e7-4c79-b756-677d3af7265c",
           "name": "Table 5 - Allowance for the Survivor",
           "format": "CSV",
-          "metadata_modified": "2026-10-02T16:16:11.107862",
-          "last_modified": "2026-09-29T14:18:01.455989",
+          "metadata_modified": "2026-12-29T15:31:05.795014",
+          "last_modified": "2026-12-29T15:22:58.274444",
           "created": "2016-12-29T12:30:17.927907",
-          "expected_update_date": "2027-01-02",
-          "days_until_expected_update": 3,
-          "freshness_status": "due_soon"
+          "expected_update_date": "2027-03-29",
+          "days_until_expected_update": 89,
+          "freshness_status": "current"
+        },
+        {
+          "id": "89b0fa2c-af49-4fb5-a74c-1cf2268fb521",
+          "name": "Table 4 - GIS and Allowance for couple",
+          "format": "CSV",
+          "metadata_modified": "2026-12-29T15:31:05.794954",
+          "last_modified": "2026-12-29T15:22:08.440924",
+          "created": "2016-12-29T12:30:17.927871",
+          "expected_update_date": "2027-03-29",
+          "days_until_expected_update": 89,
+          "freshness_status": "current"
+        },
+        {
+          "id": "b4e1258c-2a72-4c64-b202-d0ab6aa2d21a",
+          "name": "Table 3 - GIS for spouse/common-law partner of someone who does not receive an OAS pension",
+          "format": "CSV",
+          "metadata_modified": "2026-12-29T15:31:05.794885",
+          "last_modified": "2026-12-29T15:21:04.176772",
+          "created": "2016-12-29T12:20:17.757684",
+          "expected_update_date": "2027-03-29",
+          "days_until_expected_update": 89,
+          "freshness_status": "current"
+        },
+        {
+          "id": "f015e958-829b-44bb-b201-641584b818dd",
+          "name": "Table of Amounts January to March 2027",
+          "format": "PDF",
+          "metadata_modified": "2026-12-29T15:41:18.992572",
+          "last_modified": "2026-12-29T15:13:40.120181",
+          "created": "2023-10-12T15:21:33.707170",
+          "expected_update_date": "2027-03-29",
+          "days_until_expected_update": 89,
+          "freshness_status": "current"
         },
         {
           "id": "d5303a76-30ca-4e03-b670-e726140a08f5",
@@ -682851,65 +682873,10 @@
           "expected_update_date": "2026-11-20",
           "days_until_expected_update": -40,
           "freshness_status": "late"
-        },
-        {
-          "id": "5d87eeb6-5305-4a0e-bc1d-fdf96e691749",
-          "name": "Table 2 - GIS for spouse/common-law partner of someone who receives an OAS pension",
-          "format": "XLSX",
-          "metadata_modified": "2026-09-29T14:11:55.779037",
-          "last_modified": "2026-09-29T14:10:07.442582",
-          "created": "2016-10-13T12:56:32.981642",
-          "expected_update_date": "2026-12-29",
-          "days_until_expected_update": -1,
-          "freshness_status": "late"
-        },
-        {
-          "id": "a2f5faf4-07fe-4a3c-9bd3-62bbf11a426f",
-          "name": "Table 1 - GIS for single person who receives an OAS pension",
-          "format": "XLSX",
-          "metadata_modified": "2026-09-29T14:11:55.778972",
-          "last_modified": "2026-09-29T14:09:29.180224",
-          "created": "2016-10-13T12:56:32.981594",
-          "expected_update_date": "2026-12-29",
-          "days_until_expected_update": -1,
-          "freshness_status": "late"
-        },
-        {
-          "id": "a5fec3bd-e1e4-4a98-bf0d-1b0e8735ec7a",
-          "name": "Table 4 - GIS and Allowance for couple",
-          "format": "XLSX",
-          "metadata_modified": "2026-09-29T14:12:01.146994",
-          "last_modified": "2026-09-29T14:11:16.920861",
-          "created": "2016-10-13T12:56:32.981668",
-          "expected_update_date": "2026-12-29",
-          "days_until_expected_update": -1,
-          "freshness_status": "late"
-        },
-        {
-          "id": "bdc68e9a-9e15-40eb-b1f2-05afc48a828a",
-          "name": "Table 3 - GIS for spouse/common-law partner of someone who does not receive an OAS pension",
-          "format": "XLSX",
-          "metadata_modified": "2026-09-29T14:11:55.779094",
-          "last_modified": "2026-09-29T14:10:35.267421",
-          "created": "2016-10-13T12:56:32.981656",
-          "expected_update_date": "2026-12-29",
-          "days_until_expected_update": -1,
-          "freshness_status": "late"
-        },
-        {
-          "id": "fc52e37f-1520-47d1-bff6-5925deb6974f",
-          "name": "Table 5 - Allowance for the Survivor",
-          "format": "XLSX",
-          "metadata_modified": "2026-09-29T14:21:57.467317",
-          "last_modified": "2026-09-29T14:14:40.822685",
-          "created": "2016-10-13T12:56:32.981681",
-          "expected_update_date": "2026-12-29",
-          "days_until_expected_update": -1,
-          "freshness_status": "late"
         }
       ],
-      "expected_update_date": "2027-02-12",
-      "days_until_expected_update": 44,
+      "expected_update_date": "2027-03-29",
+      "days_until_expected_update": 89,
       "freshness_status": "current"
     },
     {
@@ -688277,35 +688244,35 @@
       "package_name": "ff1e4882-685c-4518-b741-c3cf9bb74c3e",
       "title": "Old Age Security (OAS) - Maximum Monthly Amounts by Quarter and by Benefit Type",
       "metadata_created": "2016-09-26T19:19:24.695315",
-      "metadata_modified": "2026-10-03T17:37:39.562902",
+      "metadata_modified": "2026-12-29T15:31:16.774896",
       "frequency": "P3M",
       "resources": [
-        {
-          "id": "ff2e6b63-2de1-4d8c-a00d-63b2fcbeb322",
-          "name": "Old Age Security (OAS) - Maximum Monthly Amounts by Quarter and Benefit Type",
-          "format": "CSV",
-          "metadata_modified": "2026-10-01T18:05:52.749847",
-          "last_modified": "2026-09-29T15:10:56.630309",
-          "created": "2016-10-13T12:56:35.547449",
-          "expected_update_date": "2027-01-01",
-          "days_until_expected_update": 2,
-          "freshness_status": "due_soon"
-        },
         {
           "id": "51adb987-fecd-4890-9ac9-a184a9462b6e",
           "name": "Old Age Security (OAS) - Maximum Monthly Amounts by Quarter and Benefit Type",
           "format": "XLSX",
-          "metadata_modified": "2026-09-29T15:11:54.003196",
-          "last_modified": "2026-09-29T15:10:31.037144",
+          "metadata_modified": "2026-12-29T15:31:16.764225",
+          "last_modified": "2026-12-29T15:28:37.881915",
           "created": "2016-12-29T13:30:18.219688",
-          "expected_update_date": "2026-12-29",
-          "days_until_expected_update": -1,
-          "freshness_status": "late"
+          "expected_update_date": "2027-03-29",
+          "days_until_expected_update": 89,
+          "freshness_status": "current"
+        },
+        {
+          "id": "ff2e6b63-2de1-4d8c-a00d-63b2fcbeb322",
+          "name": "Old Age Security (OAS) - Maximum Monthly Amounts by Quarter and Benefit Type",
+          "format": "CSV",
+          "metadata_modified": "2026-12-29T15:31:16.764138",
+          "last_modified": "2026-12-29T15:28:05.821796",
+          "created": "2016-10-13T12:56:35.547449",
+          "expected_update_date": "2027-03-29",
+          "days_until_expected_update": 89,
+          "freshness_status": "current"
         }
       ],
-      "expected_update_date": "2027-01-03",
-      "days_until_expected_update": 4,
-      "freshness_status": "due_soon"
+      "expected_update_date": "2027-03-29",
+      "days_until_expected_update": 89,
+      "freshness_status": "current"
     },
     {
       "name": "fbcl-spfl",
@@ -839812,95 +839779,95 @@
       "package_name": "0032ce54-c5dd-4b66-99a0-320a7b5e99f2",
       "title": "Federal Corporations",
       "metadata_created": "2016-09-23T23:24:00.007677",
-      "metadata_modified": "2026-12-29T14:01:07.376052",
+      "metadata_modified": "2026-12-30T14:01:17.209689",
       "frequency": "P1D",
       "resources": [
         {
           "id": "7801dcbb-c2d1-4928-b78d-fd32c32d90c3",
           "name": "Other active corporations",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T11:11:30.440046",
-          "last_modified": "2026-12-29T11:07:02.171442",
+          "metadata_modified": "2026-12-30T11:11:06.551683",
+          "last_modified": "2026-12-30T11:06:40.110341",
           "created": "2026-05-07T20:52:03.822026",
-          "expected_update_date": "2026-12-30",
-          "days_until_expected_update": 0,
+          "expected_update_date": "2026-12-31",
+          "days_until_expected_update": 1,
           "freshness_status": "due_soon"
         },
         {
           "id": "7b6dd154-aa04-46ce-8880-ce4a5fa0a680",
           "name": "Active business corporations",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T11:11:30.439872",
-          "last_modified": "2026-12-29T11:06:47.613559",
+          "metadata_modified": "2026-12-30T11:11:06.551494",
+          "last_modified": "2026-12-30T11:06:24.795059",
           "created": "2026-05-07T20:41:49.953029",
-          "expected_update_date": "2026-12-30",
-          "days_until_expected_update": 0,
+          "expected_update_date": "2026-12-31",
+          "days_until_expected_update": 1,
           "freshness_status": "due_soon"
         },
         {
           "id": "95b36c01-e21b-4a8a-8bdf-0c128928dc27",
           "name": "Inactive business corporations",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T11:11:30.440094",
-          "last_modified": "2026-12-29T11:06:54.679499",
+          "metadata_modified": "2026-12-30T11:11:06.551742",
+          "last_modified": "2026-12-30T11:06:31.604617",
           "created": "2026-05-07T20:52:04.682938",
-          "expected_update_date": "2026-12-30",
-          "days_until_expected_update": 0,
+          "expected_update_date": "2026-12-31",
+          "days_until_expected_update": 1,
           "freshness_status": "due_soon"
         },
         {
           "id": "96b12d9e-f562-4fbd-bf42-d200e496e3d7",
           "name": "Other inactive corporations",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T11:11:30.440235",
-          "last_modified": "2026-12-29T11:07:08.073745",
+          "metadata_modified": "2026-12-30T11:11:06.551991",
+          "last_modified": "2026-12-30T11:06:45.920062",
           "created": "2026-05-07T21:01:49.565289",
-          "expected_update_date": "2026-12-30",
-          "days_until_expected_update": 0,
+          "expected_update_date": "2026-12-31",
+          "days_until_expected_update": 1,
           "freshness_status": "due_soon"
         },
         {
           "id": "a1cbafa3-df2b-44c9-8488-833b31b76e01",
           "name": "Active business corporations",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T11:11:30.439941",
-          "last_modified": "2026-12-29T11:07:00.298176",
+          "metadata_modified": "2026-12-30T11:11:06.551570",
+          "last_modified": "2026-12-30T11:06:37.961795",
           "created": "2026-05-07T20:41:49.953032",
-          "expected_update_date": "2026-12-30",
-          "days_until_expected_update": 0,
+          "expected_update_date": "2026-12-31",
+          "days_until_expected_update": 1,
           "freshness_status": "due_soon"
         },
         {
           "id": "b84ce3e2-8c56-4736-bb4b-06ca5042a598",
           "name": "Inactive business corporations",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T11:11:30.440141",
-          "last_modified": "2026-12-29T11:07:06.727326",
+          "metadata_modified": "2026-12-30T11:11:06.551831",
+          "last_modified": "2026-12-30T11:06:44.619739",
           "created": "2026-05-07T21:01:49.565283",
-          "expected_update_date": "2026-12-30",
-          "days_until_expected_update": 0,
+          "expected_update_date": "2026-12-31",
+          "days_until_expected_update": 1,
           "freshness_status": "due_soon"
         },
         {
           "id": "e9f89fec-428d-4a30-a9e8-fc8e42d91bf6",
           "name": "Other inactive corporations",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T11:11:30.440188",
-          "last_modified": "2026-12-29T11:06:56.903631",
+          "metadata_modified": "2026-12-30T11:11:06.551911",
+          "last_modified": "2026-12-30T11:06:33.488123",
           "created": "2026-05-07T21:01:49.565287",
-          "expected_update_date": "2026-12-30",
-          "days_until_expected_update": 0,
+          "expected_update_date": "2026-12-31",
+          "days_until_expected_update": 1,
           "freshness_status": "due_soon"
         },
         {
           "id": "eb1a8f01-b85b-4190-9aa7-65dde7c623b9",
           "name": "Other active corporations",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T11:11:30.439996",
-          "last_modified": "2026-12-29T11:06:50.050557",
+          "metadata_modified": "2026-12-30T11:11:06.551628",
+          "last_modified": "2026-12-30T11:06:27.199180",
           "created": "2026-05-07T20:52:03.822021",
-          "expected_update_date": "2026-12-30",
-          "days_until_expected_update": 0,
+          "expected_update_date": "2026-12-31",
+          "days_until_expected_update": 1,
           "freshness_status": "due_soon"
         },
         {
@@ -839926,8 +839893,8 @@
           "freshness_status": "late"
         }
       ],
-      "expected_update_date": "2026-12-30",
-      "days_until_expected_update": 0,
+      "expected_update_date": "2026-12-31",
+      "days_until_expected_update": 1,
       "freshness_status": "due_soon"
     },
     {
@@ -1469763,9 +1469730,9 @@
       "jurisdiction": "federal",
       "id": "3e722a0f-3d34-40f1-9b03-08ef1be5fcde",
       "package_name": "3e722a0f-3d34-40f1-9b03-08ef1be5fcde",
-      "title": "2015 LIDAR Coverage for Mount-Revelstoke National Park",
+      "title": "2015 LIDAR Coverage for Glacier National Park",
       "metadata_created": "2026-12-24T17:14:02.886086",
-      "metadata_modified": "2026-12-24T17:14:03.051961",
+      "metadata_modified": "2026-12-29T19:01:18.599854",
       "frequency": "as_needed",
       "resources": [
         {
@@ -1469874,6 +1469841,17 @@
           "metadata_modified": "2026-12-24T17:14:02.851032",
           "last_modified": "2026-12-23T15:48:08.739343",
           "created": "2026-12-24T17:14:02.953639",
+          "expected_update_date": null,
+          "days_until_expected_update": null,
+          "freshness_status": "unknown"
+        },
+        {
+          "id": "49d5e4d1-6339-4200-934e-4e6789f3361c",
+          "name": "2015 LIDAR Coverage - Digital Elevation Model",
+          "format": "ZIP",
+          "metadata_modified": "2026-12-29T19:01:18.589926",
+          "last_modified": "2026-12-29T18:58:13.798108",
+          "created": "2026-12-29T19:01:18.622190",
           "expected_update_date": null,
           "days_until_expected_update": null,
           "freshness_status": "unknown"
@@ -1469990,9 +1469968,9 @@
         },
         {
           "id": "a7e58bc4-4184-43a2-854d-0f93490bf820",
-          "name": "Couverture LIDAR de 2015 – Tuiles 453000",
+          "name": "2015 LIDAR Coverage – Tiles 453000",
           "format": "ZIP",
-          "metadata_modified": "2026-12-24T17:14:02.804144",
+          "metadata_modified": "2026-12-29T18:01:21.059210",
           "last_modified": "2026-12-23T15:11:07.757601",
           "created": "2026-12-24T17:14:02.953621",
           "expected_update_date": null,
@@ -1470094,6 +1470072,17 @@
           "metadata_modified": "2026-12-24T17:14:02.827330",
           "last_modified": "2026-12-23T15:28:24.469301",
           "created": "2026-12-24T17:14:02.953631",
+          "expected_update_date": null,
+          "days_until_expected_update": null,
+          "freshness_status": "unknown"
+        },
+        {
+          "id": "f454355d-ebb5-469a-9bd5-ba3fdd680cbd",
+          "name": "2015 LIDAR Coverage - Metadata in french",
+          "format": "PDF",
+          "metadata_modified": "2026-12-29T18:01:21.064192",
+          "last_modified": "2026-12-29T17:56:00.785577",
+          "created": "2026-12-29T18:01:21.104112",
           "expected_update_date": null,
           "days_until_expected_update": null,
           "freshness_status": "unknown"
@@ -1497606,7 +1497595,7 @@
       "package_name": "7c03f039-3753-4093-af60-74b0f7b2385d",
       "title": "Government of Canada - Consultations",
       "metadata_created": "2018-11-26T22:00:35.138219",
-      "metadata_modified": "2026-12-29T13:51:00.576151",
+      "metadata_modified": "2026-12-30T13:51:05.542454",
       "frequency": "continual",
       "resources": [
         {
@@ -1497635,8 +1497624,8 @@
           "id": "92bec4b7-6feb-4215-a5f7-61da342b2354",
           "name": "Consultations - All ",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T13:51:00.570139",
-          "last_modified": "2026-12-29T13:43:08.699653",
+          "metadata_modified": "2026-12-30T13:51:05.535358",
+          "last_modified": "2026-12-30T13:43:12.987290",
           "created": "2019-02-05T15:21:04.591199",
           "expected_update_date": null,
           "days_until_expected_update": null,
@@ -1497646,8 +1497635,8 @@
           "id": "aa606d25-4387-4bc6-89eb-12d66f5e9044",
           "name": "Consultations - Last two years",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T13:51:00.570339",
-          "last_modified": "2026-12-29T13:42:01",
+          "metadata_modified": "2026-12-30T13:51:05.535646",
+          "last_modified": "2026-12-30T13:42:01",
           "created": "2019-03-01T16:33:04.753752",
           "expected_update_date": null,
           "days_until_expected_update": null,
@@ -1605707,20 +1605696,9 @@
       "package_name": "6abd20d4-7a1c-4b38-baa2-9525d0bb2fd2",
       "title": "CanadaBuys tender notices",
       "metadata_created": "2023-04-27T13:49:58.155363",
-      "metadata_modified": "2026-12-29T06:11:25.944853",
+      "metadata_modified": "2026-12-30T06:11:17.387923",
       "frequency": "P1D",
       "resources": [
-        {
-          "id": "05b804dd-11ec-4271-8d69-d6044e1a5481",
-          "name": "New tender notices",
-          "format": "CSV",
-          "metadata_modified": "2026-12-29T06:11:25.934449",
-          "last_modified": "2026-12-29T00:00:00",
-          "created": "2023-04-27T13:49:58.283352",
-          "expected_update_date": "2026-12-30",
-          "days_until_expected_update": 0,
-          "freshness_status": "due_soon"
-        },
         {
           "id": "1dcbbbca-b8f4-43f1-8301-b14c9c27dcea",
           "name": "Tender notices, 2025-2026",
@@ -1605739,28 +1605717,6 @@
           "metadata_modified": "2026-12-29T06:11:25.934842",
           "last_modified": "2026-12-28T00:00:00",
           "created": "2023-04-27T13:49:58.283366",
-          "expected_update_date": "2026-12-30",
-          "days_until_expected_update": 0,
-          "freshness_status": "due_soon"
-        },
-        {
-          "id": "5870de7c-86fe-4d05-8d73-cd412e12fdeb",
-          "name": "Open tender notices",
-          "format": "CSV",
-          "metadata_modified": "2026-12-29T06:11:25.934532",
-          "last_modified": "2026-12-28T00:00:00",
-          "created": "2023-04-27T13:49:58.283355",
-          "expected_update_date": "2026-12-30",
-          "days_until_expected_update": 0,
-          "freshness_status": "due_soon"
-        },
-        {
-          "id": "5f1d6ffe-c038-407e-afbf-94b920286b40",
-          "name": "All CanadaBuys tender notices, 2022-08-08 onwards",
-          "format": "CSV",
-          "metadata_modified": "2026-12-29T06:11:25.934991",
-          "last_modified": "2026-12-28T00:00:00",
-          "created": "2023-04-27T13:49:58.283358",
           "expected_update_date": "2026-12-30",
           "days_until_expected_update": 0,
           "freshness_status": "due_soon"
@@ -1605799,14 +1605755,47 @@
           "freshness_status": "due_soon"
         },
         {
+          "id": "05b804dd-11ec-4271-8d69-d6044e1a5481",
+          "name": "New tender notices",
+          "format": "CSV",
+          "metadata_modified": "2026-12-30T06:11:17.376514",
+          "last_modified": "2026-12-30T00:00:00",
+          "created": "2023-04-27T13:49:58.283352",
+          "expected_update_date": "2026-12-31",
+          "days_until_expected_update": 1,
+          "freshness_status": "due_soon"
+        },
+        {
+          "id": "5870de7c-86fe-4d05-8d73-cd412e12fdeb",
+          "name": "Open tender notices",
+          "format": "CSV",
+          "metadata_modified": "2026-12-30T06:11:17.376596",
+          "last_modified": "2026-12-29T00:00:00",
+          "created": "2023-04-27T13:49:58.283355",
+          "expected_update_date": "2026-12-31",
+          "days_until_expected_update": 1,
+          "freshness_status": "due_soon"
+        },
+        {
+          "id": "5f1d6ffe-c038-407e-afbf-94b920286b40",
+          "name": "All CanadaBuys tender notices, 2022-08-08 onwards",
+          "format": "CSV",
+          "metadata_modified": "2026-12-30T06:11:17.377037",
+          "last_modified": "2026-12-29T00:00:00",
+          "created": "2023-04-27T13:49:58.283358",
+          "expected_update_date": "2026-12-31",
+          "days_until_expected_update": 1,
+          "freshness_status": "due_soon"
+        },
+        {
           "id": "fa0e6965-4339-4694-9f91-7b84e7216c72",
           "name": "Tender notices, 2026-2027",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T06:11:25.934612",
-          "last_modified": "2026-12-28T00:00:00",
+          "metadata_modified": "2026-12-30T06:11:17.376676",
+          "last_modified": "2026-12-29T00:00:00",
           "created": "2026-04-01T10:18:56.162038",
-          "expected_update_date": "2026-12-30",
-          "days_until_expected_update": 0,
+          "expected_update_date": "2026-12-31",
+          "days_until_expected_update": 1,
           "freshness_status": "due_soon"
         },
         {
@@ -1605843,8 +1605832,8 @@
           "freshness_status": "late"
         }
       ],
-      "expected_update_date": "2026-12-30",
-      "days_until_expected_update": 0,
+      "expected_update_date": "2026-12-31",
+      "days_until_expected_update": 1,
       "freshness_status": "due_soon"
     },
     {
@@ -1607694,9 +1607683,31 @@
       "package_name": "8786c760-8266-4fed-a034-d631892b59e4",
       "title": "Quarterly Usage Reports",
       "metadata_created": "2021-12-10T18:23:18.268831",
-      "metadata_modified": "2026-10-03T05:09:49.800202",
+      "metadata_modified": "2026-12-30T06:11:16.479306",
       "frequency": "P3M",
       "resources": [
+        {
+          "id": "42c9ec7d-0f2e-4ef8-b449-531c0c7b8b1c",
+          "name": "Data file 2026-2027 (CSV)",
+          "format": "CSV",
+          "metadata_modified": "2026-12-30T06:11:16.471177",
+          "last_modified": "2026-12-29T00:00:00",
+          "created": "2026-10-02T12:37:15.252832",
+          "expected_update_date": "2027-03-30",
+          "days_until_expected_update": 90,
+          "freshness_status": "current"
+        },
+        {
+          "id": "ff9e12ba-6b28-41ad-89c9-84a01113ff9e",
+          "name": "Data file 2026-2027 (JSON)",
+          "format": "JSON",
+          "metadata_modified": "2026-12-30T06:11:16.471233",
+          "last_modified": "2026-12-29T00:00:00",
+          "created": "2026-10-02T12:37:15.252841",
+          "expected_update_date": "2027-03-30",
+          "days_until_expected_update": 90,
+          "freshness_status": "current"
+        },
         {
           "id": "14e7c463-5662-4aaf-809a-29f27901b6a2",
           "name": "Data file 2025-2026 (CSV)",
@@ -1607726,17 +1607737,6 @@
           "metadata_modified": "2026-10-03T05:09:49.792002",
           "last_modified": "2026-10-02T00:00:00",
           "created": "2022-10-24T19:59:45.079022",
-          "expected_update_date": "2027-01-03",
-          "days_until_expected_update": 4,
-          "freshness_status": "due_soon"
-        },
-        {
-          "id": "42c9ec7d-0f2e-4ef8-b449-531c0c7b8b1c",
-          "name": "Data file 2026-2027 (CSV)",
-          "format": "CSV",
-          "metadata_modified": "2026-10-03T05:09:49.791541",
-          "last_modified": "2026-10-02T00:00:00",
-          "created": "2026-10-02T12:37:15.252832",
           "expected_update_date": "2027-01-03",
           "days_until_expected_update": 4,
           "freshness_status": "due_soon"
@@ -1607819,17 +1607819,6 @@
           "freshness_status": "due_soon"
         },
         {
-          "id": "ff9e12ba-6b28-41ad-89c9-84a01113ff9e",
-          "name": "Data file 2026-2027 (JSON)",
-          "format": "JSON",
-          "metadata_modified": "2026-10-03T05:09:49.791601",
-          "last_modified": "2026-10-02T00:00:00",
-          "created": "2026-10-02T12:37:15.252841",
-          "expected_update_date": "2027-01-03",
-          "days_until_expected_update": 4,
-          "freshness_status": "due_soon"
-        },
-        {
           "id": "6cd33c8f-ee9b-4ed8-a155-754fab12cfde",
           "name": "Supporting Documentation",
           "format": "HTML",
@@ -1607863,9 +1607852,9 @@
           "freshness_status": "late"
         }
       ],
-      "expected_update_date": "2027-01-03",
-      "days_until_expected_update": 4,
-      "freshness_status": "due_soon"
+      "expected_update_date": "2027-03-30",
+      "days_until_expected_update": 90,
+      "freshness_status": "current"
     },
     {
       "name": "pwgsc-tpsgc",
@@ -1613037,20 +1613026,9 @@
       "package_name": "a1acb126-9ce8-40a9-b889-5da2b1dd20cb",
       "title": "CanadaBuys award notices",
       "metadata_created": "2023-04-27T13:49:54.523338",
-      "metadata_modified": "2026-12-29T06:11:26.966468",
+      "metadata_modified": "2026-12-30T06:11:18.250639",
       "frequency": "P1D",
       "resources": [
-        {
-          "id": "643c2420-0944-4a76-a455-e20da6493b4c",
-          "name": "Award notices, 2026-2027",
-          "format": "CSV",
-          "metadata_modified": "2026-12-29T06:11:26.957411",
-          "last_modified": "2026-12-28T00:00:00",
-          "created": "2026-04-01T10:18:56.984987",
-          "expected_update_date": "2026-12-30",
-          "days_until_expected_update": 0,
-          "freshness_status": "due_soon"
-        },
         {
           "id": "784b3c45-2112-4e91-a5bd-e2420ba31d88",
           "name": "Award notices, 2022-2023",
@@ -1613107,14 +1613085,25 @@
           "freshness_status": "due_soon"
         },
         {
+          "id": "643c2420-0944-4a76-a455-e20da6493b4c",
+          "name": "Award notices, 2026-2027",
+          "format": "CSV",
+          "metadata_modified": "2026-12-30T06:11:18.241036",
+          "last_modified": "2026-12-29T00:00:00",
+          "created": "2026-04-01T10:18:56.984987",
+          "expected_update_date": "2026-12-31",
+          "days_until_expected_update": 1,
+          "freshness_status": "due_soon"
+        },
+        {
           "id": "ff4414ba-7d0b-40a4-8bd0-d102e83d9f32",
           "name": "All CanadaBuys award notices, 2022-08-08 onwards",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T06:11:26.957304",
-          "last_modified": "2026-12-28T00:00:00",
+          "metadata_modified": "2026-12-30T06:11:18.240931",
+          "last_modified": "2026-12-29T00:00:00",
           "created": "2023-04-27T13:49:54.827422",
-          "expected_update_date": "2026-12-30",
-          "days_until_expected_update": 0,
+          "expected_update_date": "2026-12-31",
+          "days_until_expected_update": 1,
           "freshness_status": "due_soon"
         },
         {
@@ -1613151,8 +1613140,8 @@
           "freshness_status": "late"
         }
       ],
-      "expected_update_date": "2026-12-30",
-      "days_until_expected_update": 0,
+      "expected_update_date": "2026-12-31",
+      "days_until_expected_update": 1,
       "freshness_status": "due_soon"
     },
     {
@@ -1626009,18 +1625998,18 @@
       "package_name": "f5c8a5a0-354d-455a-99ab-8276aa38032e",
       "title": "Standing Offers and Supply Arrangements",
       "metadata_created": "2016-09-26T17:54:34.763294",
-      "metadata_modified": "2026-12-29T06:11:25.056807",
+      "metadata_modified": "2026-12-30T06:11:15.579154",
       "frequency": "P1W",
       "resources": [
         {
           "id": "e5dcaf48-87d6-4ce1-b17a-35607916b640",
           "name": "Active Standing Offers and Supply Arrangements (SOSA)",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T06:11:25.045976",
-          "last_modified": "2026-12-29T00:00:00",
+          "metadata_modified": "2026-12-30T06:11:15.568648",
+          "last_modified": "2026-12-30T00:00:00",
           "created": "2016-12-01T11:57:18.521126",
-          "expected_update_date": "2027-01-05",
-          "days_until_expected_update": 6,
+          "expected_update_date": "2027-01-06",
+          "days_until_expected_update": 7,
           "freshness_status": "due_soon"
         },
         {
@@ -1626035,8 +1626024,8 @@
           "freshness_status": "late"
         }
       ],
-      "expected_update_date": "2027-01-05",
-      "days_until_expected_update": 6,
+      "expected_update_date": "2027-01-06",
+      "days_until_expected_update": 7,
       "freshness_status": "due_soon"
     },
     {
@@ -2343432,29 +2343421,29 @@
       "package_name": "009f9a49-c2d9-4d29-a6d4-1a228da335ce",
       "title": "Proactive Disclosure - Travel Expenses",
       "metadata_created": "2017-02-20T20:30:25.376849",
-      "metadata_modified": "2026-12-29T14:00:52.705639",
+      "metadata_modified": "2026-12-30T14:00:59.732870",
       "frequency": "P1M",
       "resources": [
         {
           "id": "8282db2a-878f-475c-af10-ad56aa8fa72c",
           "name": "Proactive Disclosure - Travel Expenses",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:02:05.344979",
-          "last_modified": "2026-12-29T06:58:50.265085",
+          "metadata_modified": "2026-12-30T09:44:57.849730",
+          "last_modified": "2026-12-30T06:59:04.820914",
           "created": "2017-02-20T15:30:25.718137",
-          "expected_update_date": "2027-01-29",
-          "days_until_expected_update": 30,
+          "expected_update_date": "2027-01-30",
+          "days_until_expected_update": 31,
           "freshness_status": "current"
         },
         {
           "id": "d3f883ce-4133-48da-bc76-c6b063d257a2",
           "name": "Proactive Disclosure - Travel Expenses Nothing to Report",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:02:05.345050",
-          "last_modified": "2026-12-29T06:59:02.300067",
+          "metadata_modified": "2026-12-30T09:44:57.849843",
+          "last_modified": "2026-12-30T06:59:16.774783",
           "created": "2017-04-19T10:10:12.182040",
-          "expected_update_date": "2027-01-29",
-          "days_until_expected_update": 30,
+          "expected_update_date": "2027-01-30",
+          "days_until_expected_update": 31,
           "freshness_status": "current"
         },
         {
@@ -2343535,8 +2343524,8 @@
           "freshness_status": "late"
         }
       ],
-      "expected_update_date": "2027-01-29",
-      "days_until_expected_update": 30,
+      "expected_update_date": "2027-01-30",
+      "days_until_expected_update": 31,
       "freshness_status": "current"
     },
     {
@@ -2343979,18 +2343968,18 @@
       "package_name": "059f7416-cfb3-44e9-a6f8-4c5f74bd5b4f",
       "title": "6th National Action Plan on Open Government Reporting Data",
       "metadata_created": "2026-06-03T14:42:28.006577",
-      "metadata_modified": "2026-12-29T09:00:55.417395",
+      "metadata_modified": "2026-12-30T09:06:03.506554",
       "frequency": "P3M",
       "resources": [
         {
           "id": "c515847c-9209-4841-8207-1afc412b5791",
           "name": "NAP data",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:00:55.408110",
-          "last_modified": "2026-12-29T06:57:44.493026",
+          "metadata_modified": "2026-12-30T09:06:03.497586",
+          "last_modified": "2026-12-30T06:57:57.721105",
           "created": "2026-06-03T14:42:28.114119",
-          "expected_update_date": "2027-03-29",
-          "days_until_expected_update": 89,
+          "expected_update_date": "2027-03-30",
+          "days_until_expected_update": 90,
           "freshness_status": "current"
         },
         {
@@ -2344038,8 +2344027,8 @@
           "freshness_status": "late"
         }
       ],
-      "expected_update_date": "2027-03-29",
-      "days_until_expected_update": 89,
+      "expected_update_date": "2027-03-30",
+      "days_until_expected_update": 90,
       "freshness_status": "current"
     },
     {
@@ -2344544,29 +2344533,29 @@
       "package_name": "0797e893-751e-4695-8229-a5066e4fe43c",
       "title": "Completed Access to Information Request Summaries dataset",
       "metadata_created": "2016-09-24T01:10:49.951130",
-      "metadata_modified": "2026-12-29T14:00:38.470941",
+      "metadata_modified": "2026-12-30T14:00:45.283918",
       "frequency": "P1M",
       "resources": [
         {
           "id": "19383ca2-b01a-487d-88f7-e1ffbc7d39c2",
           "name": "Completed Access to Information Request Summaries dataset",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:00:37.032207",
-          "last_modified": "2026-12-29T06:53:30.371614",
+          "metadata_modified": "2026-12-30T09:00:46.017244",
+          "last_modified": "2026-12-30T06:53:39.290860",
           "created": "2016-11-24T13:30:18.115239",
-          "expected_update_date": "2027-01-29",
-          "days_until_expected_update": 30,
+          "expected_update_date": "2027-01-30",
+          "days_until_expected_update": 31,
           "freshness_status": "current"
         },
         {
           "id": "5a1386a5-ba69-4725-8338-2f26004d7382",
           "name": "Completed Access to Information Request Summaries dataset (Nothing to report)",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:00:37.032322",
-          "last_modified": "2026-12-29T06:53:45.687306",
+          "metadata_modified": "2026-12-30T09:00:46.017388",
+          "last_modified": "2026-12-30T06:53:54.559949",
           "created": "2016-11-24T13:30:18.115272",
-          "expected_update_date": "2027-01-29",
-          "days_until_expected_update": 30,
+          "expected_update_date": "2027-01-30",
+          "days_until_expected_update": 31,
           "freshness_status": "current"
         },
         {
@@ -2344614,8 +2344603,8 @@
           "freshness_status": "late"
         }
       ],
-      "expected_update_date": "2027-01-29",
-      "days_until_expected_update": 30,
+      "expected_update_date": "2027-01-30",
+      "days_until_expected_update": 31,
       "freshness_status": "current"
     },
     {
@@ -2349042,18 +2349031,18 @@
       "package_name": "2916fad5-ebcc-4c86-b0f3-4f619b29f412",
       "title": "Open Government Analytics",
       "metadata_created": "2016-09-24T06:31:44.896265",
-      "metadata_modified": "2026-12-29T14:11:04.340790",
+      "metadata_modified": "2026-12-30T14:10:59.776775",
       "frequency": "P1M",
       "resources": [
         {
           "id": "8353523a-8e4e-4cd0-a91e-b42abe2e6ee5",
           "name": "User Ratings",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:04:45.666640",
-          "last_modified": "2026-12-29T07:15:13.321909",
+          "metadata_modified": "2026-12-30T09:47:23.173504",
+          "last_modified": "2026-12-30T07:15:12.746976",
           "created": "2024-11-25T14:20:21.623815",
-          "expected_update_date": "2027-01-29",
-          "days_until_expected_update": 30,
+          "expected_update_date": "2027-01-30",
+          "days_until_expected_update": 31,
           "freshness_status": "current"
         },
         {
@@ -2349255,8 +2349244,8 @@
           "freshness_status": "late"
         }
       ],
-      "expected_update_date": "2027-01-29",
-      "days_until_expected_update": 30,
+      "expected_update_date": "2027-01-30",
+      "days_until_expected_update": 31,
       "freshness_status": "current"
     },
     {
@@ -2351133,23 +2351122,23 @@
       "package_name": "39954bc7-ff7a-4180-8b6e-b02bee35078a",
       "title": "Experimentation Inventory",
       "metadata_created": "2021-05-07T19:31:30.375791",
-      "metadata_modified": "2026-12-29T09:00:49.489902",
+      "metadata_modified": "2026-12-30T09:06:00.411783",
       "frequency": "P1D",
       "resources": [
         {
           "id": "07151ad9-52e2-4f99-b4fd-7cd208816a64",
           "name": "Experimental Inventory",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:00:49.481341",
-          "last_modified": "2026-12-29T06:56:09.203442",
+          "metadata_modified": "2026-12-30T09:06:00.403102",
+          "last_modified": "2026-12-30T06:56:19.829363",
           "created": "2021-05-07T19:31:30.523045",
-          "expected_update_date": "2026-12-30",
-          "days_until_expected_update": 0,
+          "expected_update_date": "2026-12-31",
+          "days_until_expected_update": 1,
           "freshness_status": "due_soon"
         }
       ],
-      "expected_update_date": "2026-12-30",
-      "days_until_expected_update": 0,
+      "expected_update_date": "2026-12-31",
+      "days_until_expected_update": 1,
       "freshness_status": "due_soon"
     },
     {
@@ -2351198,7 +2351187,7 @@
       "package_name": "3ac0d080-6149-499a-8b06-7ce5f00ec56c",
       "title": "GC Service Inventory",
       "metadata_created": "2018-08-03T15:21:05.279181",
-      "metadata_modified": "2026-12-29T09:01:02.075395",
+      "metadata_modified": "2026-12-30T13:41:08.553467",
       "frequency": "P1Y",
       "resources": [
         {
@@ -2351249,38 +2351238,38 @@
           "id": "4c91c306-6a12-41da-b5f4-55b44ce49c5f",
           "name": "Service ID Registry",
           "format": "CSV",
-          "metadata_modified": "2026-12-18T15:41:24.488968",
-          "last_modified": "2026-12-18T15:40:37.996184",
+          "metadata_modified": "2026-12-30T13:41:08.547419",
+          "last_modified": "2026-12-30T13:37:42.132314",
           "created": "2026-12-16T15:31:54.395115",
-          "expected_update_date": "2027-12-18",
-          "days_until_expected_update": 353,
+          "expected_update_date": "2027-12-30",
+          "days_until_expected_update": 365,
           "freshness_status": "current"
         },
         {
           "id": "8736cd7e-9bf9-4a45-9eee-a6cb3c43c07e",
           "name": "Service Standards & Performance Results (2024+)",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:01:02.062101",
-          "last_modified": "2026-12-29T06:58:28.464807",
+          "metadata_modified": "2026-12-30T09:06:09.651914",
+          "last_modified": "2026-12-30T06:58:42.839339",
           "created": "2024-09-26T15:40:38.880795",
-          "expected_update_date": "2027-12-29",
-          "days_until_expected_update": 364,
+          "expected_update_date": "2027-12-30",
+          "days_until_expected_update": 365,
           "freshness_status": "current"
         },
         {
           "id": "c0cf9766-b85b-48c3-b295-34f72305aaf6",
           "name": "Service Identification Information & Metrics (2024+)",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:01:02.062024",
-          "last_modified": "2026-12-29T06:58:17.183237",
+          "metadata_modified": "2026-12-30T09:06:09.651835",
+          "last_modified": "2026-12-30T06:58:31.016867",
           "created": "2024-09-26T15:40:38.880790",
-          "expected_update_date": "2027-12-29",
-          "days_until_expected_update": 364,
+          "expected_update_date": "2027-12-30",
+          "days_until_expected_update": 365,
           "freshness_status": "current"
         }
       ],
-      "expected_update_date": "2027-12-29",
-      "days_until_expected_update": 364,
+      "expected_update_date": "2027-12-30",
+      "days_until_expected_update": 365,
       "freshness_status": "current"
     },
     {
@@ -2352067,29 +2352056,29 @@
       "package_name": "432527ab-7aac-45b5-81d6-7597107a7013",
       "title": "Proactive Disclosure - Grants and Contributions",
       "metadata_created": "2017-02-20T20:30:44.989526",
-      "metadata_modified": "2026-12-29T09:00:52.351984",
+      "metadata_modified": "2026-12-30T09:06:17.050790",
       "frequency": "P3M",
       "resources": [
         {
           "id": "1d15a62f-5656-49ad-8c88-f40ce689d831",
           "name": "Proactive Disclosure - Grants and Contributions",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:00:52.342762",
-          "last_modified": "2026-12-29T06:56:21.123907",
+          "metadata_modified": "2026-12-30T09:06:17.043750",
+          "last_modified": "2026-12-30T06:56:30.902561",
           "created": "2017-02-20T15:30:45.414189",
-          "expected_update_date": "2027-03-29",
-          "days_until_expected_update": 89,
+          "expected_update_date": "2027-03-30",
+          "days_until_expected_update": 90,
           "freshness_status": "current"
         },
         {
           "id": "4e4db232-f5e8-43c7-b8b2-439eb7d55475",
           "name": "Proactive Disclosure - Grants and Contributions Nothing to Report",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:00:52.342686",
-          "last_modified": "2026-12-29T06:57:00.172839",
+          "metadata_modified": "2026-12-30T09:06:17.043641",
+          "last_modified": "2026-12-30T06:57:13.624605",
           "created": "2017-04-19T09:50:10.158312",
-          "expected_update_date": "2027-03-29",
-          "days_until_expected_update": 89,
+          "expected_update_date": "2027-03-30",
+          "days_until_expected_update": 90,
           "freshness_status": "current"
         },
         {
@@ -2352137,8 +2352126,8 @@
           "freshness_status": "late"
         }
       ],
-      "expected_update_date": "2027-03-29",
-      "days_until_expected_update": 89,
+      "expected_update_date": "2027-03-30",
+      "days_until_expected_update": 90,
       "freshness_status": "current"
     },
     {
@@ -2352624,7 +2352613,7 @@
       "package_name": "4ae27978-0931-49ab-9c17-0b119c0ba92f",
       "title": "Proactive Disclosure - Annual Expenditures on Travel, Hospitality and Conferences",
       "metadata_created": "2017-01-18T15:20:15.908371",
-      "metadata_modified": "2026-12-29T09:01:05.522763",
+      "metadata_modified": "2026-12-30T09:44:51.611662",
       "frequency": "P1Y",
       "resources": [
         {
@@ -2352697,16 +2352686,16 @@
           "id": "a811cac0-2a2a-4440-8a81-2994fc753171",
           "name": "Annual Expenditures on Travel, Hospitality and Conferences",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:01:05.511960",
-          "last_modified": "2026-12-29T06:58:39.194748",
+          "metadata_modified": "2026-12-30T09:44:51.602310",
+          "last_modified": "2026-12-30T06:58:53.850130",
           "created": "2017-01-18T10:20:16.094124",
-          "expected_update_date": "2027-12-29",
-          "days_until_expected_update": 364,
+          "expected_update_date": "2027-12-30",
+          "days_until_expected_update": 365,
           "freshness_status": "current"
         }
       ],
-      "expected_update_date": "2027-12-29",
-      "days_until_expected_update": 364,
+      "expected_update_date": "2027-12-30",
+      "days_until_expected_update": 365,
       "freshness_status": "current"
     },
     {
@@ -2356336,7 +2356325,7 @@
       "package_name": "6e75f19c-d19d-48aa-984e-609c8d9bc403",
       "title": "Proactive Disclosure - Acts of Founded Wrongdoing",
       "metadata_created": "2017-03-02T15:40:15.544182",
-      "metadata_modified": "2026-12-29T09:01:06.682676",
+      "metadata_modified": "2026-12-30T09:06:13.010231",
       "frequency": "as_needed",
       "resources": [
         {
@@ -2356376,8 +2356365,8 @@
           "id": "84a77a58-6bce-4bfb-ad67-bbe452523b14",
           "name": "Proactive Disclosure - Acts of Founded Wrongdoing",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:01:06.675522",
-          "last_modified": "2026-12-29T06:59:12.943971",
+          "metadata_modified": "2026-12-30T09:06:13.003349",
+          "last_modified": "2026-12-30T06:59:27.659426",
           "created": "2017-03-02T10:40:15.868348",
           "expected_update_date": null,
           "days_until_expected_update": null,
@@ -2360453,18 +2360442,18 @@
       "package_name": "8634f1c9-597e-416d-91f2-df24d2ffbeea",
       "title": "Proactive Disclosure - Departmental Audit Committees",
       "metadata_created": "2018-10-17T18:50:18.542805",
-      "metadata_modified": "2026-12-29T09:00:47.846548",
+      "metadata_modified": "2026-12-30T09:05:58.766743",
       "frequency": "P3M",
       "resources": [
         {
           "id": "499383b6-cd2a-466a-9fcf-910d3e427700",
           "name": "Proactive Disclosure - Departmental Audit Committees (2018-2019-Q2 and later)",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:00:47.839468",
-          "last_modified": "2026-12-29T06:55:58.212719",
+          "metadata_modified": "2026-12-30T09:05:58.759652",
+          "last_modified": "2026-12-30T06:56:08.804405",
           "created": "2018-10-17T18:50:20.034972",
-          "expected_update_date": "2027-03-29",
-          "days_until_expected_update": 89,
+          "expected_update_date": "2027-03-30",
+          "days_until_expected_update": 90,
           "freshness_status": "current"
         },
         {
@@ -2360501,8 +2360490,8 @@
           "freshness_status": "late"
         }
       ],
-      "expected_update_date": "2027-03-29",
-      "days_until_expected_update": 89,
+      "expected_update_date": "2027-03-30",
+      "days_until_expected_update": 90,
       "freshness_status": "current"
     },
     {
@@ -2361631,23 +2361620,23 @@
       "package_name": "933c7f9d-deb0-4367-940d-06c38f494153",
       "title": "Open Government Portal Department List",
       "metadata_created": "2019-02-11T21:30:28.918018",
-      "metadata_modified": "2026-12-29T06:11:29.632815",
+      "metadata_modified": "2026-12-30T06:11:19.488797",
       "frequency": "P1D",
       "resources": [
         {
           "id": "04cbec5c-5a3d-4d34-927d-e41c9e6e3736",
           "name": "Government of Canada Department List",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T06:11:29.624070",
-          "last_modified": "2026-12-29T06:10:29.536529",
+          "metadata_modified": "2026-12-30T06:11:19.480870",
+          "last_modified": "2026-12-30T06:10:37.425837",
           "created": "2019-02-11T21:30:29.387875",
-          "expected_update_date": "2026-12-30",
-          "days_until_expected_update": 0,
+          "expected_update_date": "2026-12-31",
+          "days_until_expected_update": 1,
           "freshness_status": "due_soon"
         }
       ],
-      "expected_update_date": "2026-12-30",
-      "days_until_expected_update": 0,
+      "expected_update_date": "2026-12-31",
+      "days_until_expected_update": 1,
       "freshness_status": "due_soon"
     },
     {
@@ -2362144,15 +2362133,15 @@
       "package_name": "98abeb62-7c76-4dfb-a134-1551f55ede55",
       "title": "Proactive Disclosure - Use of Administrative Aircraft ",
       "metadata_created": "2022-02-17T04:03:10.508785",
-      "metadata_modified": "2026-12-29T14:30:45.841204",
+      "metadata_modified": "2026-12-30T14:30:51.044061",
       "frequency": "continual",
       "resources": [
         {
           "id": "1495406e-338c-43ec-9995-ec8d8c90d17e",
           "name": "Use of Government Administrative Aircraft",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:01:08.502206",
-          "last_modified": "2026-12-29T06:59:24.164565",
+          "metadata_modified": "2026-12-30T09:06:14.548344",
+          "last_modified": "2026-12-30T06:59:38.417617",
           "created": "2022-02-17T04:03:10.800039",
           "expected_update_date": null,
           "days_until_expected_update": null,
@@ -2367354,29 +2367343,29 @@
       "package_name": "b9f51ef4-4605-4ef2-8231-62a2edda1b54",
       "title": "Proactive Disclosure - Hospitality Expenses",
       "metadata_created": "2017-02-20T20:30:31.608730",
-      "metadata_modified": "2026-12-29T09:01:10.876935",
+      "metadata_modified": "2026-12-30T09:43:42.075538",
       "frequency": "P1M",
       "resources": [
         {
           "id": "36a3b6cc-4f45-4081-8dbd-2340ca487041",
           "name": "Proactive Disclosure - Hospitality Nothing to Report",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:01:10.868380",
-          "last_modified": "2026-12-29T06:57:22.699714",
+          "metadata_modified": "2026-12-30T09:43:42.067602",
+          "last_modified": "2026-12-30T06:57:35.955302",
           "created": "2017-04-19T10:00:10.901883",
-          "expected_update_date": "2027-01-29",
-          "days_until_expected_update": 30,
+          "expected_update_date": "2027-01-30",
+          "days_until_expected_update": 31,
           "freshness_status": "current"
         },
         {
           "id": "7b301f1a-2a7a-48bd-9ea9-e0ac4a5313ed",
           "name": "Proactive Disclosure - Hospitality Expenses",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:01:10.868291",
-          "last_modified": "2026-12-29T06:57:11.102538",
+          "metadata_modified": "2026-12-30T09:43:42.067523",
+          "last_modified": "2026-12-30T06:57:24.688256",
           "created": "2017-02-20T15:30:32.127768",
-          "expected_update_date": "2027-01-29",
-          "days_until_expected_update": 30,
+          "expected_update_date": "2027-01-30",
+          "days_until_expected_update": 31,
           "freshness_status": "current"
         },
         {
@@ -2367446,8 +2367435,8 @@
           "freshness_status": "late"
         }
       ],
-      "expected_update_date": "2027-01-29",
-      "days_until_expected_update": 30,
+      "expected_update_date": "2027-01-30",
+      "days_until_expected_update": 31,
       "freshness_status": "current"
     },
     {
@@ -2368482,16 +2368471,93 @@
       "package_name": "c4c5c7f1-bfa6-4ff6-b4a0-c164cb2060f7",
       "title": "Open Data Portal Catalogue",
       "metadata_created": "2016-09-25T10:07:34.657467",
-      "metadata_modified": "2026-12-29T13:25:55.618917",
+      "metadata_modified": "2026-12-29T15:07:05.392303",
       "frequency": "P1D",
       "resources": [
+        {
+          "id": "09c51a72-e803-4050-8b8f-165809bccf05",
+          "name": "Data Package Fields ",
+          "format": "CSV",
+          "metadata_modified": "2026-12-29T15:06:32.333311",
+          "last_modified": "2026-12-29T15:06:32.301914",
+          "created": "2024-02-21T16:52:30.605586",
+          "expected_update_date": "2026-12-30",
+          "days_until_expected_update": 0,
+          "freshness_status": "due_soon"
+        },
+        {
+          "id": "312a65c5-d0bc-4445-8a24-95b2690cc62b",
+          "name": "datasets metadata",
+          "format": "CSV",
+          "metadata_modified": "2026-12-29T15:06:40.703221",
+          "last_modified": "2026-12-29T15:06:40.672308",
+          "created": "2024-02-18T17:51:16.815935",
+          "expected_update_date": "2026-12-30",
+          "days_until_expected_update": 0,
+          "freshness_status": "due_soon"
+        },
+        {
+          "id": "3733106d-74f1-428e-beda-cad530b473cf",
+          "name": "datastore fields metadata",
+          "format": "CSV",
+          "metadata_modified": "2026-12-29T15:06:30.980044",
+          "last_modified": "2026-12-29T15:06:30.945449",
+          "created": "2024-02-21T16:52:30.605581",
+          "expected_update_date": "2026-12-30",
+          "days_until_expected_update": 0,
+          "freshness_status": "due_soon"
+        },
+        {
+          "id": "3c911562-c541-463f-8cd4-490182cd57f9",
+          "name": "Resources Metadata",
+          "format": "CSV",
+          "metadata_modified": "2026-12-29T15:07:01.519332",
+          "last_modified": "2026-12-29T15:07:01.491164",
+          "created": "2024-02-18T18:01:17.301996",
+          "expected_update_date": "2026-12-30",
+          "days_until_expected_update": 0,
+          "freshness_status": "due_soon"
+        },
+        {
+          "id": "a79f7297-9b20-427a-be79-d286daa92412",
+          "name": "resource views metadata",
+          "format": "CSV",
+          "metadata_modified": "2026-12-29T15:07:05.373804",
+          "last_modified": "2026-12-29T15:07:05.333219",
+          "created": "2024-02-18T18:01:17.302001",
+          "expected_update_date": "2026-12-30",
+          "days_until_expected_update": 0,
+          "freshness_status": "due_soon"
+        },
         {
           "id": "b7f0c11e-e81f-46e7-958d-0bbf878a3df6",
           "name": "SQLite Database ",
           "format": "SQLITE",
-          "metadata_modified": "2026-12-29T13:25:55.574546",
-          "last_modified": "2026-12-29T13:25:55.519599",
+          "metadata_modified": "2026-12-29T15:06:17.040531",
+          "last_modified": "2026-12-29T15:06:17.009261",
           "created": "2024-02-21T16:52:30.605591",
+          "expected_update_date": "2026-12-30",
+          "days_until_expected_update": 0,
+          "freshness_status": "due_soon"
+        },
+        {
+          "id": "b8931c16-0710-4c31-bbda-f60841e98cb4",
+          "name": "Catalogue",
+          "format": "XLSX",
+          "metadata_modified": "2026-12-29T15:05:48.146026",
+          "last_modified": "2026-12-29T15:05:48.100617",
+          "created": "2024-02-18T17:41:23.540448",
+          "expected_update_date": "2026-12-30",
+          "days_until_expected_update": 0,
+          "freshness_status": "due_soon"
+        },
+        {
+          "id": "f13ed9cc-e460-42ca-a526-56e02ecaefaa",
+          "name": "Data Package",
+          "format": "JSON",
+          "metadata_modified": "2026-12-29T15:06:24.268729",
+          "last_modified": "2026-12-29T15:06:24.233965",
+          "created": "2024-02-18T17:41:23.540456",
           "expected_update_date": "2026-12-30",
           "days_until_expected_update": 0,
           "freshness_status": "due_soon"
@@ -2368516,83 +2368582,6 @@
           "created": "2016-12-01T12:11:39.334899",
           "expected_update_date": "2026-08-11",
           "days_until_expected_update": -141,
-          "freshness_status": "late"
-        },
-        {
-          "id": "09c51a72-e803-4050-8b8f-165809bccf05",
-          "name": "Data Package Fields ",
-          "format": "CSV",
-          "metadata_modified": "2026-12-28T15:06:22.860220",
-          "last_modified": "2026-12-28T15:06:22.828097",
-          "created": "2024-02-21T16:52:30.605586",
-          "expected_update_date": "2026-12-29",
-          "days_until_expected_update": -1,
-          "freshness_status": "late"
-        },
-        {
-          "id": "312a65c5-d0bc-4445-8a24-95b2690cc62b",
-          "name": "datasets metadata",
-          "format": "CSV",
-          "metadata_modified": "2026-12-28T15:06:31.908951",
-          "last_modified": "2026-12-28T15:06:31.878581",
-          "created": "2024-02-18T17:51:16.815935",
-          "expected_update_date": "2026-12-29",
-          "days_until_expected_update": -1,
-          "freshness_status": "late"
-        },
-        {
-          "id": "3733106d-74f1-428e-beda-cad530b473cf",
-          "name": "datastore fields metadata",
-          "format": "CSV",
-          "metadata_modified": "2026-12-28T15:06:21.630578",
-          "last_modified": "2026-12-28T15:06:21.597439",
-          "created": "2024-02-21T16:52:30.605581",
-          "expected_update_date": "2026-12-29",
-          "days_until_expected_update": -1,
-          "freshness_status": "late"
-        },
-        {
-          "id": "3c911562-c541-463f-8cd4-490182cd57f9",
-          "name": "Resources Metadata",
-          "format": "CSV",
-          "metadata_modified": "2026-12-28T15:06:55.515707",
-          "last_modified": "2026-12-28T15:06:55.485416",
-          "created": "2024-02-18T18:01:17.301996",
-          "expected_update_date": "2026-12-29",
-          "days_until_expected_update": -1,
-          "freshness_status": "late"
-        },
-        {
-          "id": "a79f7297-9b20-427a-be79-d286daa92412",
-          "name": "resource views metadata",
-          "format": "CSV",
-          "metadata_modified": "2026-12-28T15:06:59.908430",
-          "last_modified": "2026-12-28T15:06:59.880252",
-          "created": "2024-02-18T18:01:17.302001",
-          "expected_update_date": "2026-12-29",
-          "days_until_expected_update": -1,
-          "freshness_status": "late"
-        },
-        {
-          "id": "b8931c16-0710-4c31-bbda-f60841e98cb4",
-          "name": "Catalogue",
-          "format": "XLSX",
-          "metadata_modified": "2026-12-28T15:05:47.137993",
-          "last_modified": "2026-12-28T15:05:47.092644",
-          "created": "2024-02-18T17:41:23.540448",
-          "expected_update_date": "2026-12-29",
-          "days_until_expected_update": -1,
-          "freshness_status": "late"
-        },
-        {
-          "id": "f13ed9cc-e460-42ca-a526-56e02ecaefaa",
-          "name": "Data Package",
-          "format": "JSON",
-          "metadata_modified": "2026-12-28T15:06:15.015879",
-          "last_modified": "2026-12-28T15:06:14.982112",
-          "created": "2024-02-18T17:41:23.540456",
-          "expected_update_date": "2026-12-29",
-          "days_until_expected_update": -1,
           "freshness_status": "late"
         }
       ],
@@ -2371585,7 +2371574,7 @@
       "package_name": "d8f85d91-7dec-4fd1-8055-483b77225d8b",
       "title": "Proactive Publication - Contracts",
       "metadata_created": "2016-09-25T14:06:36.757889",
-      "metadata_modified": "2026-12-29T09:00:44.820238",
+      "metadata_modified": "2026-12-30T09:05:54.974145",
       "frequency": "P3M",
       "resources": [
         {
@@ -2371603,33 +2371592,33 @@
           "id": "2e9a82e2-bb18-4bff-a61e-59af3b429672",
           "name": "Aggregated Total - Contracts $10K and under",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:00:44.811237",
-          "last_modified": "2026-12-29T06:55:47.132914",
+          "metadata_modified": "2026-12-30T09:05:54.963432",
+          "last_modified": "2026-12-30T06:55:57.502853",
           "created": "2018-03-07T16:00:39.376061",
-          "expected_update_date": "2027-03-29",
-          "days_until_expected_update": 89,
+          "expected_update_date": "2027-03-30",
+          "days_until_expected_update": 90,
           "freshness_status": "current"
         },
         {
           "id": "fa4ff6c4-e9af-4491-9d4e-2b468e415a68",
           "name": "Proactive Publication - Contracts Nothing to Report",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:00:44.811184",
-          "last_modified": "2026-12-29T06:55:36.328970",
+          "metadata_modified": "2026-12-30T09:05:54.963353",
+          "last_modified": "2026-12-30T06:55:46.343692",
           "created": "2017-04-19T09:40:09.664069",
-          "expected_update_date": "2027-03-29",
-          "days_until_expected_update": 89,
+          "expected_update_date": "2027-03-30",
+          "days_until_expected_update": 90,
           "freshness_status": "current"
         },
         {
           "id": "fac950c0-00d5-4ec1-a4d3-9cbebf98a305",
           "name": "Contracts over $10,000",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:00:44.811124",
-          "last_modified": "2026-12-29T06:55:15.381828",
+          "metadata_modified": "2026-12-30T09:05:54.963286",
+          "last_modified": "2026-12-30T06:55:24.800985",
           "created": "2016-12-01T12:05:20.080904",
-          "expected_update_date": "2027-03-29",
-          "days_until_expected_update": 89,
+          "expected_update_date": "2027-03-30",
+          "days_until_expected_update": 90,
           "freshness_status": "current"
         },
         {
@@ -2371710,8 +2371699,8 @@
           "freshness_status": "late"
         }
       ],
-      "expected_update_date": "2027-03-29",
-      "days_until_expected_update": 89,
+      "expected_update_date": "2027-03-30",
+      "days_until_expected_update": 90,
       "freshness_status": "current"
     },
     {
@@ -2372159,18 +2372148,18 @@
       "package_name": "e0d1f0bf-699f-437e-805d-4aaa428f96b8",
       "title": "5th National Action Plan on Open Government Reporting Data",
       "metadata_created": "2022-09-22T13:58:17.461455",
-      "metadata_modified": "2026-12-29T09:00:54.268857",
+      "metadata_modified": "2026-12-30T09:06:01.990528",
       "frequency": "P3M",
       "resources": [
         {
           "id": "0305a157-9d10-4ec2-8ca4-e39ab2b34396",
           "name": "NAP data",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:00:54.258993",
-          "last_modified": "2026-12-29T06:57:33.660573",
+          "metadata_modified": "2026-12-30T09:06:01.981389",
+          "last_modified": "2026-12-30T06:57:46.697543",
           "created": "2022-09-22T13:58:17.799650",
-          "expected_update_date": "2027-03-29",
-          "days_until_expected_update": 89,
+          "expected_update_date": "2027-03-30",
+          "days_until_expected_update": 90,
           "freshness_status": "current"
         },
         {
@@ -2372218,8 +2372207,8 @@
           "freshness_status": "late"
         }
       ],
-      "expected_update_date": "2027-03-29",
-      "days_until_expected_update": 89,
+      "expected_update_date": "2027-03-30",
+      "days_until_expected_update": 90,
       "freshness_status": "current"
     },
     {
@@ -2373323,7 +2373312,7 @@
       "package_name": "ecd1a913-47da-47fc-8f96-2432be420986",
       "title": "Proactive Disclosure - Question Period notes",
       "metadata_created": "2020-01-12T15:00:55.460626",
-      "metadata_modified": "2026-12-29T09:00:40.864290",
+      "metadata_modified": "2026-12-30T09:03:42.565373",
       "frequency": "P6M",
       "resources": [
         {
@@ -2373374,27 +2373363,27 @@
           "id": "c55a2862-7ec4-462c-a844-22acab664812",
           "name": "Question Period Notes",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:00:40.851345",
-          "last_modified": "2026-12-29T06:54:19.122451",
+          "metadata_modified": "2026-12-30T09:03:42.554835",
+          "last_modified": "2026-12-30T06:54:28.232374",
           "created": "2020-01-12T15:01:01.768516",
-          "expected_update_date": "2027-06-29",
-          "days_until_expected_update": 181,
+          "expected_update_date": "2027-06-30",
+          "days_until_expected_update": 182,
           "freshness_status": "current"
         },
         {
           "id": "dba8cc4a-2a57-435c-a270-fa024474e609",
           "name": "Nothing to Report",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:00:40.851285",
-          "last_modified": "2026-12-29T06:54:31.920019",
+          "metadata_modified": "2026-12-30T09:03:42.554766",
+          "last_modified": "2026-12-30T06:54:40.791628",
           "created": "2024-08-21T20:00:29.559846",
-          "expected_update_date": "2027-06-29",
-          "days_until_expected_update": 181,
+          "expected_update_date": "2027-06-30",
+          "days_until_expected_update": 182,
           "freshness_status": "current"
         }
       ],
-      "expected_update_date": "2027-06-29",
-      "days_until_expected_update": 181,
+      "expected_update_date": "2027-06-30",
+      "days_until_expected_update": 182,
       "freshness_status": "current"
     },
     {
@@ -2373405,29 +2373394,29 @@
       "package_name": "ee9bd7e8-90a5-45db-9287-85c8cf3589b6",
       "title": "Proactive Disclosure - Briefing Note Titles and Numbers",
       "metadata_created": "2019-06-24T13:40:25.697400",
-      "metadata_modified": "2026-12-29T09:00:38.907943",
+      "metadata_modified": "2026-12-30T09:03:46.590801",
       "frequency": "P1M",
       "resources": [
         {
           "id": "299a2e26-5103-4a49-ac3a-53db9fcc06c7",
           "name": "Proactive Disclosure - Briefing Note Titles and Numbers",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:00:38.897238",
-          "last_modified": "2026-12-29T06:53:56.413584",
+          "metadata_modified": "2026-12-30T09:03:46.582426",
+          "last_modified": "2026-12-30T06:54:05.440844",
           "created": "2019-06-24T13:40:29.606040",
-          "expected_update_date": "2027-01-29",
-          "days_until_expected_update": 30,
+          "expected_update_date": "2027-01-30",
+          "days_until_expected_update": 31,
           "freshness_status": "current"
         },
         {
           "id": "5e28b544-720b-4745-9e55-3aac6464a4fb",
           "name": "Proactive Publication - Briefing Note Titles and Numbers Nothing to Report",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:00:38.897317",
-          "last_modified": "2026-12-29T06:54:07.862155",
+          "metadata_modified": "2026-12-30T09:03:46.582487",
+          "last_modified": "2026-12-30T06:54:17.499125",
           "created": "2024-01-03T19:12:32.968075",
-          "expected_update_date": "2027-01-29",
-          "days_until_expected_update": 30,
+          "expected_update_date": "2027-01-30",
+          "days_until_expected_update": 31,
           "freshness_status": "current"
         },
         {
@@ -2373475,8 +2373464,8 @@
           "freshness_status": "late"
         }
       ],
-      "expected_update_date": "2027-01-29",
-      "days_until_expected_update": 30,
+      "expected_update_date": "2027-01-30",
+      "days_until_expected_update": 31,
       "freshness_status": "current"
     },
     {
@@ -2373931,29 +2373920,29 @@
       "package_name": "f132b8a6-abad-43d6-b6ad-2301e778b1b6",
       "title": "Proactive Disclosure - Position Reclassification",
       "metadata_created": "2017-03-02T14:50:15.659882",
-      "metadata_modified": "2026-12-29T09:00:57.338116",
+      "metadata_modified": "2026-12-30T09:06:05.450256",
       "frequency": "P3M",
       "resources": [
         {
           "id": "1e955e4d-df35-4441-bf38-b7086192ece2",
           "name": "Proactive Disclosure - Position Reclassification Nothing to Report",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:00:57.328164",
-          "last_modified": "2026-12-29T06:58:06.465559",
+          "metadata_modified": "2026-12-30T09:06:05.441615",
+          "last_modified": "2026-12-30T06:58:20.207270",
           "created": "2017-04-19T10:00:11.758121",
-          "expected_update_date": "2027-03-29",
-          "days_until_expected_update": 89,
+          "expected_update_date": "2027-03-30",
+          "days_until_expected_update": 90,
           "freshness_status": "current"
         },
         {
           "id": "bdaa5515-3782-4e5c-9d44-c25e032addb7",
           "name": "Proactive Disclosure - Position Reclassification",
           "format": "CSV",
-          "metadata_modified": "2026-12-29T09:00:57.328094",
-          "last_modified": "2026-12-29T06:57:55.493350",
+          "metadata_modified": "2026-12-30T09:06:05.441543",
+          "last_modified": "2026-12-30T06:58:08.523747",
           "created": "2017-03-02T09:50:16.039430",
-          "expected_update_date": "2027-03-29",
-          "days_until_expected_update": 89,
+          "expected_update_date": "2027-03-30",
+          "days_until_expected_update": 90,
           "freshness_status": "current"
         },
         {
@@ -2374001,8 +2373990,8 @@
           "freshness_status": "late"
         }
       ],
-      "expected_update_date": "2027-03-29",
-      "days_until_expected_update": 89,
+      "expected_update_date": "2027-03-30",
+      "days_until_expected_update": 90,
       "freshness_status": "current"
     },
     {
