@@ -44,56 +44,56 @@ rm -rf FreshCheck/smoke_output FreshCheck/smoke_README.md
 ```
 
 <!-- FRESHCHECK_REPORT_START -->
-Generated at: `2026-12-31T06:08:48+00:00`
+Generated at: `2026-12-31T19:49:22+00:00`
 As of date: `2026-12-31`
-Packages assessed: `48624`
-Resources assessed: `244514`
+Packages assessed: `48626`
+Resources assessed: `244522`
 
 ### Split JSON Outputs
 | File | Group | Jurisdiction values | Packages | Resources |
 | --- | --- | --- | --- | --- |
-| freshness_tree_federal.json | Federal | federal | 36395 | 167751 |
-| freshness_tree_provincial.json | Provincial | provincial | 11942 | 75098 |
+| freshness_tree_federal.json | Federal | federal | 36395 | 167755 |
+| freshness_tree_provincial.json | Provincial | provincial | 11944 | 75102 |
 | freshness_tree_municipal_user.json | Municipal and user | municipal, user | 287 | 1665 |
 
 ### Package Jurisdictions
 ```mermaid
 pie showData title Package jurisdiction
     "federal": 36395
-    "provincial": 11942
+    "provincial": 11944
     "municipal": 287
 ```
 
 ### Package Freshness Status
 ```mermaid
 pie showData title Package freshness status
-    "unknown": 38538
-    "late": 5243
-    "current": 4699
-    "due_soon": 144
+    "unknown": 38540
+    "late": 5185
+    "current": 4700
+    "due_soon": 201
 ```
 
 ### Resource Freshness Status
 ```mermaid
 pie showData title Resource freshness status
-    "unknown": 174711
-    "late": 39791
-    "current": 29075
-    "due_soon": 937
+    "unknown": 174707
+    "late": 39305
+    "current": 29078
+    "due_soon": 1432
 ```
 
 ### Package Update Timing
 ```mermaid
 pie showData title Package timing against expected update date
-    "Late > 1 year": 3800
+    "Late > 1 year": 3796
     "Late 91-365 days": 940
     "Late 31-90 days": 266
     "Late 8-30 days": 133
-    "Late 1-7 days": 104
-    "Due in 0-7 days": 144
-    "Due in 8-30 days": 467
-    "Current > 30 days": 4232
-    "Unknown": 38538
+    "Late 1-7 days": 50
+    "Due in 0-7 days": 201
+    "Due in 8-30 days": 463
+    "Current > 30 days": 4237
+    "Unknown": 38540
 ```
 
 ### Departments Keeping Data Current
