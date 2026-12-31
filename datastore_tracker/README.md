@@ -23,8 +23,8 @@ config:
   theme: dark
 ---
 pie showData title Resource Validation Status
-    "success": 4421
-    "failure": 2892
+    "success": 4426
+    "failure": 2893
 ```
 
 <!-- VALIDATION_STATUS_CHART_END -->
@@ -38,7 +38,7 @@ config:
   theme: dark
 ---
 pie showData title Resource View Types
-    "datatables_view": 4157
+    "datatables_view": 4162
     "text_view": 219
     "image_view": 4
     "openapi_view": 4
@@ -97,7 +97,7 @@ pie showData title Resource View Types
 | open.canada.ca | tc | 41 |
 | open.canada.ca | vac-acc | 12 |
 | open.canada.ca | wd-deo | 10 |
-| www.canada.ca | cgc-ccg | 6 |
+| www.canada.ca | cgc-ccg | 11 |
 | www.canada.ca | cra-arc | 301 |
 | www.canada.ca | tbs-sct | 43 |
 <!-- RESOURCE_COUNTS_END -->
